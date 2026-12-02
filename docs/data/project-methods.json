@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30",
+  "checkedAt": "2026-12-02",
   "coverage": {
     "total": 249,
     "basic": 249,
@@ -148,5 +148,180 @@
       "en": "Japanese Honeysuckle Flower",
       "asset": "/the-herbal-atlas/images/map-labels/GA0000744a00.webp"
     }
-  ]
+  ],
+  "recognition": {
+    "modelId": "tm-web-20261202",
+    "trainedIn": "Google Teachable Machine website 2.4.19",
+    "exportedAt": "2026-12-02T16:57:28.603Z",
+    "evaluatedAt": "2026-12-02T17:09:15.560Z",
+    "dataset": "NB-TCM-CHM v3",
+    "source": "https://data.mendeley.com/datasets/2kjmzjyrmd/3",
+    "doi": "10.17632/2kjmzjyrmd.3",
+    "classes": [
+      {
+        "index": 0,
+        "label": "Alpiniae Katsumadai Semen",
+        "name": "草豆蔻",
+        "archiveId": "GA0003591a00",
+        "modelLabel": "草豆蔻 · Alpiniae Katsumadai Semen"
+      },
+      {
+        "index": 1,
+        "label": "Amomi Fructus",
+        "name": "砂仁",
+        "archiveId": "GA0000753a00",
+        "modelLabel": "砂仁 · Amomi Fructus"
+      },
+      {
+        "index": 2,
+        "label": "Amomi Fructus Rotundus",
+        "name": "白豆蔻",
+        "archiveId": "GA0000335a00",
+        "archiveName": "豆蔻",
+        "matchBasis": "Exact pharmacopoeial Latin name Amomi Fructus Rotundus; alias retained",
+        "modelLabel": "白豆蔻 · Amomi Fructus Rotundus"
+      },
+      {
+        "index": 3,
+        "label": "Armeniacae Semen Amarum",
+        "name": "苦杏仁",
+        "archiveId": null,
+        "modelLabel": "苦杏仁 · Armeniacae Semen Amarum"
+      },
+      {
+        "index": 4,
+        "label": "Chaenomelis Fructus",
+        "name": "木瓜",
+        "archiveId": null,
+        "modelLabel": "木瓜 · Chaenomelis Fructus"
+      },
+      {
+        "index": 5,
+        "label": "Corni Fructus",
+        "name": "山茱萸",
+        "archiveId": "GA0000017a00",
+        "modelLabel": "山茱萸 · Corni Fructus"
+      },
+      {
+        "index": 6,
+        "label": "Crataegi Fructus",
+        "name": "山楂",
+        "archiveId": null,
+        "modelLabel": "山楂 · Crataegi Fructus"
+      },
+      {
+        "index": 7,
+        "label": "Foeniculi Fructus",
+        "name": "小茴香",
+        "archiveId": null,
+        "modelLabel": "小茴香 · Foeniculi Fructus"
+      },
+      {
+        "index": 8,
+        "label": "Forsythiae Fructus",
+        "name": "连翘",
+        "archiveId": "GA0000684a00",
+        "modelLabel": "连翘 · Forsythiae Fructus"
+      },
+      {
+        "index": 9,
+        "label": "Gardeniae Fructus",
+        "name": "栀子",
+        "archiveId": null,
+        "modelLabel": "栀子 · Gardeniae Fructus"
+      },
+      {
+        "index": 10,
+        "label": "Kochiae Fructus",
+        "name": "地肤子",
+        "archiveId": "GA0000706a00",
+        "modelLabel": "地肤子 · Kochiae Fructus"
+      },
+      {
+        "index": 11,
+        "label": "Lycii Fructus",
+        "name": "枸杞子",
+        "archiveId": "GA0000733a00",
+        "modelLabel": "枸杞子 · Lycii Fructus"
+      },
+      {
+        "index": 12,
+        "label": "Mume Fructus",
+        "name": "乌梅",
+        "archiveId": null,
+        "modelLabel": "乌梅 · Mume Fructus"
+      },
+      {
+        "index": 13,
+        "label": "Persicae Semen",
+        "name": "桃仁",
+        "archiveId": "GA0000704a00",
+        "modelLabel": "桃仁 · Persicae Semen"
+      },
+      {
+        "index": 14,
+        "label": "Psoraleae Fructus",
+        "name": "补骨脂",
+        "archiveId": "GA0004042a00",
+        "modelLabel": "补骨脂 · Psoraleae Fructus"
+      },
+      {
+        "index": 15,
+        "label": "Rosae Laevigatae Frucyus",
+        "name": "金樱子",
+        "archiveId": "GA0003455a00",
+        "modelLabel": "金樱子 · Rosae Laevigatae Frucyus"
+      },
+      {
+        "index": 16,
+        "label": "Rubi Fructus",
+        "name": "覆盆子",
+        "archiveId": "GA0003601a00",
+        "modelLabel": "覆盆子 · Rubi Fructus"
+      },
+      {
+        "index": 17,
+        "label": "Schisandrae Chinensis Fructus",
+        "name": "五味子",
+        "archiveId": "GA0000283a00",
+        "modelLabel": "五味子 · Schisandrae Chinensis Fructus"
+      },
+      {
+        "index": 18,
+        "label": "Toosendan Fructus",
+        "name": "川楝子",
+        "archiveId": "GA0000312a00",
+        "modelLabel": "川楝子 · Toosendan Fructus"
+      },
+      {
+        "index": 19,
+        "label": "Trichosanthis Pericarpoium",
+        "name": "瓜蒌皮",
+        "archiveId": "GA0000752a00",
+        "modelLabel": "瓜蒌皮 · Trichosanthis Pericarpoium"
+      }
+    ],
+    "versions": {
+      "tm": "2.4.19",
+      "exportTfjs": "1.7.4",
+      "inferenceTfjs": "1.3.1"
+    },
+    "architecture": "MobileNetV2 alpha .35 / global average pool 1280 / dense 100 ReLU / softmax 20",
+    "parameters": {
+      "epochs": 45,
+      "batchSize": 32,
+      "learningRate": 0.001
+    },
+    "trainUnique": 3360,
+    "phoneTestUnique": 400,
+    "phoneTestCorrect": 272,
+    "phoneTestAccuracy": 0.68,
+    "phoneTestTop3Correct": 365,
+    "internalValidationExported": false,
+    "splitPolicy": "Original phone-test images entirely withheld from training; SHA256 checks confirm no exact overlap with the 3360-image web pool. Near-duplicate and physical-specimen identities remain unavailable.",
+    "preprocess": "EXIF-corrected contain-on-white 224px JPEG Q95 training inputs; raw phone images contained in a white 224px browser canvas at evaluation, no flip; tmImage.predict preprocessing. Website uses the same evaluation canvas path.",
+    "officialExportSha256": "a897792ebe9b03aa68bb6e206be54c372c44bdb247c58150edb9428482a919fa",
+    "weightsSha256": "8f6eac220861e831d5adf307bc03e0aac95613b81ab30c139d6fedb8a3a9eed6",
+    "scope": "Closed-set 20-class appearance experiment; not identification confidence, clinical validation, or accuracy across 249 archive records. Original 256D/64D feature snapshots and atlas remain a separate baseline."
+  }
 }

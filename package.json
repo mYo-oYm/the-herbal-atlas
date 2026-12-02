@@ -14,7 +14,8 @@
     "test:print": "node tests/print-and-inquiry.mjs",
     "test:home": "node tests/home-surface-trail.mjs && node tests/home-interaction.mjs",
     "test:gallery": "node tests/open-gallery.mjs && node tests/apothecary-room.mjs",
-    "pages:bundle": "node scripts/bundle-pages.mjs"
+    "pages:bundle": "node scripts/bundle-pages.mjs",
+    "test:recognition-release": "node tests/recognition-release.mjs"
   },
   "dependencies": {
     "@teachablemachine/image": "0.8.5",

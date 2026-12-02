@@ -13,3 +13,5 @@
 Individual source and rights URLs remain attached to records. The project’s curation, cleanup and public presentation do not replace or expand the original owners’ permissions. Visual references supplied for design discussions are not training data.
 
 The cabinet timber albedo is an AI-generated scene material, separate from authentic herb assets. See [material production notes](public/materials/cabinet/MATERIALS.md).
+
+The active image classifier is the official Teachable Machine website export `tm-web-20261202` (MobileNetV2, 1280D pooled features, 100-unit head). Its 3360-image deduplicated web pool excludes all original phone-test hashes. The independent phone test produced 272/400 top-1 and 365/400 top-3 correct predictions. Raw model files and ZIP are retained unchanged; [evaluation](public/data/learning/recognition-report.json) and [model notice](public/models/learning/tm-web-20261202/README.txt) describe input preparation, limits and SHA256 provenance. The original atlas baseline, latent vectors and its 205/400 evaluation remain separately attributed snapshots.

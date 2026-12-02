@@ -1,0 +1,21 @@
+{
+  "modelId": "tm-web-20261202",
+  "source": "Official website Download my model \u2192 TensorFlow.js ZIP",
+  "trainedIn": "Google Teachable Machine website 2.4.19",
+  "exportTimestamp": "2026-12-02T16:57:28.603Z",
+  "trainingSamples": 3360,
+  "phoneTestExcluded": 400,
+  "parameters": {
+    "epochs": 45,
+    "batchSize": 32,
+    "learningRate": 0.001
+  },
+  "filesSha256": {
+    "metadata.json": "ba99da1c821411c1d2d3dc9ce2d976b07e760ad09db0fea64cae02336ce1e294",
+    "model.json": "88335031f98e3744b07a296f3c2d5e54c44f3b6ac45865b58162e8fc576409f2",
+    "weights.bin": "8f6eac220861e831d5adf307bc03e0aac95613b81ab30c139d6fedb8a3a9eed6",
+    "model-package.zip": "a897792ebe9b03aa68bb6e206be54c372c44bdb247c58150edb9428482a919fa"
+  },
+  "report": "/the-herbal-atlas/data/learning/recognition-report.json",
+  "policy": "Original model binaries preserved. 249-record atlas vectors remain the separate original baseline; no cross-encoder comparison."
+}

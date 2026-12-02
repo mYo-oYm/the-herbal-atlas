@@ -41,6 +41,8 @@ The original preprocessing audit and scientific-feature data remain attributed s
 
 See the [About page](https://mYo-oYm.github.io/the-herbal-atlas/#about) and [ATTRIBUTION.md](ATTRIBUTION.md). This project uses third-party source records, images, fonts and models under their respective terms; no blanket open licence is granted over those materials.
 
-The 20-class NB-TCM-CHM baseline achieved 205/400 (51.25%) top-1 results on its held-out phone test. This is not accuracy across all 249 archive entries. Traditional uses are documentary records; the site is not an identification or clinical decision system.
+The active image classifier was trained on the official Teachable Machine website and exported on 2 December 2026. It achieved 272/400 (68.00%) top-1 and 365/400 (91.25%) top-3 on the withheld phone test. Its original TensorFlow.js export is saved in `public/models/learning/tm-web-20261202/`; the 20-class mapping, SHA256 provenance and evaluation are retained. The original atlas baseline achieved 205/400 (51.25%) top-1 and remains unchanged for the archived feature relationships and local baseline retraining. The two encoders are not mixed. This is not accuracy across all 249 archive entries. Traditional uses are documentary records; the site is not an identification or clinical decision system.
 
 ChatGPT assisted with the website’s information architecture and copy development. Codex assisted with implementation, scene construction, data-processing scripts, debugging and automated checks. The creator directs the project and its visual decisions.
+
+Classifier regression check: see [tests/README.md](tests/README.md) and run `npm run test:recognition-release` with the held-out source image supplied through `TM_TEST_PHOTO`. Raw training and evaluation photographs remain external dataset inputs.
