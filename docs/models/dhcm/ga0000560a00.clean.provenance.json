@@ -1,0 +1,53 @@
+{
+  "sourceArchive": "ga0000560a00.zip",
+  "sourceSHA256": "889ac8ddd0b5cb6596f3c9761744d815b18a7159c64a32b5828b78c37702b2b6",
+  "sourceOBJ": "Bulbus_Fritillariae_Cirrhosae_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Bulbus_Fritillariae_Cirrhosae_8192_virtual.obj",
+      "bytes": 15569325
+    },
+    {
+      "name": "Bulbus_Fritillariae_Cirrhosae_8192_virtual.mtl",
+      "bytes": 547
+    },
+    {
+      "name": "Bulbus_Fritillariae_Cirrhosae_8192_virtual.jpg",
+      "bytes": 2696531
+    }
+  ],
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 435634,
+  "triangleCount": 145350,
+  "sourceMaterials": [
+    "Bulbus_Fritillariae_Cirrhosae_8192_virtual"
+  ],
+  "texture": {
+    "sourceFile": "Bulbus_Fritillariae_Cirrhosae_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "outputBytes": 16217788,
+  "outputSHA256": "978a9f40a92cf388464effa24d91b8ac55aa2f53ece29bed11e9a0d6d06c263a",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 8636752,
+  "compressedOutputSHA256": "38936a764c71352a554d5034012a70c03cbcf49f06e56813fedc133931a8b66e"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "97960",
+  "imageName": "接骨木",
+  "sourceSpecimen": "GB0003928a00",
+  "sourceName": "接骨木",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=97960&imageName=%E6%8E%A5%E9%AA%A8%E6%9C%A8",
+  "sourceSize": [
+    4872,
+    7584
+  ],
+  "webSize": [
+    1316,
+    2048
+  ],
+  "sourceSHA256": "24c7d66f2ed7b9f128445c66c2614d2cacbed42d660187c2e2577f92345b7c26",
+  "outputSHA256": "853d8d8ff704dd58a91288337fc38413291774de177a5819fb3c4f79dcab391a",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "51898",
+  "imageName": "GA0000686a00_05沙苑子.JPG",
+  "sourceSpecimen": "GA0000686a00",
+  "sourceName": "沙苑子",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51898&imageName=GA0000686a00_05%E6%B2%99%E8%8B%91%E5%AD%90.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "2879da6cf7884500cba7ca62d49453de1d2e3413605387c43ac40ff418b6329f",
+  "outputSHA256": "4a36c3d894d037bd7d8e0559fe9259699753c5a1201681d87fc89d5e75dbb681",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

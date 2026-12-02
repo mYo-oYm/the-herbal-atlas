@@ -1,0 +1,22 @@
+{
+  "id": "51859",
+  "imageName": "GA0000538a00_02有柄石韋.jpg",
+  "sourceSpecimen": "GA0000538a00",
+  "sourceName": "石韋",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51859&imageName=GA0000538a00_02%E6%9C%89%E6%9F%84%E7%9F%B3%E9%9F%8B.jpg",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "1e353c7dee989aa0be522a71da5bae939385b2827c555abfc70177c6d20b881f",
+  "outputSHA256": "4c7005df12a4ab51c58dacb99170514dcc83bf4a67ef4872d25bbed3e9729497",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "51914",
+  "imageName": "GA0000700a00_01槐角.JPG",
+  "sourceSpecimen": "GA0000700a00",
+  "sourceName": "槐角",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51914&imageName=GA0000700a00_01%E6%A7%90%E8%A7%92.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "727081e7b0fdebcf560c62497176666adc3ff36e89ba3f8a05f0fdb358ba5b50",
+  "outputSHA256": "5f0bf685b99f8ca0aa64db6445103e072144caead9643ba47dc76024e8013ec7",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

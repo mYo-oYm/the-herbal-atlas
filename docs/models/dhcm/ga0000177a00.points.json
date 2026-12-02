@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Radix_Panacis_Quinquefolii_8192.001"
+  ],
+  "excludedSourceFaces": 1154,
+  "sourceArchiveSHA256": "c39e353cd427d4f666dd0e5946a02efeae432fa575a19f0084a4182e41cde106",
+  "sourceTextures": [
+    "Radix_Panacis_Quinquefolii_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "5e3b2c6649eecd0d433b88a207d06ac76548fb43923f47bc3f101c3ff5ed7c10"
+}

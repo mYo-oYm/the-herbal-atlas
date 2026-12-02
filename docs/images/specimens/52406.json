@@ -1,0 +1,22 @@
+{
+  "id": "52406",
+  "imageName": "GB0000003a00_03密花豆.jpg",
+  "sourceSpecimen": "GB0000003a00",
+  "sourceName": "密花豆",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52406&imageName=GB0000003a00_03%E5%AF%86%E8%8A%B1%E8%B1%86.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "5ce6148661e6a33b10d4867c8e5fe9b8bc5cdecccce755bb0269a36b81f90b1a",
+  "outputSHA256": "c1a9c3f2b43d86cf6dbd72dd44594282736e7e3ecfee4033604013b2809a7e39",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

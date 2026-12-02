@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0000177a00.zip",
+  "sourceSHA256": "c39e353cd427d4f666dd0e5946a02efeae432fa575a19f0084a4182e41cde106",
+  "sourceOBJ": "Radix_Panacis_Quinquefolii_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Radix_Panacis_Quinquefolii_8192_virtual.jpg",
+      "bytes": 11175044
+    },
+    {
+      "name": "Radix_Panacis_Quinquefolii_8192_virtual.mtl",
+      "bytes": 275
+    },
+    {
+      "name": "Radix_Panacis_Quinquefolii_8192_virtual.obj",
+      "bytes": 25259247
+    }
+  ],
+  "excludedObjects": [
+    "Radix_Panacis_Quinquefolii_8192.001"
+  ],
+  "excludedSourceFaces": 1154,
+  "vertexCount": 293783,
+  "triangleCount": 134326,
+  "sourceMaterials": [
+    "Radix_Panacis_Quinquefolii_8192"
+  ],
+  "texture": {
+    "sourceFile": "Radix_Panacis_Quinquefolii_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Radix_Panacis_Quinquefolii_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 12477644,
+  "outputSHA256": "0e6d03344f6bee22fd0d976cd0bfb3bc5b1d89d7df304921c5d5dc7508aa6318",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 8611624,
+  "compressedOutputSHA256": "f1d93a67633cfbdb2153ed1016037130b62c0bfcb79a2049fdb6fd7e04fe697f"
+}

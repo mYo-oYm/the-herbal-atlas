@@ -1,0 +1,71 @@
+{
+  "sourceArchive": "ga0000599a00.zip",
+  "sourceSHA256": "200dc3d149b06064167c33987afabd6848b76fa80eebb60d74199f2115639c7f",
+  "sourceOBJ": "Radix_Notoginseng_8192_virtual.obj",
+  "members": [
+    {
+      "name": "PH000_virtual.png",
+      "bytes": 1582621
+    },
+    {
+      "name": "Radix_Notoginseng_8192_virtual.jpg",
+      "bytes": 10500291
+    },
+    {
+      "name": "Radix_Notoginseng_8192_virtual.mtl",
+      "bytes": 490
+    },
+    {
+      "name": "Radix_Notoginseng_8192_virtual.obj",
+      "bytes": 27163790
+    }
+  ],
+  "excludedObjects": [
+    "PH428.003"
+  ],
+  "excludedSourceFaces": 11701,
+  "vertexCount": 282350,
+  "triangleCount": 159274,
+  "sourceMaterials": [
+    "Radix_Notoginseng_8192"
+  ],
+  "texture": {
+    "sourceFile": "Radix_Notoginseng_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Radix_Notoginseng_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 12600768,
+  "outputSHA256": "f2801886fa152dcca9604475cfaeb3f69e9a6d243992e43ac47c61c1e92f7ab2",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 8589824,
+  "compressedOutputSHA256": "5f23aafe0c124b5a854daaf1d9f62503e75a2dcda53b1e399057ec600f8a3198"
+}

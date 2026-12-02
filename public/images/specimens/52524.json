@@ -1,0 +1,22 @@
+{
+  "id": "52524",
+  "imageName": "GB0001042a00_01西洋參.JPG",
+  "sourceSpecimen": "GB0001042a00",
+  "sourceName": "西洋參",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52524&imageName=GB0001042a00_01%E8%A5%BF%E6%B4%8B%E5%8F%83.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "b02b98de44c4142094558a2b7d3a4c1c2954d5cd036e99a104806f3c2539b0fe",
+  "outputSHA256": "b7eebf774061079f0861a3e12a9fc5536c3e09cac39463dc66cc2821c133d23c",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

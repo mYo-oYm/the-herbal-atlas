@@ -1,0 +1,22 @@
+{
+  "id": "52177",
+  "imageName": "GA0000725a00_04腫節風",
+  "sourceSpecimen": "GA0000725a00",
+  "sourceName": "腫節風",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52177&imageName=GA0000725a00_04%E8%85%AB%E7%AF%80%E9%A2%A8",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "b18d2e9a31a58b29a98cb7ac670d1af7340f42325511a503ce2cdfdc2fef6456",
+  "outputSHA256": "b03e29e691f795f1c9c9095c92c2faeeddcd06d9da7f553013637876b23c7e09",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

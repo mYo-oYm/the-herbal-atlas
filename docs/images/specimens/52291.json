@@ -1,0 +1,22 @@
+{
+  "id": "52291",
+  "imageName": "GA0003570a00_01防己",
+  "sourceSpecimen": "GA0003570a00",
+  "sourceName": "防己",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52291&imageName=GA0003570a00_01%E9%98%B2%E5%B7%B1",
+  "sourceSize": [
+    6720,
+    4480
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "c8ce126b702a37bbf1f91a0e65c4e4f00d92f8949726bbf3425dc9148093c6fe",
+  "outputSHA256": "521246a60056d51f4ba5ff617ec3e46174e958089cd2cf63a60cb4d590483409",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

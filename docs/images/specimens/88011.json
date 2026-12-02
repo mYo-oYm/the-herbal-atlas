@@ -1,0 +1,22 @@
+{
+  "id": "88011",
+  "imageName": "GB0001837a00_01月季",
+  "sourceSpecimen": "GB0001837a00",
+  "sourceName": "月季",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=88011&imageName=GB0001837a00_01%E6%9C%88%E5%AD%A3",
+  "sourceSize": [
+    5732,
+    8688
+  ],
+  "webSize": [
+    1351,
+    2048
+  ],
+  "sourceSHA256": "27665b4de562a7f5caa23ff6bad02832947849218e648ad0ee7df31dd0097df8",
+  "outputSHA256": "b6ece7e862a4eb4f92025e9e7f74e319128502bdb4e65a8bb5da23d925cb70c5",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

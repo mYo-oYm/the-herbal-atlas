@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0000303a00.zip",
+  "sourceSHA256": "cf02a39bfaa8eb41852d76e4ab187315e5b1aaf03638b4e78197295eba7e4f76",
+  "sourceOBJ": "Exocarpium_Citri_Grandis_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Exocarpium_Citri_Grandis_8192_virtual.jpg",
+      "bytes": 7406378
+    },
+    {
+      "name": "Exocarpium_Citri_Grandis_8192_virtual.mtl",
+      "bytes": 523
+    },
+    {
+      "name": "Exocarpium_Citri_Grandis_8192_virtual.obj",
+      "bytes": 21253720
+    }
+  ],
+  "excludedObjects": [
+    "Label"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 202230,
+  "triangleCount": 201219,
+  "sourceMaterials": [
+    "Exocarpium_Citri_Grandis_8192_virtual"
+  ],
+  "texture": {
+    "sourceFile": "Exocarpium_Citri_Grandis_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Exocarpium_Citri_Grandis_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 10047704,
+  "outputSHA256": "230189de0fc3b15334caa8634e8e9dedd9b2bcd92ba5e909d5a238bb55112d4c",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 6375980,
+  "compressedOutputSHA256": "85e8bfb31ccfc166cf58a6bc46c91173f6978322a686b2ba4e9bf4dd53c1b24c"
+}

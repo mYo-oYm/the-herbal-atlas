@@ -1,0 +1,22 @@
+{
+  "id": "52509",
+  "imageName": "GB0000978a00_02麥藍菜.jpg",
+  "sourceSpecimen": "GB0000978a00",
+  "sourceName": "麥藍菜",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52509&imageName=GB0000978a00_02%E9%BA%A5%E8%97%8D%E8%8F%9C.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "792c9a4934f146dcdb040db9deb64169a0430892af69cff3139ee49261a618ac",
+  "outputSHA256": "4f18366d0e901216c3c1e3b4e4f990c4bcc202ea4f7d362521ac5bd3c01ecf48",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

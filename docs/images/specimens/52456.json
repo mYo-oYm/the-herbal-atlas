@@ -1,0 +1,22 @@
+{
+  "id": "52456",
+  "imageName": "GB0000575a00_02華東覆盆子.jpg",
+  "sourceSpecimen": "GB0000575a00",
+  "sourceName": "華東覆盆子",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52456&imageName=GB0000575a00_02%E8%8F%AF%E6%9D%B1%E8%A6%86%E7%9B%86%E5%AD%90.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "c6f5c4016e214fa93ef5aebba0601c05d343519869a429d068e35892112f8fba",
+  "outputSHA256": "5bd7346674797fc131a34ad09ac1c1d6b40e2425120a52e81327aa8944226cda",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

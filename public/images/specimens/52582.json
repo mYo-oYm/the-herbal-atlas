@@ -1,0 +1,22 @@
+{
+  "id": "52582",
+  "imageName": "GB0001424a00_01毛葉地瓜兒苗.JPG",
+  "sourceSpecimen": "GB0001424a00",
+  "sourceName": "毛葉地瓜兒苗",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52582&imageName=GB0001424a00_01%E6%AF%9B%E8%91%89%E5%9C%B0%E7%93%9C%E5%85%92%E8%8B%97.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "4439cec9a73865e3542ffa22fb8f10514c10bfea7548880272353f67a8aefb83",
+  "outputSHA256": "510ca72ce65c14e8f64df4aef218a677f0e671f2bb8597cc7e9cea6e074b3b8c",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

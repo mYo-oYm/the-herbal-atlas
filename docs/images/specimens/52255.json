@@ -1,0 +1,22 @@
+{
+  "id": "52255",
+  "imageName": "GA0003558a00_01白鮮皮",
+  "sourceSpecimen": "GA0003558a00",
+  "sourceName": "白鮮皮",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52255&imageName=GA0003558a00_01%E7%99%BD%E9%AE%AE%E7%9A%AE",
+  "sourceSize": [
+    6720,
+    4480
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "4ad76f0cea387600ef54d621525d36e68ed726702002539c47de0d48bfde0101",
+  "outputSHA256": "3ce350395f561bc3456f6d902bff340d4a7b653f6dace86cede903d49e6af2c8",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

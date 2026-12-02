@@ -1,0 +1,22 @@
+{
+  "id": "52548",
+  "imageName": "GB0001186a00_01粉防己.JPG",
+  "sourceSpecimen": "GB0001186a00",
+  "sourceName": "粉防己",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52548&imageName=GB0001186a00_01%E7%B2%89%E9%98%B2%E5%B7%B1.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "f898aa9ce3a62d6b1073aef9168ce319a7696778e6aa25a14ea4176f70f97a1e",
+  "outputSHA256": "05069356ad1e171b96359754219c21d3b8683bed6c91ce66b58e9d6b29d74c97",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

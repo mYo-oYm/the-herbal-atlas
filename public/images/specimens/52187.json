@@ -1,0 +1,22 @@
+{
+  "id": "52187",
+  "imageName": "GA0003452a00_02黃柏",
+  "sourceSpecimen": "GA0003452a00",
+  "sourceName": "黃柏",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52187&imageName=GA0003452a00_02%E9%BB%83%E6%9F%8F",
+  "sourceSize": [
+    6720,
+    4480
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "23dd52fb1e7ebe838ddeb2b080607c6bcb416b1074941b8c44c360bb5ddfb805",
+  "outputSHA256": "d94a8a8c34d35101c43e1ea3193c5c498d3374ed5e4b3e6a35a31fa50ad9e667",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

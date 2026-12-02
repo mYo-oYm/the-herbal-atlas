@@ -1,0 +1,22 @@
+{
+  "id": "52513",
+  "imageName": "GB0001003a00_02珊瑚菜.jpg",
+  "sourceSpecimen": "GB0001003a00",
+  "sourceName": "珊瑚菜",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52513&imageName=GB0001003a00_02%E7%8F%8A%E7%91%9A%E8%8F%9C.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "4cd38ea4287137cbbc9fb8ff58f723e42f81585c1ace7003aa63c4d12a10064f",
+  "outputSHA256": "b372cc16c06223015f4547ccb3c4e94060f4754e29d5a50bb1e67ae4f49090f5",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

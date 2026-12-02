@@ -1,0 +1,53 @@
+{
+  "sourceArchive": "ga0000749a00.zip",
+  "sourceSHA256": "14cdd4c6e614b42060a559d9e569e60924d39663b6e0f06fd34e345b4eb19a21",
+  "sourceOBJ": "Semen_Myristicae_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Semen_Myristicae_8192_virtual.obj",
+      "bytes": 5519832
+    },
+    {
+      "name": "Semen_Myristicae_8192_virtual.mtl",
+      "bytes": 474
+    },
+    {
+      "name": "Semen_Myristicae_8192_virtual.jpg",
+      "bytes": 7103518
+    }
+  ],
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 158838,
+  "triangleCount": 53016,
+  "sourceMaterials": [
+    "Semen_Myristicae"
+  ],
+  "texture": {
+    "sourceFile": "Semen_Myristicae_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "outputBytes": 6566784,
+  "outputSHA256": "9baa08629bda6990dbe0dd340537dd8504baba76962b4e9d1f299ed129a6d8e3",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 3981872,
+  "compressedOutputSHA256": "303ae308947cc8cc5f287acef3a8ca8479ec2a230a72ddaf4a83b791634bb7c7"
+}

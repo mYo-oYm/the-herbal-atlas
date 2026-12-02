@@ -1,0 +1,22 @@
+{
+  "id": "52210",
+  "imageName": "GA0003532a00_胡黃連",
+  "sourceSpecimen": "GA0003532a00",
+  "sourceName": "胡黃連",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52210&imageName=GA0003532a00_%E8%83%A1%E9%BB%83%E9%80%A3",
+  "sourceSize": [
+    6720,
+    4480
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "2b8bcfdf03300a06ef30d23566c96edd9d3c20bd91db61ccdd3a02a2f5ac015f",
+  "outputSHA256": "b25dabb3874ab495eb9605414822e6ce526a0c94c93c94bf65200d88f1f4c967",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

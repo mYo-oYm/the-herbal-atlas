@@ -1,0 +1,7 @@
+*.glb binary -delta
+*.bin binary -delta
+*.png binary -delta
+*.jpg binary -delta
+*.webp binary -delta
+*.woff2 binary -delta
+*.ttf binary -delta

@@ -1,0 +1,22 @@
+{
+  "id": "67049",
+  "imageName": "GB0000937a00_03紫花前胡.jpg",
+  "sourceSpecimen": "GB0000937a00",
+  "sourceName": "紫花前胡",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=67049&imageName=GB0000937a00_03%E7%B4%AB%E8%8A%B1%E5%89%8D%E8%83%A1.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "07076cb9ca75a32112e47d22f4436448f6970d2afcd42ac79aa7448eb9d8a21d",
+  "outputSHA256": "b2de25dbd825573e3186605716d701fc745cfa34c9e397694dc2e0fe37440fcc",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

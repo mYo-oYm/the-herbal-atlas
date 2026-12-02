@@ -1,0 +1,22 @@
+{
+  "id": "52417",
+  "imageName": "GB0000041a00_02澤瀉.jpg",
+  "sourceSpecimen": "GB0000041a00",
+  "sourceName": "東方澤瀉",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52417&imageName=GB0000041a00_02%E6%BE%A4%E7%80%89.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "fdc6a4ac304634ab92f806a513015e18708bc96e692bfab870873ab346e921ff",
+  "outputSHA256": "ade2f4a0414e6d0870634ebd7ee1469a617d0463f7fd15a80622dcafc4ae92e0",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

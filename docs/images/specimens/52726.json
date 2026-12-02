@@ -1,0 +1,22 @@
+{
+  "id": "52726",
+  "imageName": "GB0001359a00_01蒼耳.JPG",
+  "sourceSpecimen": "GB0001359a00",
+  "sourceName": "蒼耳",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52726&imageName=GB0001359a00_01%E8%92%BC%E8%80%B3.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "09caed8e8fbc99c23a72b66ac0de434659336ce7b7977662978d045bba0aa92b",
+  "outputSHA256": "5026b1eaff414887edb45efd7e44518243a963822e45e205e297a79bfa986bba",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

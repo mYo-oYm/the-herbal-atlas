@@ -1,0 +1,22 @@
+{
+  "id": "52435",
+  "imageName": "GB0000393a00_02細柱五加.jpg",
+  "sourceSpecimen": "GB0000393a00",
+  "sourceName": "細柱五加",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52435&imageName=GB0000393a00_02%E7%B4%B0%E6%9F%B1%E4%BA%94%E5%8A%A0.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "ea80b85adbebfaffc5035516d6a919292c23a7174330ba9d248467baf149d597",
+  "outputSHA256": "e7d643f2b4e0ea07920de1db287ea4c81674ae08d17b83ec74eef33baec82a3b",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

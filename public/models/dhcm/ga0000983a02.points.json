@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "label"
+  ],
+  "excludedSourceFaces": 2,
+  "sourceArchiveSHA256": "f0bc47ec541781b95df19ece45585fc632017d5cdb12e19609cc1420e9e46afc",
+  "sourceTextures": [
+    "D:/odrive/OneDrive/Work/04. GCMTI/03. Procurement/03. Chm 3D Models/03. 3D Phase 2/Deliverables/06_Flos Lonicerae/Flos_Lonicerae_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "3b60f74bebfae95fc3e5601a646438aa5292c5d9b84b92bfd4e4bc724f74d197"
+}

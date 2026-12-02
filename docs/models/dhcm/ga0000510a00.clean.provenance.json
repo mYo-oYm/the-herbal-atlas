@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0000510a00.zip",
+  "sourceSHA256": "c8dd8c6b429eaa80cf305e86f0896144032bc1ddeffd35310eaae5d785b6e11f",
+  "sourceOBJ": "Rhizoma_Ligustici_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Rhizoma_Ligustici_8192_virtual.jpg",
+      "bytes": 12424228
+    },
+    {
+      "name": "Rhizoma_Ligustici_8192_virtual.mtl",
+      "bytes": 492
+    },
+    {
+      "name": "Rhizoma_Ligustici_8192_virtual.obj",
+      "bytes": 37212095
+    }
+  ],
+  "excludedObjects": [
+    "Label"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 370936,
+  "triangleCount": 334633,
+  "sourceMaterials": [
+    "Rhizoma_Lingustici_decimate"
+  ],
+  "texture": {
+    "sourceFile": "Rhizoma_Ligustici_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Rhizoma_Ligustici_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 17068436,
+  "outputSHA256": "c326e5a6092fb6b4c3e6dd84e293e38bd5e1a7126b610f0bf5a43b2b953047b7",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 10724016,
+  "compressedOutputSHA256": "da9fed66181605bbd870457189a33128a5bf830bed39a211a3caba1dbedc3b41"
+}

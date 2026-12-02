@@ -1,0 +1,22 @@
+{
+  "id": "51906",
+  "imageName": "GA0000694a00_02亞麻子.JPG",
+  "sourceSpecimen": "GA0000694a00",
+  "sourceName": "亞麻子",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51906&imageName=GA0000694a00_02%E4%BA%9E%E9%BA%BB%E5%AD%90.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "365b944adab2eefd911365a55a0b32316e1bd99d0d9c82355c212517b3ce2444",
+  "outputSHA256": "7da515496792fb684d8b324397507c6120c847b0ee33e600c8dd1d8651403e84",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

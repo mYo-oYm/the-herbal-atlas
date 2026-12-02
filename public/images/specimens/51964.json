@@ -1,0 +1,22 @@
+{
+  "id": "51964",
+  "imageName": "GA0000736a00_01菊花.JPG",
+  "sourceSpecimen": "GA0000736a00",
+  "sourceName": "菊花",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51964&imageName=GA0000736a00_01%E8%8F%8A%E8%8A%B1.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "a6d33d2df2fa322eee6c4a294ded9fd8c32e03e85d19e3eea32a55329fa4de6e",
+  "outputSHA256": "4497ddf4083d05a988ffee73ce1fc914a7789157426d2c215a080b81108c73e8",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "51952",
+  "imageName": "GA0000726a00_01馬鞭草.JPG",
+  "sourceSpecimen": "GA0000726a00",
+  "sourceName": "馬鞭草",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51952&imageName=GA0000726a00_01%E9%A6%AC%E9%9E%AD%E8%8D%89.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "80d2961a46993bbb411628c0bb4de8d438f5635b15ae21b7e12fbac9237b291d",
+  "outputSHA256": "79036f79ef6298e108994ccef7e822843ddad8968230142a3c34757be31079b5",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

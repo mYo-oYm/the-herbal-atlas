@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "sourceArchiveSHA256": "a93194ff28bf0d69690e16d3fc64d75719a49a3cc6bfef76a89f418717041c32",
+  "sourceTextures": [
+    "Fructus_Rosae_laevigatae_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "c62e99399240917951eb352f790b4ea3147f1f68d2aef2dd5c30e793d16943bb"
+}

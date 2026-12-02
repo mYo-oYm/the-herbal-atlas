@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Label"
+  ],
+  "excludedSourceFaces": 1,
+  "sourceArchiveSHA256": "8808b3fbc667d3d0e764b10c5b78511fff2c49c45ce7ea928f6f5759c32aa4a6",
+  "sourceTextures": [
+    "Caulis_Spatholobi_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "a733fd08492ed8eddc09b52a359e29f1c3325c320287dd0c928539a5c0a1fcaf"
+}

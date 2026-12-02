@@ -1,0 +1,22 @@
+{
+  "id": "51889",
+  "imageName": "GA0000627a00_01升麻.JPG",
+  "sourceSpecimen": "GA0000627a00",
+  "sourceName": "升麻",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51889&imageName=GA0000627a00_01%E5%8D%87%E9%BA%BB.JPG",
+  "sourceSize": [
+    6720,
+    4480
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "21166a40250ee837dda617f7539116fe22ee7193b67fff412fb414eb6df8d14b",
+  "outputSHA256": "35c12ef7cf290232c0cd81e7c4a0a4ae1ecc8304a6c99227f84fad209e36b068",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

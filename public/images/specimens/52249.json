@@ -1,0 +1,22 @@
+{
+  "id": "52249",
+  "imageName": "GA0003556a00_01仙鶴草",
+  "sourceSpecimen": "GA0003556a00",
+  "sourceName": "仙鶴草",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52249&imageName=GA0003556a00_01%E4%BB%99%E9%B6%B4%E8%8D%89",
+  "sourceSize": [
+    6720,
+    4480
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "a5206d50c3bcd4aa01ac78805898e61696037a618ab992ae50bdd02dfb91d68f",
+  "outputSHA256": "9b43124a020b8fecceb5ed9992794f9c254a39091f8929fdcbe5903faab60410",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

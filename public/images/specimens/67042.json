@@ -1,0 +1,22 @@
+{
+  "id": "67042",
+  "imageName": "GB0000947a00_02五味子_taken.JPG",
+  "sourceSpecimen": "GB0000947a00",
+  "sourceName": "五味子",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=67042&imageName=GB0000947a00_02%E4%BA%94%E5%91%B3%E5%AD%90_taken.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "d7c81e69449d7e184b1bc3f8bfe90e4b4c9981744755dd79bd337eedfce8402c",
+  "outputSHA256": "9b6e8c73f1719b0e8444ba4bb837ba9a8a9881c1a8d4e0a017662ff33075602b",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

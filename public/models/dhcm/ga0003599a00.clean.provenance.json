@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0003599a00.zip",
+  "sourceSHA256": "dc1001b85f44dbf60bbabaddc77cd7c38b7c20ef43b8fd86c150ddf69aa6001f",
+  "sourceOBJ": "Fructus_Tribuli_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Fructus_Tribuli_8192_virtual.jpg",
+      "bytes": 6039939
+    },
+    {
+      "name": "Fructus_Tribuli_8192_virtual.mtl",
+      "bytes": 487
+    },
+    {
+      "name": "Fructus_Tribuli_8192_virtual.obj",
+      "bytes": 30024963
+    }
+  ],
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 230424,
+  "triangleCount": 290162,
+  "sourceMaterials": [
+    "Fructus_Tribuli_8192_virtual"
+  ],
+  "texture": {
+    "sourceFile": "Fructus_Tribuli_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Fructus_Tribuli_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 11444112,
+  "outputSHA256": "c50cee0924d603327641d815c266a3f939114b5a5b13dc5d454aa3e18fcde5e0",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 6412624,
+  "compressedOutputSHA256": "688b5397d02f2adedb7dfce04213197b0b5abad63871c21f5f292fc9d2180bd9"
+}

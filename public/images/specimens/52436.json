@@ -1,0 +1,22 @@
+{
+  "id": "52436",
+  "imageName": "GB0000398a00_01大花紅景天.JPG",
+  "sourceSpecimen": "GB0000398a00",
+  "sourceName": "大花紅景天",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52436&imageName=GB0000398a00_01%E5%A4%A7%E8%8A%B1%E7%B4%85%E6%99%AF%E5%A4%A9.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "774a460fb18e9c2e609190cce98cc8fdab663727c44a17cf3499cc8e46640d7d",
+  "outputSHA256": "b2a104eaa0b23bbec0b735a782a785f5b2f379d51d2729ec365b9f07131aa294",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

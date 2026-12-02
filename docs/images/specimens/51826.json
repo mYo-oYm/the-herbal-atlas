@@ -1,0 +1,22 @@
+{
+  "id": "51826",
+  "imageName": "GA0000395a00_01川赤芍.jpg",
+  "sourceSpecimen": "GA0000395a00",
+  "sourceName": "赤芍",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51826&imageName=GA0000395a00_01%E5%B7%9D%E8%B5%A4%E8%8A%8D.jpg",
+  "sourceSize": [
+    5358,
+    2927
+  ],
+  "webSize": [
+    2048,
+    1119
+  ],
+  "sourceSHA256": "714c9d8798239e11572c0e78ec547b94a4ac76f088c98cf6b795f2a0151711f1",
+  "outputSHA256": "09b6a1352d44442d799c12f4f8be3e23530227856bd8b8783e9e0c018e69bfb1",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

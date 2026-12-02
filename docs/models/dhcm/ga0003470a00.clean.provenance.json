@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0003470a00.zip",
+  "sourceSHA256": "ae24c60ea931590db6b3bc7a1f9348877c773cda4483b3c70986fb26a47cf873",
+  "sourceOBJ": "Rhizoma_Paridis_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Rhizoma_Paridis_8192_virtual.mtl",
+      "bytes": 253
+    },
+    {
+      "name": "Rhizoma_Paridis_8192_virtual.obj",
+      "bytes": 34703304
+    },
+    {
+      "name": "Rhizoma_Paridis_8192_virtual.JPG",
+      "bytes": 10959132
+    }
+  ],
+  "excludedObjects": [
+    "Rhizoma_Paridis_8192.001"
+  ],
+  "excludedSourceFaces": 291,
+  "vertexCount": 393871,
+  "triangleCount": 195378,
+  "sourceMaterials": [
+    "Rhizoma_Paridis_8192"
+  ],
+  "texture": {
+    "sourceFile": "Rhizoma_Paridis_8192_virtual.JPG",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Rhizoma_Paridis_8192_virtual.JPG",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 15889052,
+  "outputSHA256": "83d57748fbed30c9f5bd404cbf2419076126053a720640ad00d581ce07598f6e",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 10629664,
+  "compressedOutputSHA256": "aa5dcd07aa7a02a68d86ece68ab899efe358422de0d9088237557989ca3044d0"
+}

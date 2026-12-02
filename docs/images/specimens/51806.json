@@ -1,0 +1,22 @@
+{
+  "id": "51806",
+  "imageName": "GA0000369a00_03膜莢黃芪.jpg",
+  "sourceSpecimen": "GA0000369a00",
+  "sourceName": "黃芪",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51806&imageName=GA0000369a00_03%E8%86%9C%E8%8E%A2%E9%BB%83%E8%8A%AA.jpg",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "40d27afc3f81a092a6e4c7ae88903603353d817f226747dae46df1fae2261ebc",
+  "outputSHA256": "6785aed79f650fec64d86758ad1d2bf00bec180f9539759f9f048c14af18d7ec",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

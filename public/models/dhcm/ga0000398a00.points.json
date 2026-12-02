@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "sourceArchiveSHA256": "e3472e13892d3fea0e97133589f95f4f948720236a9365caef1ca3b9634f95de",
+  "sourceTextures": [
+    "Fructus_Quisqualis_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "2e655d496f084dbf344773ba48c9f29bcce79cebb2d0cb647f86965e3aad6eb7"
+}

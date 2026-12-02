@@ -1,0 +1,22 @@
+{
+  "id": "68524",
+  "imageName": "GA0003569a00_01車前子",
+  "sourceSpecimen": "GA0003569a00",
+  "sourceName": "車前子",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=68524&imageName=GA0003569a00_01%E8%BB%8A%E5%89%8D%E5%AD%90",
+  "sourceSize": [
+    6720,
+    4480
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "5a899b866359fd92a74e3b7318c603568ecdc262039c2f53713e054ee4c198e7",
+  "outputSHA256": "b92d37b8cfbd8c3716c1f7bc0f4b55c7130400f4b908ff90242d49e5aa8a5bf0",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

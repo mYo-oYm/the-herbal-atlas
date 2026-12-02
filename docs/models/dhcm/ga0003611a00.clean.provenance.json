@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0003611a00.zip",
+  "sourceSHA256": "68c4b763412fed3686d42d97240af497329ecffda37dbd342878c7f2e05e3e67",
+  "sourceOBJ": "Unprocessed_Radix_Aconiti_Lateralis_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Unprocessed_Radix_Aconiti_Lateralis_8192_virtual.jpg",
+      "bytes": 7326640
+    },
+    {
+      "name": "Unprocessed_Radix_Aconiti_Lateralis_8192_virtual.mtl",
+      "bytes": 293
+    },
+    {
+      "name": "Unprocessed_Radix_Aconiti_Lateralis_8192_virtual.obj",
+      "bytes": 34873658
+    }
+  ],
+  "excludedObjects": [
+    "Unprocessed_Radix_Aconiti_Lateralis_8192.001"
+  ],
+  "excludedSourceFaces": 3101,
+  "vertexCount": 403408,
+  "triangleCount": 179320,
+  "sourceMaterials": [
+    "Unprocessed_Radix_Aconiti_Lateralis_8192"
+  ],
+  "texture": {
+    "sourceFile": "Unprocessed_Radix_Aconiti_Lateralis_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Unprocessed_Radix_Aconiti_Lateralis_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 16140952,
+  "outputSHA256": "e6a7638280a07a6dcef3cb79a56b8cdd046b04a151788d97fa08bc299c8590e1",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 10781960,
+  "compressedOutputSHA256": "d600760a4d347f79d6c77fc6ed3c668695c26cc10701d4d894ec747631147340"
+}

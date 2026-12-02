@@ -1,0 +1,22 @@
+{
+  "id": "52439",
+  "imageName": "GB0000425a00_03酸棗.JPG",
+  "sourceSpecimen": "GB0000425a00",
+  "sourceName": "酸棗",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52439&imageName=GB0000425a00_03%E9%85%B8%E6%A3%97.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "ef960e1b4f12a6e11a53eb4c2e5d9cf8db5a18d59de38bf42acdda9defd49ae4",
+  "outputSHA256": "d491340b51c40f3e7a75ac336ebcaf8e8ed740b8ace6fdeaf94027323029c44a",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

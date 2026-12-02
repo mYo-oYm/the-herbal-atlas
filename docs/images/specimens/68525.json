@@ -1,0 +1,22 @@
+{
+  "id": "68525",
+  "imageName": "GA0000339a00_01槲寄生.JPG",
+  "sourceSpecimen": "GA0000339a00",
+  "sourceName": "槲寄生",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=68525&imageName=GA0000339a00_01%E6%A7%B2%E5%AF%84%E7%94%9F.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "3bff88f0cf1e8fb4e4aafa4ec38f71434e31c29507b1f59f34c93378e2754f44",
+  "outputSHA256": "683f47177e0d48c73b40d28e533ae3df371a64759f5d19c45ff3c4380a1905d8",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

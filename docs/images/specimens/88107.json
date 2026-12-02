@@ -1,0 +1,22 @@
+{
+  "id": "88107",
+  "imageName": "GB0000548a00_02楓香樹.jpg",
+  "sourceSpecimen": "GB0000548a00",
+  "sourceName": "楓香樹",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=88107&imageName=GB0000548a00_02%E6%A5%93%E9%A6%99%E6%A8%B9.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "761b9a3780567d4e4d620c9e7630009c110d7524e4401fe3062b472aa362485c",
+  "outputSHA256": "bd0d06a411eb6c398d02d14195450af525b8c2fdaeb598163cb37e9aef8c0e28",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

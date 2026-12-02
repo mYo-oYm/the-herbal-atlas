@@ -1,0 +1,22 @@
+{
+  "id": "52491",
+  "imageName": "GB0000821a00 _02大三葉升麻.jpg",
+  "sourceSpecimen": "GB0000821a00",
+  "sourceName": "大三葉升麻",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52491&imageName=GB0000821a00+_02%E5%A4%A7%E4%B8%89%E8%91%89%E5%8D%87%E9%BA%BB.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "732ac86f57d6365f90be5d451cee81d6fb9836240b0d9b7077ae13a33126bf1b",
+  "outputSHA256": "7ec9c61a0c1dc584c667f679057763e4b36a1315b69db44f252dbac831515ba3",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

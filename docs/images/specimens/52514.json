@@ -1,0 +1,22 @@
+{
+  "id": "52514",
+  "imageName": "GB0001006a00_02柴胡.jpg",
+  "sourceSpecimen": "GB0001006a00",
+  "sourceName": "柴胡",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52514&imageName=GB0001006a00_02%E6%9F%B4%E8%83%A1.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "e6fea2e5ab0064617382beaacf41ceadb39af66f92af3bcf310a16657561e0d2",
+  "outputSHA256": "373ae9bd613f4184d458ebf7fd38bd3712e43637b626e202a400d0d8027c0c62",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

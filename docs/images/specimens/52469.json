@@ -1,0 +1,22 @@
+{
+  "id": "52469",
+  "imageName": "GB0000658a00_02肉桂.jpg",
+  "sourceSpecimen": "GB0000658a00",
+  "sourceName": "肉桂",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52469&imageName=GB0000658a00_02%E8%82%89%E6%A1%82.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "aefb9d45aeb88b13bf08cc235782cc30943974370364faeffed25316c2eb5cf2",
+  "outputSHA256": "51c5c82ff814b9bdc6d92a56f23c554262f835dd876a8eb90b93086ba145f931",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

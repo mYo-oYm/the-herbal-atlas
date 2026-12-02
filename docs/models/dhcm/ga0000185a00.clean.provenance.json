@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0000185a00.zip",
+  "sourceSHA256": "659a72d6d8ebf7b4c9d08f820ca84228b776f7b107983177687e40034d429e39",
+  "sourceOBJ": "Rhizoma_Chuanxiong_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Rhizoma_Chuanxiong_8192_virtual.jpg",
+      "bytes": 11727619
+    },
+    {
+      "name": "Rhizoma_Chuanxiong_8192_virtual.mtl",
+      "bytes": 259
+    },
+    {
+      "name": "Rhizoma_Chuanxiong_8192_virtual.obj",
+      "bytes": 31540290
+    }
+  ],
+  "excludedObjects": [
+    "Rhizoma_Chuanxiong_8192.001"
+  ],
+  "excludedSourceFaces": 505,
+  "vertexCount": 368159,
+  "triangleCount": 168068,
+  "sourceMaterials": [
+    "Rhizoma_Chuanxiong_8192"
+  ],
+  "texture": {
+    "sourceFile": "Rhizoma_Chuanxiong_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Rhizoma_Chuanxiong_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 15357948,
+  "outputSHA256": "0b3961fd2b264421bae55c7828ffde025c6293d318a5fadda280595647854628",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 10611996,
+  "compressedOutputSHA256": "97e61798e13528837e6f601907b9955957eed734765940e787a1187ffa972a48"
+}

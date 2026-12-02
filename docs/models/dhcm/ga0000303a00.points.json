@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Label"
+  ],
+  "excludedSourceFaces": 1,
+  "sourceArchiveSHA256": "cf02a39bfaa8eb41852d76e4ab187315e5b1aaf03638b4e78197295eba7e4f76",
+  "sourceTextures": [
+    "Exocarpium_Citri_Grandis_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "7dcbe060920421930becbeadbbaf3380691b6da6ee26196d5634c892ed597c6e"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "52010",
+  "imageName": "GA0000780a00_01香附.JPG",
+  "sourceSpecimen": "GA0000780a00",
+  "sourceName": "香附",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52010&imageName=GA0000780a00_01%E9%A6%99%E9%99%84.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "a1a782b26bf8cc87377dea9db4e4b26bff7877710c77d4bb26f8ef6becf3dd17",
+  "outputSHA256": "564ead8ee55e245ab936ee0c3ba3d62bfe9f70931f5de56d395cc8657fc7a51d",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "sourceArchive": "ga0006699a00.zip",
+  "sourceSHA256": "38d798e6d02f7231d7c5615c098ba98c6db229295364b0361369506be861e1b9",
+  "sourceOBJ": "Periostracum_Cicadae_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Periostracum_Cicadae_8192_virtual.jpg",
+      "bytes": 10795145
+    },
+    {
+      "name": "Periostracum_Cicadae_8192_virtual.obj",
+      "bytes": 29668264
+    },
+    {
+      "name": "Periostracum_Cicadae_8192_virtual.mtl",
+      "bytes": 507
+    }
+  ],
+  "excludedObjects": [
+    "Label"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 252286,
+  "triangleCount": 281187,
+  "sourceMaterials": [
+    "Periostracum_Cicadae_8192_virtual"
+  ],
+  "texture": {
+    "sourceFile": "Periostracum_Cicadae_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88",
+    "decodeNote": "Full source decode before 2K resize"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Periostracum_Cicadae_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88",
+      "decodeNote": "Full source decode before 2K resize"
+    }
+  ],
+  "outputBytes": 12545936,
+  "outputSHA256": "08d3b56297e58a624700801808267f036e7efff394d291a2ea4d8da9a849784b",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 7535060,
+  "compressedOutputSHA256": "51d6a6bf770e26ca60737d1d060c4a005d0c6db385a68d47f084083a9b003c42"
+}

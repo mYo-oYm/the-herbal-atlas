@@ -1,0 +1,22 @@
+{
+  "id": "52510",
+  "imageName": "GB0000981a00_02銀杏.jpg",
+  "sourceSpecimen": "GB0000981a00",
+  "sourceName": "銀杏",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52510&imageName=GB0000981a00_02%E9%8A%80%E6%9D%8F.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "8b6e3ebcd68c4c13255fa3269b7d2fd0645102c0562a80c399f897749cbeb42d",
+  "outputSHA256": "39a3f6a33d95310eefcb5c0ccda568632781c85ccbab2639494c85f64531d16b",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

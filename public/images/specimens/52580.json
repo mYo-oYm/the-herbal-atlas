@@ -1,0 +1,22 @@
+{
+  "id": "52580",
+  "imageName": "GB0001403a00_01木賊.JPG",
+  "sourceSpecimen": "GB0001403a00",
+  "sourceName": "木賊",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52580&imageName=GB0001403a00_01%E6%9C%A8%E8%B3%8A.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "3a93666f42549aa44804462afcb6088e079ede296687ef74027e897adcfa8974",
+  "outputSHA256": "5fc81cc6a36a81dd2981293416a64fedd64f22d77ea8f92f23d95ad56ff98a82",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

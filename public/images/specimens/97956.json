@@ -1,0 +1,22 @@
+{
+  "id": "97956",
+  "imageName": "京大戟",
+  "sourceSpecimen": "GB0003931a00",
+  "sourceName": "大戟",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=97956&imageName=%E4%BA%AC%E5%A4%A7%E6%88%9F",
+  "sourceSize": [
+    4896,
+    7460
+  ],
+  "webSize": [
+    1344,
+    2048
+  ],
+  "sourceSHA256": "0bea7032aa0a7e808f7a224e50172ce6ace4332c2424cc7f2411f7ff5dfe31a6",
+  "outputSHA256": "13a928da8a7dd9fcac27780069ff066e77a7fda143d5be7110aa28a433e44d45",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

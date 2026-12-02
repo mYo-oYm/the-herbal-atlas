@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "sourceArchiveSHA256": "39852375d57ba9bbc4a3f36d014f6dfa181af2082f643a4fd9f8769c4164081a",
+  "sourceTextures": [
+    "Herba_Cynomorii_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "c9fe367af6b0a472338da4aafcc72edf88ed3b1d42b4b169563911b98c13c123"
+}

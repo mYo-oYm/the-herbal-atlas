@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "PH428.003"
+  ],
+  "excludedSourceFaces": 11701,
+  "sourceArchiveSHA256": "61e86e5f01c4ddf6ae6fbb031a08b72ce762f7f8d721c64c6c61c5c931e965a1",
+  "sourceTextures": [
+    "Rhizoma_Cibotii_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "3918d0d4929425d1001111c391b898b3961e5783350f18a195b953a1ce0a312c"
+}

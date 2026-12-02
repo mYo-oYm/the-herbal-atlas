@@ -1,0 +1,22 @@
+{
+  "id": "52451",
+  "imageName": "GB0000507a00_02徐長卿.jpg",
+  "sourceSpecimen": "GB0000507a00",
+  "sourceName": "徐長卿",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52451&imageName=GB0000507a00_02%E5%BE%90%E9%95%B7%E5%8D%BF.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "746eff0c7b219f49a1e6813a02a09e142bf591e6300d1b9af2237742962f3174",
+  "outputSHA256": "55abb202dec23767bd2fed708356a77a36e8bf963d0b53776f870d7f82967cd8",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

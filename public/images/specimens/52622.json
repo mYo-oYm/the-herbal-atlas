@@ -1,0 +1,22 @@
+{
+  "id": "52622",
+  "imageName": "GB0001614a00_02黃精",
+  "sourceSpecimen": "GB0001614a00",
+  "sourceName": "黃精",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52622&imageName=GB0001614a00_02%E9%BB%83%E7%B2%BE",
+  "sourceSize": [
+    5686,
+    8460
+  ],
+  "webSize": [
+    1376,
+    2048
+  ],
+  "sourceSHA256": "bb3a1842e81ed2ae41f0e0972215a0e0ef0dc4d74cae49ae17d9c26ffc564805",
+  "outputSHA256": "918f8b32b1e8269f2d9677c03c0dfa8883e83abfb7d6bd56b71789d2d9cabb83",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "52461",
+  "imageName": "GB0000611a00_02雞冠花.jpg",
+  "sourceSpecimen": "GB0000611a00",
+  "sourceName": "雞冠花",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52461&imageName=GB0000611a00_02%E9%9B%9E%E5%86%A0%E8%8A%B1.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "52699e0f06d8e284aa92d0e7903e05bb5aaebbf4cec9b2e7ba59c2549ea19fe4",
+  "outputSHA256": "b9723eec7e29fc8aceffb853b2c1e3d7f2181d1121c6949c23d85a51d198432e",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

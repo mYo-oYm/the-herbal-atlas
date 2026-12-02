@@ -1,0 +1,22 @@
+{
+  "id": "88104",
+  "imageName": "GB0001099a00_01兩面針.JPG",
+  "sourceSpecimen": "GB0001099a00",
+  "sourceName": "兩面針",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=88104&imageName=GB0001099a00_01%E5%85%A9%E9%9D%A2%E9%87%9D.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "0f7544e545b4ba36f9f6a20b1f7d5d31d7799150239a8875f0763abdf16dbd95",
+  "outputSHA256": "472d4b8cc684379d47d61c83f0591dacaa1fb02cf0afa7a6cd3015e00456d78d",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

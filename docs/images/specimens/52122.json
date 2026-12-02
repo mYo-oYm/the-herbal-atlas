@@ -1,0 +1,22 @@
+{
+  "id": "52122",
+  "imageName": "GA0000204a00_02牛蒡子",
+  "sourceSpecimen": "GA0000204a00",
+  "sourceName": "牛蒡子",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52122&imageName=GA0000204a00_02%E7%89%9B%E8%92%A1%E5%AD%90",
+  "sourceSize": [
+    5712,
+    4121
+  ],
+  "webSize": [
+    2048,
+    1478
+  ],
+  "sourceSHA256": "b76db088524ac48f6a93478d97f0e94cb5a4c3b771bde04884cc653d04f51a4d",
+  "outputSHA256": "23248f989ccf9c70040aae9c4616561ca7b934f5092ce277f8eebec621fcda68",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

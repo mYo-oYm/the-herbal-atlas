@@ -1,0 +1,22 @@
+{
+  "id": "52541",
+  "imageName": "GB0001158a00_01鱧腸.JPG",
+  "sourceSpecimen": "GB0001158a00",
+  "sourceName": "鱧腸",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52541&imageName=GB0001158a00_01%E9%B1%A7%E8%85%B8.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "f7717076cee900da0fae4ed0d9d56e8d9766929aaa69e6c70bd1f2100a0f7e58",
+  "outputSHA256": "954eb7c9f757f449905578c9a4dccf269355e852e9064b51f45f2f46bfee34e4",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

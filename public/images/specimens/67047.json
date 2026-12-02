@@ -1,0 +1,22 @@
+{
+  "id": "67047",
+  "imageName": "GB0000753a00_02廣金錢草.jpg",
+  "sourceSpecimen": "GB0000753a00",
+  "sourceName": "廣金錢草",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=67047&imageName=GB0000753a00_02%E5%BB%A3%E9%87%91%E9%8C%A2%E8%8D%89.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "2e4c4897acdef271ad587a331b2fbba12f7d866d1d9b0c433f005aad56232412",
+  "outputSHA256": "54dd9bb650b53049abbfa967c9d5b12a2b397295a049d9f0b175cc59a7170f8b",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

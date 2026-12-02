@@ -1,0 +1,22 @@
+{
+  "id": "51864",
+  "imageName": "GA0000545a00_01淡竹葉.jpg",
+  "sourceSpecimen": "GA0000545a00",
+  "sourceName": "淡竹葉",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51864&imageName=GA0000545a00_01%E6%B7%A1%E7%AB%B9%E8%91%89.jpg",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "886669adbe3ff8888a6f4be412e449f38d2638816165a6b1230e61b59dc58807",
+  "outputSHA256": "7f0206aa2f8b9ea5f0d9eb93299f9b0f913280f32dff829f1320370ceaeb0398",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

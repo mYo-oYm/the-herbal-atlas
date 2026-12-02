@@ -1,0 +1,53 @@
+{
+  "sourceArchive": "ga0000695a00.zip",
+  "sourceSHA256": "4ba5f558ac4dd49f4b33a84d7d58c133aac2ef0ade5f21c27a4cdbf9eda14075",
+  "sourceOBJ": "Semen_Hoveniae_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Semen_Hoveniae_8192_virtual.jpg",
+      "bytes": 2212251
+    },
+    {
+      "name": "Semen_Hoveniae_8192_virtual.mtl",
+      "bytes": 479
+    },
+    {
+      "name": "Semen_Hoveniae_8192_virtual.obj",
+      "bytes": 792206
+    }
+  ],
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 24556,
+  "triangleCount": 8208,
+  "sourceMaterials": [
+    "Semen_Hoveniae_8192_virtual"
+  ],
+  "texture": {
+    "sourceFile": "Semen_Hoveniae_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "outputBytes": 1323128,
+  "outputSHA256": "d552e795c757ba61990cb7648733ba4d17deb82f67ceae33a41e2d24506ca767",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 934736,
+  "compressedOutputSHA256": "9761a1d8651e057bb87cdf4fd956f1cd9669e613222f2a8d4ffce7ba8b33d73d"
+}

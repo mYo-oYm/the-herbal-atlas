@@ -1,0 +1,22 @@
+{
+  "id": "51950",
+  "imageName": "GA0000723a00_01田基黃.JPG",
+  "sourceSpecimen": "GA0000723a00",
+  "sourceName": "田基黃",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51950&imageName=GA0000723a00_01%E7%94%B0%E5%9F%BA%E9%BB%83.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "f5919bdbae47c45b54bfa0de7275c0893224f2b7e66bfe850696ed2a0d0670a8",
+  "outputSHA256": "47cb4d4bf6a7f26f345fc2cdedd958709799fd181adf95ec8e751ae3d0c19845",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

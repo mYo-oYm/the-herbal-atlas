@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Label"
+  ],
+  "excludedSourceFaces": 1,
+  "sourceArchiveSHA256": "38d798e6d02f7231d7c5615c098ba98c6db229295364b0361369506be861e1b9",
+  "sourceTextures": [
+    "Periostracum_Cicadae_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "a7d1df035a9a7137b9da369fb8edf5263e3a449b6e1401dd7728ccc336bf7cca"
+}

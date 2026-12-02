@@ -1,0 +1,22 @@
+{
+  "id": "52482",
+  "imageName": "GB0000740a00_02黃皮樹_original.jpg",
+  "sourceSpecimen": "GB0000740a00",
+  "sourceName": "黃皮樹",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52482&imageName=GB0000740a00_02%E9%BB%83%E7%9A%AE%E6%A8%B9_original.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "0d0f052ef9008f0888f7b2dcbedf4a8e61c45d916049e85c165a95dfb0e196cf",
+  "outputSHA256": "a637fde58cd0b7b9dc27a78cb4a20b7026a0f9842902a628a9ba9769de3fda47",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

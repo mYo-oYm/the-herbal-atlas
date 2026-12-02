@@ -1,0 +1,22 @@
+{
+  "id": "51910",
+  "imageName": "GA0000697a00_01蛇床子.JPG",
+  "sourceSpecimen": "GA0000697a00",
+  "sourceName": "蛇床子",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51910&imageName=GA0000697a00_01%E8%9B%87%E5%BA%8A%E5%AD%90.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "fc1629536427ec90449c5566c66922a2333bf70410f28450a35a17d5cbc29329",
+  "outputSHA256": "973897194addcfca0bceecfa2031e02fa9854f968b7bf624783a51c0ccea1b62",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

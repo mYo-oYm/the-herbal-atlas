@@ -1,0 +1,22 @@
+{
+  "id": "52062",
+  "imageName": "GA0000205a00_02枳殼",
+  "sourceSpecimen": "GA0000205a00",
+  "sourceName": "枳殼",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52062&imageName=GA0000205a00_02%E6%9E%B3%E6%AE%BC",
+  "sourceSize": [
+    8496,
+    5768
+  ],
+  "webSize": [
+    2048,
+    1390
+  ],
+  "sourceSHA256": "0b37e63b2b38962c9b7038f99d561eef3d1003d0b8985cf5f75592ce5c7e136b",
+  "outputSHA256": "8a14eeb8ef442713c5fda48cd920d2f04e8f814d2e57ace1e781e13ab5269edd",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

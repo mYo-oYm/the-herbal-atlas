@@ -1,0 +1,22 @@
+{
+  "id": "52625",
+  "imageName": "GB0001790a00_02天冬",
+  "sourceSpecimen": "GB0001790a00",
+  "sourceName": "天冬",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52625&imageName=GB0001790a00_02%E5%A4%A9%E5%86%AC",
+  "sourceSize": [
+    5384,
+    8364
+  ],
+  "webSize": [
+    1318,
+    2048
+  ],
+  "sourceSHA256": "22caf8f9f96d0aac2059fe462cd6d7542868e76272c11cad971328b13b5928af",
+  "outputSHA256": "1b94ff138c4026e093cff83406bc76d9049150e53d84d900cc78f77f38145bfe",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

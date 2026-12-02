@@ -1,0 +1,22 @@
+{
+  "id": "117988",
+  "imageName": "GA0000279a00_03白花前胡",
+  "sourceSpecimen": "GA0000279a00",
+  "sourceName": "前胡",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=117988&imageName=GA0000279a00_03%E7%99%BD%E8%8A%B1%E5%89%8D%E8%83%A1",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "57c11a57f20bc2912559f17210268223843c75e279ab6b98f45de97182f6941b",
+  "outputSHA256": "261b1ed0de5b743d60d99c9627eacb810a526220c6ab88b68f9325cc2fab45f8",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

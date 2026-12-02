@@ -1,0 +1,22 @@
+{
+  "id": "88012",
+  "imageName": "GA0004303a00 月季花",
+  "sourceSpecimen": "GA0004303a00",
+  "sourceName": "月季花",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=88012&imageName=GA0004303a00+%E6%9C%88%E5%AD%A3%E8%8A%B1",
+  "sourceSize": [
+    5168,
+    3448
+  ],
+  "webSize": [
+    2048,
+    1366
+  ],
+  "sourceSHA256": "fc334326d6716fd17411e9d702ecae1af2e529ed47e70e5266662802b802f601",
+  "outputSHA256": "2e5592d3e11cbc3ad12de559bba5e28c6fa3558016944102730dbd25f65b81f9",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

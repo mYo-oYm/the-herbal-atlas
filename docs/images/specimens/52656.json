@@ -1,0 +1,22 @@
+{
+  "id": "52656",
+  "imageName": "GB0000168a00_02川貝母",
+  "sourceSpecimen": "GB0000168a00",
+  "sourceName": "川貝母",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52656&imageName=GB0000168a00_02%E5%B7%9D%E8%B2%9D%E6%AF%8D",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "dcc03bd7d75575bde71b5679d3d0444fed42fc3abfb51592e52fd416879d1d9c",
+  "outputSHA256": "b6c162777645742547c2245972c39ad8d23df9b9a0d6898ddc8dbc519d180146",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

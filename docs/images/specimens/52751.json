@@ -1,0 +1,22 @@
+{
+  "id": "52751",
+  "imageName": "GA0000392a00_01凹葉厚樸.jpg",
+  "sourceSpecimen": "GA0000392a00",
+  "sourceName": "厚朴",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52751&imageName=GA0000392a00_01%E5%87%B9%E8%91%89%E5%8E%9A%E6%A8%B8.jpg",
+  "sourceSize": [
+    6720,
+    4480
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "5336ab03684df77e51cd1d1fc9152f78d0c941a96bab0b2114a9c21b041b09a2",
+  "outputSHA256": "aac916d904b4c117e7c4e239973415adf06f064c138d3c61d1b6ee21e0b2f65e",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

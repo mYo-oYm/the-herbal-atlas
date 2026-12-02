@@ -1,0 +1,22 @@
+{
+  "id": "52635",
+  "imageName": "GB0001826a00_01爪哇白豆蔻",
+  "sourceSpecimen": "GB0001826a00",
+  "sourceName": "爪哇白豆蔻",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52635&imageName=GB0001826a00_01%E7%88%AA%E5%93%87%E7%99%BD%E8%B1%86%E8%94%BB",
+  "sourceSize": [
+    5648,
+    8436
+  ],
+  "webSize": [
+    1371,
+    2048
+  ],
+  "sourceSHA256": "dafb582b01909530e8a8d430037cdb2254e27e93a4b3750f74a23bada86305bd",
+  "outputSHA256": "5684c8de04ac6b2a3094249e486c059b6a92a4d47be0cb94abc9b39467cf6b6d",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "52616",
+  "imageName": "GB0001738a00_01粗莖鱗毛蕨.JPG",
+  "sourceSpecimen": "GB0001738a00",
+  "sourceName": "粗莖鱗毛蕨",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52616&imageName=GB0001738a00_01%E7%B2%97%E8%8E%96%E9%B1%97%E6%AF%9B%E8%95%A8.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "de5df599758d249a406b40fa9434bbce0b3ac8c06fcc2d8b42ac8ad5371f60cc",
+  "outputSHA256": "443e85772853b4178fccf54f217e80efc7142d018302f45f995c3353f712ac45",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

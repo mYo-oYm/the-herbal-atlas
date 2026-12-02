@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "PH428.003"
+  ],
+  "excludedSourceFaces": 11701,
+  "sourceArchiveSHA256": "5d207f9c23b51970126466863c95233b85df4a57d0ed2fcfc93a94ab22aadbbf",
+  "sourceTextures": [
+    "Cinnamomi_Cortex_8192.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "4d647052dd94c2683ca5f70a375b4127d5b4d90081ed5141b5407a9a638d5519"
+}

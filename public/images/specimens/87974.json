@@ -1,0 +1,22 @@
+{
+  "id": "87974",
+  "imageName": "GA0000544a00_01人參葉.jpg",
+  "sourceSpecimen": "GA0000544a00",
+  "sourceName": "人參葉",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=87974&imageName=GA0000544a00_01%E4%BA%BA%E5%8F%83%E8%91%89.jpg",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "74e859f64c03f661e00584f778f236c98a07de42c6a70a7d5c9ffc592ebfa267",
+  "outputSHA256": "f9f0bcd2fd1802fa258c895c978a4e462c58be4d7bdccee8d8bdb8e5dc13ad06",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

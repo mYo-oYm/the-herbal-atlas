@@ -1,0 +1,22 @@
+{
+  "id": "52276",
+  "imageName": "GA0003565a00_01艾葉",
+  "sourceSpecimen": "GA0003565a00",
+  "sourceName": "艾葉",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52276&imageName=GA0003565a00_01%E8%89%BE%E8%91%89",
+  "sourceSize": [
+    6720,
+    4480
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "f5c8653f2f5403e454aea9f66e18429b14b970d317bac118bbde4311cb1d18fd",
+  "outputSHA256": "ba7b039e8e28c3c681f2e11d075b026b518784cbc0b439033ae78a554004717e",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

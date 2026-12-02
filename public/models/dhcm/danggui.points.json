@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Radix_Angelicae_Sinensis_8192.001"
+  ],
+  "excludedSourceFaces": 192,
+  "sourceArchiveSHA256": "399c89756a291efc0fc53fa5f483baaadb1b0685a75a4152f19547dd7f96422a",
+  "sourceTextures": [
+    "Radix_Angelicae_Sinensis_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "83481cdc91fcef6b7d88ac988be043565edc883972eabbf1f7b7ef8127102b8c"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "51936",
+  "imageName": "GA0000714a00_01墨旱蓮.JPG",
+  "sourceSpecimen": "GA0000714a00",
+  "sourceName": "墨旱蓮",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51936&imageName=GA0000714a00_01%E5%A2%A8%E6%97%B1%E8%93%AE.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "bb41f33633fb5ef90551c86dee9c261d94836cbccc76e378d3b5909d2dac4629",
+  "outputSHA256": "821091ffe1fc3607a1a0431fd170a23c282e23588d01180afba7ee679f0a467c",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

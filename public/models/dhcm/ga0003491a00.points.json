@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Label"
+  ],
+  "excludedSourceFaces": 1,
+  "sourceArchiveSHA256": "b49bc30d05b0adebc8d6bd595aa6f244c742a6329ce7d0d57603255b10d5bf3d",
+  "sourceTextures": [
+    "Ziziphi_Spinosae_Semen_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "3340aa3dfe9da018b6d5043ecdb119935d11be140903886632c61b85a1f5bb0a"
+}

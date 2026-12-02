@@ -1,0 +1,22 @@
+{
+  "id": "52584",
+  "imageName": "GB0001432a00_01狹葉番瀉.JPG",
+  "sourceSpecimen": "GB0001432a00",
+  "sourceName": "狹葉番瀉",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52584&imageName=GB0001432a00_01%E7%8B%B9%E8%91%89%E7%95%AA%E7%80%89.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "e8c296e58725115e33d7d9365fca70c7c160c25640d14aeb6ebd10ce58b50b37",
+  "outputSHA256": "ec9af51fb3d35f1a055befea231bb39327cf78a86604a0d45d94a69e4f940bab",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

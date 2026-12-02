@@ -1,0 +1,22 @@
+{
+  "id": "68523",
+  "imageName": "GA0003587a00_01益智",
+  "sourceSpecimen": "GA0003587a00",
+  "sourceName": "益智",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=68523&imageName=GA0003587a00_01%E7%9B%8A%E6%99%BA",
+  "sourceSize": [
+    6720,
+    4480
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "389c7e2ffba2f7d4d9d10819bdfe7d8a215fc4e5a3cebd3f1e69eb0f0fe13ccf",
+  "outputSHA256": "f4f9dff372a486bf1ea9b9502c675f899451a12c5611b92169094fccc5481a09",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

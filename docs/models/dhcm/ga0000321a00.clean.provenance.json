@@ -1,0 +1,73 @@
+{
+  "sourceArchive": "ga0000321a00.zip",
+  "sourceSHA256": "46d074ab12deb7274060af17ae4b3346b66c550f42958abc9c9d87fa6fd64ed2",
+  "sourceOBJ": "Radix_Isatidis_8192_virtual.obj",
+  "members": [
+    {
+      "name": "PH000_virtual.png",
+      "bytes": 1582621
+    },
+    {
+      "name": "Radix_Isatidis_8192.jpg",
+      "bytes": 21110818
+    },
+    {
+      "name": "Radix_Isatidis_8192_virtual.mtl",
+      "bytes": 477
+    },
+    {
+      "name": "Radix_Isatidis_8192_virtual.obj",
+      "bytes": 33978037
+    }
+  ],
+  "excludedObjects": [
+    "PH428.003"
+  ],
+  "excludedSourceFaces": 11701,
+  "vertexCount": 354633,
+  "triangleCount": 198662,
+  "sourceMaterials": [
+    "Radix_Isatidis_8192"
+  ],
+  "texture": {
+    "sourceFile": "Radix_Isatidis_8192.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88",
+    "decodeNote": "Full source decode before 2K resize"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Radix_Isatidis_8192.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88",
+      "decodeNote": "Full source decode before 2K resize"
+    }
+  ],
+  "outputBytes": 15131704,
+  "outputSHA256": "0e4dfc5083ba927aa3dd79925b84169b8d254f51a6cd59a777c45f8db73e7d60",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 9913260,
+  "compressedOutputSHA256": "472346f41f4b87e6259daf107fc82b43b416b6456cfc549a658eec1f4530e7e2"
+}

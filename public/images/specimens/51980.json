@@ -1,0 +1,22 @@
+{
+  "id": "51980",
+  "imageName": "GA0000752a00_03瓜蔞皮.JPG",
+  "sourceSpecimen": "GA0000752a00",
+  "sourceName": "瓜蔞皮",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51980&imageName=GA0000752a00_03%E7%93%9C%E8%94%9E%E7%9A%AE.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "77f3f077300a651cef573aa045a9080a4aab72b6894386083cfb070140f8a459",
+  "outputSHA256": "3f0c104f535312822216e1b51eb2d2bb007e22e84a39734cb028549f883a4786",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

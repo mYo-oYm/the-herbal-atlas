@@ -1,0 +1,75 @@
+{
+  "sourceArchive": "ga0000173a00.zip",
+  "sourceSHA256": "83825b357d7d52e9a03dc323905847e9186790a6ec2d305a5d8827207fe66890",
+  "sourceOBJ": "Radix_Saposhnikoviae_8192_virtual.obj",
+  "members": [
+    {
+      "name": "PH000_virtual.png",
+      "bytes": 1582621
+    },
+    {
+      "name": "Radix_Saposhnikoviae_8192.jpg",
+      "bytes": 5777731
+    },
+    {
+      "name": "Radix_Saposhnikoviae_8192_virtual.jpg",
+      "bytes": 5777731
+    },
+    {
+      "name": "Radix_Saposhnikoviae_8192_virtual.mtl",
+      "bytes": 496
+    },
+    {
+      "name": "Radix_Saposhnikoviae_8192_virtual.obj",
+      "bytes": 37889421
+    }
+  ],
+  "excludedObjects": [
+    "PH428.003"
+  ],
+  "excludedSourceFaces": 11701,
+  "vertexCount": 419628,
+  "triangleCount": 198747,
+  "sourceMaterials": [
+    "Radix_Saposhnikoviae_8192"
+  ],
+  "texture": {
+    "sourceFile": "Radix_Saposhnikoviae_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Radix_Saposhnikoviae_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 16646720,
+  "outputSHA256": "4dffbf0708451cb2b2919453f4bdfa474bffa6320466af3907cceece196d29d8",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 11400288,
+  "compressedOutputSHA256": "06b30981be688eac8ab15e8baec49250d6c319fd6409815ba2a997811f26c42f"
+}

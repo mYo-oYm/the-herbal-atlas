@@ -1,0 +1,22 @@
+{
+  "id": "52688",
+  "imageName": "GB0000892a00_02天麻.jpg",
+  "sourceSpecimen": "GB0000892a00",
+  "sourceName": "天麻",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52688&imageName=GB0000892a00_02%E5%A4%A9%E9%BA%BB.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "c3d4d42bfd974637425a84d4c7301c9adc6cd5e5d07ecb3da0e20c31c8884a42",
+  "outputSHA256": "5414698cc0d10922700b806b661863d21b4d620af38b76ed993c45b722621a14",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

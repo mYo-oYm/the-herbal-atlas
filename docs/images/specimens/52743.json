@@ -1,0 +1,22 @@
+{
+  "id": "52743",
+  "imageName": "GA0000366a00_01脹果甘草.JPG",
+  "sourceSpecimen": "GA0000366a00",
+  "sourceName": "甘草",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52743&imageName=GA0000366a00_01%E8%84%B9%E6%9E%9C%E7%94%98%E8%8D%89.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "370e0e5bd44a6b5551b248945db175652f5eb891682b960c40b5c246f52105e2",
+  "outputSHA256": "209aa8d5f8ef0bbdb4ca5adc52bc956c889b71d6e1384baa82a3ee5671c44d41",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

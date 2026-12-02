@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "sourceArchiveSHA256": "5864346f5fb9481222c3b7f819c95467702674df0a43f712c464af93436998b2",
+  "sourceTextures": [
+    "Stigma_Corci_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "19e0671cdb742acf3acb2803b4b1ba653f67781f8d5087347c3b6f73c593d717"
+}

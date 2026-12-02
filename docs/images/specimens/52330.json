@@ -1,0 +1,22 @@
+{
+  "id": "52330",
+  "imageName": "GA0003591a00_01草豆蒄",
+  "sourceSpecimen": "GA0003591a00",
+  "sourceName": "草豆蔻",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52330&imageName=GA0003591a00_01%E8%8D%89%E8%B1%86%E8%92%84",
+  "sourceSize": [
+    6720,
+    4480
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "9c62ab0d563ff1455cffaf3538e03334c6ec65dfade11ec1e10b67b2eb6f60a7",
+  "outputSHA256": "3025ae3ed4dbf621a9bc1eedd4f1648bab89e0e65b12706809b86be79b706e7e",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

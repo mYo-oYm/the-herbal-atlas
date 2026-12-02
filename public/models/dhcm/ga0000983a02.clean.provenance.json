@@ -1,0 +1,53 @@
+{
+  "sourceArchive": "ga0000983a02.zip",
+  "sourceSHA256": "f0bc47ec541781b95df19ece45585fc632017d5cdb12e19609cc1420e9e46afc",
+  "sourceOBJ": "Flos_Lonicerae_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Flos_Lonicerae_8192_virtual.jpg",
+      "bytes": 2648782
+    },
+    {
+      "name": "Flos_Lonicerae_8192_virtual.mtl",
+      "bytes": 356
+    },
+    {
+      "name": "Flos_Lonicerae_8192_virtual.obj",
+      "bytes": 1609884
+    }
+  ],
+  "excludedObjects": [
+    "label"
+  ],
+  "excludedSourceFaces": 2,
+  "vertexCount": 9973,
+  "triangleCount": 18936,
+  "sourceMaterials": [
+    "material_0"
+  ],
+  "texture": {
+    "sourceFile": "Flos_Lonicerae_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "outputBytes": 1019092,
+  "outputSHA256": "03a070741c18001f85c65f975514426ddce829d34ffc863512c49f5016a02810",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 732104,
+  "compressedOutputSHA256": "877b6def74ffb2028b4b9b9216205a4d859b29167db013550bcd914cbccb3c25"
+}

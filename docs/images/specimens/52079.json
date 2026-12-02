@@ -1,0 +1,22 @@
+{
+  "id": "52079",
+  "imageName": "GA0000740a00_06三棱",
+  "sourceSpecimen": "GA0000740a00",
+  "sourceName": "三棱",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52079&imageName=GA0000740a00_06%E4%B8%89%E6%A3%B1",
+  "sourceSize": [
+    8552,
+    5616
+  ],
+  "webSize": [
+    2048,
+    1345
+  ],
+  "sourceSHA256": "6089c6a0624e041a4f976d951d6c7af8269b37a872a12b49888de02cec3cb22f",
+  "outputSHA256": "f7b723334a454a9286fce2c4a770ad5a4c8fd546affe21c6c32d68d984724676",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

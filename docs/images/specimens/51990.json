@@ -1,0 +1,22 @@
+{
+  "id": "51990",
+  "imageName": "GA0000767a00_01王不留行.JPG",
+  "sourceSpecimen": "GA0000767a00",
+  "sourceName": "王不留行",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51990&imageName=GA0000767a00_01%E7%8E%8B%E4%B8%8D%E7%95%99%E8%A1%8C.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "2cc137c7638b83e6605e728338ed45e92f9fe79bf34964b53378576ff82da042",
+  "outputSHA256": "ec7ab0bff85bc1c0b59225a24f2d71fe0e97cc4b3d197c766d92d1ead3532422",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

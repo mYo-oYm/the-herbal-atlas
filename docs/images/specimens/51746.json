@@ -1,0 +1,22 @@
+{
+  "id": "51746",
+  "imageName": "GA0000181a00_01川木通.JPG",
+  "sourceSpecimen": "GA0000181a00",
+  "sourceName": "川木通",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51746&imageName=GA0000181a00_01%E5%B7%9D%E6%9C%A8%E9%80%9A.JPG",
+  "sourceSize": [
+    6768,
+    4512
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "8a93899268e80cde71a62c3a82b73da67b22b157864cbd99d98a2bb32be1e75a",
+  "outputSHA256": "790cab420ef288fd5dc3d8288723f80d8aa42f3731c031913496de3d61fb6d21",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

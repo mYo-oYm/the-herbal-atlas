@@ -1,0 +1,53 @@
+{
+  "sourceArchive": "ga0000682a00.zip",
+  "sourceSHA256": "5864346f5fb9481222c3b7f819c95467702674df0a43f712c464af93436998b2",
+  "sourceOBJ": "Stigma_Corci_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Stigma_Corci_8192_virtual.obj",
+      "bytes": 1581398
+    },
+    {
+      "name": "Stigma_Corci_8192_virtual.mtl",
+      "bytes": 475
+    },
+    {
+      "name": "Stigma_Corci_8192_virtual.jpg",
+      "bytes": 2843245
+    }
+  ],
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 47956,
+  "triangleCount": 16014,
+  "sourceMaterials": [
+    "Stigma_Corci_8192_virtual"
+  ],
+  "texture": {
+    "sourceFile": "Stigma_Corci_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "outputBytes": 2289840,
+  "outputSHA256": "d4db4c731e6ac82f12c950ce1d2d182e685b3ac43e45d3491c92b5613c5855bc",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 1540164,
+  "compressedOutputSHA256": "7c15b8d38bb40015358fa22b3c2681fdf46b864535fe7ff83c6bfa9de8e17af5"
+}

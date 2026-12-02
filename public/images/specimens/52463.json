@@ -1,0 +1,22 @@
+{
+  "id": "52463",
+  "imageName": "GB0000620a00_02拳參.jpg",
+  "sourceSpecimen": "GB0000620a00",
+  "sourceName": "拳參",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52463&imageName=GB0000620a00_02%E6%8B%B3%E5%8F%83.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "058b2d82c27825e274856db5db5de587be74e003b8e14c3a0016767b0276e246",
+  "outputSHA256": "4528f22d050cb1154d91094a655c0c1b5f78877db4279283e289a8decf135bd6",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

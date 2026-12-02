@@ -1,0 +1,22 @@
+{
+  "id": "52507",
+  "imageName": "GB0000968a00_02過路黃.jpg",
+  "sourceSpecimen": "GB0000968a00",
+  "sourceName": "過路黃",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52507&imageName=GB0000968a00_02%E9%81%8E%E8%B7%AF%E9%BB%83.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "115cb2dd8c0af67679e6b5966d9a41eea6e5ae12147ad06ba74b6f06a743de38",
+  "outputSHA256": "07573ff42b8bc37af5567c99ef924f9083263b6fef3daf531ab67a5ac8b50896",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

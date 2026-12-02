@@ -1,0 +1,22 @@
+{
+  "id": "52537",
+  "imageName": "GB0001136a00_01菘藍.JPG",
+  "sourceSpecimen": "GB0001136a00",
+  "sourceName": "菘藍",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52537&imageName=GB0001136a00_01%E8%8F%98%E8%97%8D.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "b2a79ad1be9048f280398e07ffba9f0ccd04a319cfef1c06cfc5b7bf2c27fd46",
+  "outputSHA256": "b33634d07798c8d29a6ddcca98001c5afdbf5b24804b170b3501ec81b98a5c15",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

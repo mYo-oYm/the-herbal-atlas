@@ -1,0 +1,22 @@
+{
+  "id": "52689",
+  "imageName": "GB0001277a00_01遼藁本.jpg",
+  "sourceSpecimen": "GB0001277a00",
+  "sourceName": "遼藁本",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52689&imageName=GB0001277a00_01%E9%81%BC%E8%97%81%E6%9C%AC.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "56a4293c2ce737d32f6476dd610fe1a29d747c3e7b707160d759af950a0933d2",
+  "outputSHA256": "ead523c239d746c8e21cbd6eedf15cf6b0cb88d8a307920abe60e869ae0c1744",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "52105",
+  "imageName": "GA0000678a00_03甘松",
+  "sourceSpecimen": "GA0000678a00",
+  "sourceName": "甘松",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52105&imageName=GA0000678a00_03%E7%94%98%E6%9D%BE",
+  "sourceSize": [
+    8053,
+    5613
+  ],
+  "webSize": [
+    2048,
+    1427
+  ],
+  "sourceSHA256": "f67316f8321028bb1d270eeabb26017a4e3b2fffd2f077b0f431dae319b8984a",
+  "outputSHA256": "69a6bd9d8df038f285f6865a935339816297ae62ec6e0682a87c7db666e141ce",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

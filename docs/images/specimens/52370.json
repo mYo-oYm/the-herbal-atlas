@@ -1,0 +1,22 @@
+{
+  "id": "52370",
+  "imageName": "GA0000527a00_01荊芥穗",
+  "sourceSpecimen": "GA0000527a00",
+  "sourceName": "荊芥穗",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52370&imageName=GA0000527a00_01%E8%8D%8A%E8%8A%A5%E7%A9%97",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "8600d011294670b304845738c712fe4b8f197186be03afa2f06060e56694e934",
+  "outputSHA256": "41724fbc94cccb8200d5089c56a4122b4801e0077da2bf435786cf91ba7ac1fd",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

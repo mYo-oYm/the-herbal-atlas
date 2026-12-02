@@ -1,0 +1,22 @@
+{
+  "id": "52114",
+  "imageName": "GA0000698a00_06大腹皮",
+  "sourceSpecimen": "GA0000698a00",
+  "sourceName": "大腹皮",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52114&imageName=GA0000698a00_06%E5%A4%A7%E8%85%B9%E7%9A%AE",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "d92428ae58262217e9b9254fca3e08cf4a28ab9cfabcc89aa70158e6c88c21dd",
+  "outputSHA256": "503f4ebe70b5a0df2423c168170a39fbeee7616b60f83332f0b7745364cbb392",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

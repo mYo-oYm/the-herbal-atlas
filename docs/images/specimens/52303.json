@@ -1,0 +1,22 @@
+{
+  "id": "52303",
+  "imageName": "GA0003577a00_01夏枯草",
+  "sourceSpecimen": "GA0003577a00",
+  "sourceName": "夏枯草",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52303&imageName=GA0003577a00_01%E5%A4%8F%E6%9E%AF%E8%8D%89",
+  "sourceSize": [
+    6720,
+    4480
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "2e99915dee494d81e3d67338fa3622892a419cc9bbfff4c7d4787ba9d4b788ce",
+  "outputSHA256": "d8fb9e116186d86b0f218d017e681797257d7c387db55b7bf7ac8b28888302dd",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

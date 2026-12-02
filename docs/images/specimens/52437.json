@@ -1,0 +1,22 @@
+{
+  "id": "52437",
+  "imageName": "GB0000401a00_02皂莢.jpg",
+  "sourceSpecimen": "GB0000401a00",
+  "sourceName": "皂莢",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52437&imageName=GB0000401a00_02%E7%9A%82%E8%8E%A2.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "29cbc11877f5391e0410e33729a12ddc5c22d8f48f8590f862ba5df365b555af",
+  "outputSHA256": "df3e9f609b0550db3b0bd25cea2fb515390504eeb729ea3c8523108771fd40f2",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

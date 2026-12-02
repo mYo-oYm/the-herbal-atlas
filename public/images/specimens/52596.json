@@ -1,0 +1,22 @@
+{
+  "id": "52596",
+  "imageName": "GB0001545a00_01鐵皮石斛.JPG",
+  "sourceSpecimen": "GB0001545a00",
+  "sourceName": "鐵皮石斛",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52596&imageName=GB0001545a00_01%E9%90%B5%E7%9A%AE%E7%9F%B3%E6%96%9B.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "fac9bde2f374059c1ec16260cb995ab26a99e0b8a3c5b649b37a31ac48292699",
+  "outputSHA256": "10c7992dd2d8b6d2eb38eae2b7f09d8c73b6549381e62a04f73955aaf05558c7",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

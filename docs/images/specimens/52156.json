@@ -1,0 +1,22 @@
+{
+  "id": "52156",
+  "imageName": "GA0000370a00_01澤蘭",
+  "sourceSpecimen": "GA0000370a00",
+  "sourceName": "澤蘭",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52156&imageName=GA0000370a00_01%E6%BE%A4%E8%98%AD",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "1c0bf342342d06b29b37075fbf6f7bd10a9d72f18f07d205c721e2d7b93f2b49",
+  "outputSHA256": "fd8888c9f1c1225b32f50bdbd67b64f22414597dc972de9c04501a8d8809f1e1",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

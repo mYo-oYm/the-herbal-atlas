@@ -1,0 +1,22 @@
+{
+  "id": "52633",
+  "imageName": "GB0001828a00_01對葉百部",
+  "sourceSpecimen": "GB0001828a00",
+  "sourceName": "對葉百部",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52633&imageName=GB0001828a00_01%E5%B0%8D%E8%91%89%E7%99%BE%E9%83%A8",
+  "sourceSize": [
+    5480,
+    8412
+  ],
+  "webSize": [
+    1334,
+    2048
+  ],
+  "sourceSHA256": "77bb71a4c0234fab56b3c3c7a3e4864eb981933e5f75946eeefee45d9fe23b98",
+  "outputSHA256": "b644c02a5d85a9ea9d420b8b2d8e595525d8fce395c2f9a9803d0962c9a7cc80",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

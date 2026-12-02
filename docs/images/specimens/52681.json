@@ -1,0 +1,22 @@
+{
+  "id": "52681",
+  "imageName": "GB0001815a00_01毛梗豨薟",
+  "sourceSpecimen": "GB0001815a00",
+  "sourceName": "毛梗豨薟",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52681&imageName=GB0001815a00_01%E6%AF%9B%E6%A2%97%E8%B1%A8%E8%96%9F",
+  "sourceSize": [
+    5468,
+    8376
+  ],
+  "webSize": [
+    1337,
+    2048
+  ],
+  "sourceSHA256": "1d29857bbde8cb91cdcec2b81edd6fdcd093b1ddd3c42b04c8a63dca11dd5b3a",
+  "outputSHA256": "b83d8429f06bf4741420f6d4b5089680e1867c55ba2742de969b043a6074aa47",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

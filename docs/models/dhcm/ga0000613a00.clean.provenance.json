@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0000613a00.zip",
+  "sourceSHA256": "8a4e5a7c0a8d39360795bc1016c5f61b9ae47d8749b73d6a6757505574a5d12e",
+  "sourceOBJ": "Rhizoma_Gastrodiae_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Rhizoma_Gastrodiae_8192_virtual.jpg",
+      "bytes": 10459903
+    },
+    {
+      "name": "Rhizoma_Gastrodiae_8192_virtual.mtl",
+      "bytes": 259
+    },
+    {
+      "name": "Rhizoma_Gastrodiae_8192_virtual.obj",
+      "bytes": 20763009
+    }
+  ],
+  "excludedObjects": [
+    "Rhizoma_Gastrodiae_8192.001"
+  ],
+  "excludedSourceFaces": 539,
+  "vertexCount": 232712,
+  "triangleCount": 124374,
+  "sourceMaterials": [
+    "Rhizoma_Gastrodiae_8192"
+  ],
+  "texture": {
+    "sourceFile": "Rhizoma_Gastrodiae_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Rhizoma_Gastrodiae_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 10225400,
+  "outputSHA256": "702c808b78028106421d37e9431b16d76ddd55e99b58955fc2d0ba46f11ae3f5",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 6972648,
+  "compressedOutputSHA256": "2bc256f737002f6360baee7fa6cf6babbcec2d4fa6236cee0f95c9a1b0c366cd"
+}

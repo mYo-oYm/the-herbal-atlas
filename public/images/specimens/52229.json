@@ -1,0 +1,22 @@
+{
+  "id": "52229",
+  "imageName": "GA0003514a00_蔓荊子",
+  "sourceSpecimen": "GA0003514a00",
+  "sourceName": "蔓荊子",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52229&imageName=GA0003514a00_%E8%94%93%E8%8D%8A%E5%AD%90",
+  "sourceSize": [
+    6720,
+    4480
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "86218047031e7658036c283f4fff93b7a342ae6eb1f5b6bd92a4a7d3d277f7ea",
+  "outputSHA256": "89fecb6be1de22dd09a8cd1909588bbde3ca84ad8e6d336b3228cf969c98a1e1",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

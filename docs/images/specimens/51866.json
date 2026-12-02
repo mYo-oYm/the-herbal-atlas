@@ -1,0 +1,22 @@
+{
+  "id": "51866",
+  "imageName": "GA0000546a00_01魚腥草.jpg",
+  "sourceSpecimen": "GA0000546a00",
+  "sourceName": "魚腥草",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51866&imageName=GA0000546a00_01%E9%AD%9A%E8%85%A5%E8%8D%89.jpg",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "9281bee35961ba9f3555ff4c40c4b4200fbda57253f0dcb4f852ac10e8065e89",
+  "outputSHA256": "4042fbb69821ce5d6fb3281405da7ebbbbb861fd3f7b1ac437716f87d9dbf255",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

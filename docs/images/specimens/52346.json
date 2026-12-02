@@ -1,0 +1,22 @@
+{
+  "id": "52346",
+  "imageName": "GA0003597a00_01絡石藤",
+  "sourceSpecimen": "GA0003597a00",
+  "sourceName": "絡石藤",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52346&imageName=GA0003597a00_01%E7%B5%A1%E7%9F%B3%E8%97%A4",
+  "sourceSize": [
+    6720,
+    4480
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "bf68eac2f0461b30f47dadf610863689fecafd55bd2235d5736fd7981940b654",
+  "outputSHA256": "acb4a79d87023431ccc9594255143ac3ab71fe6162ce2710719474ecf4349ce4",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

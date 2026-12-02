@@ -1,0 +1,22 @@
+{
+  "id": "52606",
+  "imageName": "GB0001674a00_01槲蕨.JPG",
+  "sourceSpecimen": "GB0001674a00",
+  "sourceName": "槲蕨",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52606&imageName=GB0001674a00_01%E6%A7%B2%E8%95%A8.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "996102a610975e555ae7a0d7cdb0c39c0b27e0e311e77005e68851e6b7edfb00",
+  "outputSHA256": "56ebc0a6535e484fa21d13a4a2cc9535d7db1980f4ddc83302f1b7f9507b1706",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

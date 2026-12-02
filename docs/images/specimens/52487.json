@@ -1,0 +1,22 @@
+{
+  "id": "52487",
+  "imageName": "GB0000797a00_02穿心蓮_original.jpg",
+  "sourceSpecimen": "GB0000797a00",
+  "sourceName": "穿心蓮",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52487&imageName=GB0000797a00_02%E7%A9%BF%E5%BF%83%E8%93%AE_original.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "11344b29b439dfc5f8f64d58e0c958243d56bea308e0356a78c925966771e29d",
+  "outputSHA256": "69a9943e350720e66c431297e47ec1f93740447669cbc6ff1f1d534fdc932ea4",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

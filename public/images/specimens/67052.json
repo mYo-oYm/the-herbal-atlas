@@ -1,0 +1,22 @@
+{
+  "id": "67052",
+  "imageName": "GA0004040a00_天山雪蓮",
+  "sourceSpecimen": "GA0004040a00",
+  "sourceName": "天山雪蓮",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=67052&imageName=GA0004040a00_%E5%A4%A9%E5%B1%B1%E9%9B%AA%E8%93%AE",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "408e25bae327da1e4c813b539f96bca2aefca105e4f4a01e67a477bd612ae6d0",
+  "outputSHA256": "bd2c803b10e4539cacd14e7f1735b4012bc2845212a58732afa811be52b63ca9",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

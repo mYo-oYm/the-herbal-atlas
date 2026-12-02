@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "PH428.003"
+  ],
+  "excludedSourceFaces": 11701,
+  "sourceArchiveSHA256": "7bd86c9315b66b61317eaf48659a0e5dc6b6b6d91767db15c42968beb547bd0c",
+  "sourceTextures": [
+    "Bulbus_Fritillariae_Thunbergii_8192.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "58a0a4acbc677e7cdc9bd003de932350edfe08053b02e4bf9eb1652e478d294e"
+}

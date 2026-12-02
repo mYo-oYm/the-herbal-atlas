@@ -1,0 +1,22 @@
+{
+  "id": "88015",
+  "imageName": "GB0001967a00_01美洲凌霄",
+  "sourceSpecimen": "GB0001967a00",
+  "sourceName": "美洲凌霄",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=88015&imageName=GB0001967a00_01%E7%BE%8E%E6%B4%B2%E5%87%8C%E9%9C%84",
+  "sourceSize": [
+    5516,
+    8460
+  ],
+  "webSize": [
+    1335,
+    2048
+  ],
+  "sourceSHA256": "69e925aea29e85bd00b576b425962e8cb8a0d91ebfae69a234d3dba858a1796f",
+  "outputSHA256": "5d3aaa203dee34fc9a1adb1bcdf7f5df948a52951bbceb1daced72ec395f6387",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

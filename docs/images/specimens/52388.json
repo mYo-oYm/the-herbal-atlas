@@ -1,0 +1,22 @@
+{
+  "id": "52388",
+  "imageName": "GA0003600a00_02蓖麻子",
+  "sourceSpecimen": "GA0003600a00",
+  "sourceName": "蓖麻子",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52388&imageName=GA0003600a00_02%E8%93%96%E9%BA%BB%E5%AD%90",
+  "sourceSize": [
+    6720,
+    4480
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "1b84e42d8e09cfb4fd49bbd134b94af0fea42ba908d9c83ce8ab9f1e397a4e30",
+  "outputSHA256": "8c4f5dac589249ea9a18652dc8d3d37c24df75dba71480a40df2c9d7599d9956",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

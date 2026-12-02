@@ -1,0 +1,22 @@
+{
+  "id": "52648",
+  "imageName": "GB0001797a00_01龍脷葉",
+  "sourceSpecimen": "GB0001797a00",
+  "sourceName": "龍脷葉",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52648&imageName=GB0001797a00_01%E9%BE%8D%E8%84%B7%E8%91%89",
+  "sourceSize": [
+    5456,
+    8388
+  ],
+  "webSize": [
+    1332,
+    2048
+  ],
+  "sourceSHA256": "76c425b591c05f395f650d2932a84cd5cf6456f82f859384ad25e909823e34b2",
+  "outputSHA256": "09677fc6cf38559f8987d5a8be9885136f52b2063bde274dec4d5fd45dd8953c",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

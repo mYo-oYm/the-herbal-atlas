@@ -1,0 +1,22 @@
+{
+  "id": "52016",
+  "imageName": "GA0000778a00_01石菖蒲",
+  "sourceSpecimen": "GA0000778a00",
+  "sourceName": "石菖蒲",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52016&imageName=GA0000778a00_01%E7%9F%B3%E8%8F%96%E8%92%B2",
+  "sourceSize": [
+    7936,
+    5288
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "79273280bd7926cb6368a33fae7d0e26325707fccaafae0b35785eec78a2eade",
+  "outputSHA256": "a58973a8fb0387d218633c6ec14b68a44569cf13caa77d7a78833f5353f1cd8f",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

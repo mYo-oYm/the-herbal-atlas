@@ -1,0 +1,53 @@
+{
+  "sourceArchive": "danggui.zip",
+  "sourceSHA256": "399c89756a291efc0fc53fa5f483baaadb1b0685a75a4152f19547dd7f96422a",
+  "sourceOBJ": "Radix_Angelicae_Sinensis_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Radix_Angelicae_Sinensis_8192_virtual.jpg",
+      "bytes": 14060755
+    },
+    {
+      "name": "Radix_Angelicae_Sinensis_8192_virtual.mtl",
+      "bytes": 271
+    },
+    {
+      "name": "Radix_Angelicae_Sinensis_8192_virtual.obj",
+      "bytes": 31571177
+    }
+  ],
+  "excludedObjects": [
+    "Radix_Angelicae_Sinensis_8192.001"
+  ],
+  "excludedSourceFaces": 192,
+  "vertexCount": 368072,
+  "triangleCount": 170896,
+  "sourceMaterials": [
+    "Radix_Angelicae_Sinensis_8192"
+  ],
+  "texture": {
+    "sourceFile": "Radix_Angelicae_Sinensis_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "outputBytes": 15576192,
+  "outputSHA256": "aa7dba734ca91fc8235a058b1cce9dc49d5c62484847a0d063adda81efeb4cb2",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 10867992,
+  "compressedOutputSHA256": "f1a44c852c0501be51cda4c582be032049aea082679a01d05fed171a3995da6a"
+}

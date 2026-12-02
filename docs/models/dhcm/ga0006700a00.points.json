@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Label"
+  ],
+  "excludedSourceFaces": 1,
+  "sourceArchiveSHA256": "7506133ff76ece7dd3cd41284a21df010a1b23c0e1ffa0202add163039e431f5",
+  "sourceTextures": [
+    "Gecko_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "6d4376ef457ca516df4d2de2db895a5555dc26e97a5ee8eb3a2484340433548b"
+}

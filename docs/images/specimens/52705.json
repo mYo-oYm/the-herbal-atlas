@@ -1,0 +1,22 @@
+{
+  "id": "52705",
+  "imageName": "GB0000800a00 _02小木通.jpg",
+  "sourceSpecimen": "GB0000800a00",
+  "sourceName": "小木通",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52705&imageName=GB0000800a00+_02%E5%B0%8F%E6%9C%A8%E9%80%9A.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "ce0e4a127a6d1c2a216911189665f87116b685c47db4f1ea658edead4b141fea",
+  "outputSHA256": "8c42b91e0262333e7b7e695d65dfe48710c352fe0e9b946337f336290701dc48",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

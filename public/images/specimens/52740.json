@@ -1,0 +1,22 @@
+{
+  "id": "52740",
+  "imageName": "GB0000469a00_02胡蘆巴.jpg",
+  "sourceSpecimen": "GB0000469a00",
+  "sourceName": "胡蘆巴",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52740&imageName=GB0000469a00_02%E8%83%A1%E8%98%86%E5%B7%B4.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "e6d30ff44e8ead874ebd88fcca2a8ff4e6d353be444c358dc02ddf7789a33a0d",
+  "outputSHA256": "fc0cc57783253aab4f385e564121a93de08abe2f78c8a2b3dc6b464325e5da8c",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

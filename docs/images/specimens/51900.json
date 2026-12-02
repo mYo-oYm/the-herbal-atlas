@@ -1,0 +1,22 @@
+{
+  "id": "51900",
+  "imageName": "GA0000687a00_01訶子.JPG",
+  "sourceSpecimen": "GA0000687a00",
+  "sourceName": "訶子",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51900&imageName=GA0000687a00_01%E8%A8%B6%E5%AD%90.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "b023acb1b1effb81876343c53bcbfd226fa5f4a2389a89e517f2d0d8e56c4880",
+  "outputSHA256": "dafa24917160cafe22afa0fb7fc21e690025c033bb1b4ab439674c4146cab420",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

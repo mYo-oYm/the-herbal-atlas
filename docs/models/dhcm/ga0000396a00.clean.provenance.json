@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0000396a00.zip",
+  "sourceSHA256": "85e32caae4333917c4f0ffb6902d05bfb9f62d4f18adc3801aff1d040a2bc4b4",
+  "sourceOBJ": "Radix_Platycodi_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Radix_Platycodi_8192_virtual.jpg",
+      "bytes": 11825855
+    },
+    {
+      "name": "Radix_Platycodi_8192_virtual.mtl",
+      "bytes": 253
+    },
+    {
+      "name": "Radix_Platycodi_8192_virtual.obj",
+      "bytes": 28582465
+    }
+  ],
+  "excludedObjects": [
+    "Radix_Platycodi_8192.001"
+  ],
+  "excludedSourceFaces": 193,
+  "vertexCount": 319358,
+  "triangleCount": 170831,
+  "sourceMaterials": [
+    "Radix_Platycodi_8192"
+  ],
+  "texture": {
+    "sourceFile": "Radix_Platycodi_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Radix_Platycodi_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 13934032,
+  "outputSHA256": "a4cbe918ec2e02774d48354b67878602acb365aad9902683e5c7f655aa002684",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 9588624,
+  "compressedOutputSHA256": "49441be4f6ec4bee7ec5b709c3a978873c1f94cbb3922ec709669ed2815065e5"
+}

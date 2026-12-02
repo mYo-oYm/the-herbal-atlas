@@ -1,0 +1,22 @@
+{
+  "id": "52623",
+  "imageName": "GB0001415a00_02",
+  "sourceSpecimen": "GB0001415a00",
+  "sourceName": "伊犁貝母",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52623&imageName=GB0001415a00_02",
+  "sourceSize": [
+    5554,
+    8604
+  ],
+  "webSize": [
+    1322,
+    2048
+  ],
+  "sourceSHA256": "847b97061ed765da40381ae776fc4e3d3370a8bf87b2dcf53b1ce561e49e61c8",
+  "outputSHA256": "1d747505ad1e0f00b0ee343ed1334db1f5d1bd13d3dbb32a1aa9ccb1d76db197",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

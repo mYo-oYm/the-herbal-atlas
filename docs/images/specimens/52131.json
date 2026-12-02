@@ -1,0 +1,22 @@
+{
+  "id": "52131",
+  "imageName": "GA0000274a00_02鬱金",
+  "sourceSpecimen": "GA0000274a00",
+  "sourceName": "鬱金",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52131&imageName=GA0000274a00_02%E9%AC%B1%E9%87%91",
+  "sourceSize": [
+    8256,
+    5008
+  ],
+  "webSize": [
+    2048,
+    1242
+  ],
+  "sourceSHA256": "e18f8b568b04705cfb37aff5f4c697110903fee1a16d5094c5b88fcd3a2ea953",
+  "outputSHA256": "581d65c225828f1a2b7ca78c4a1d8742cbcf3b5f033ffd7828f41e1a9e945cc4",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

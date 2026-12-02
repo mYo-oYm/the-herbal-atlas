@@ -1,0 +1,22 @@
+{
+  "id": "52613",
+  "imageName": "GB0001716a00_01溫鬱金.JPG",
+  "sourceSpecimen": "GB0001716a00",
+  "sourceName": "溫鬱金",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52613&imageName=GB0001716a00_01%E6%BA%AB%E9%AC%B1%E9%87%91.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "427090db8b3e913ba6c6b7feb62693b3a0c55339b18969ebcb38f6f3e842d23c",
+  "outputSHA256": "26442168366ac2d08747552d699ad08be273a402ae6c079ca29160cc9d6452ee",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

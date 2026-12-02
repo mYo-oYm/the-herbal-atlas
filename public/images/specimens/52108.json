@@ -1,0 +1,22 @@
+{
+  "id": "52108",
+  "imageName": "GA0000450a00_02合歡花",
+  "sourceSpecimen": "GA0000450a00",
+  "sourceName": "合歡花",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52108&imageName=GA0000450a00_02%E5%90%88%E6%AD%A1%E8%8A%B1",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "18addc8914d5744cb5a31adc094054f58cab7a197b05816836b0f3288c116752",
+  "outputSHA256": "6dc09cf8cc7aa06af279d7fb29d0cf988ee601b39853229133cb76222baf8de3",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

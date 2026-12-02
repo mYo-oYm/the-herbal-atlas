@@ -1,0 +1,22 @@
+{
+  "id": "88098",
+  "imageName": "GA0004041a00_虎耳草",
+  "sourceSpecimen": "GA0004041a00",
+  "sourceName": "虎耳草",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=88098&imageName=GA0004041a00_%E8%99%8E%E8%80%B3%E8%8D%89",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "fcd4de4d3f2324e4b04fd229e3d69ac194ab29104dec4a5ec0e47176cc838a6a",
+  "outputSHA256": "cf469ca88cdec6af3a13e57d00517349dec1b739318a3c6fa4d3d767ce3da319",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

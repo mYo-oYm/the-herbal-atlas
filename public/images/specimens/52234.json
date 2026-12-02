@@ -1,0 +1,22 @@
+{
+  "id": "52234",
+  "imageName": "GA0003476a00_羅布麻葉",
+  "sourceSpecimen": "GA0003476a00",
+  "sourceName": "羅布麻葉",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52234&imageName=GA0003476a00_%E7%BE%85%E5%B8%83%E9%BA%BB%E8%91%89",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "13b0cf6fd05d83e27ad40875164aa720de622ca93ddacd2df174c31a704c4616",
+  "outputSHA256": "c4dbac77fdaa6122cebbd8d9e490a73abf446aad4217d93d81f74135cc7ba51c",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

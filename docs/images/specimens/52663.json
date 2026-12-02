@@ -1,0 +1,22 @@
+{
+  "id": "52663",
+  "imageName": "GB0001806a00_02陽春砂",
+  "sourceSpecimen": "GB0001806a00",
+  "sourceName": "陽春砂",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52663&imageName=GB0001806a00_02%E9%99%BD%E6%98%A5%E7%A0%82",
+  "sourceSize": [
+    5468,
+    8388
+  ],
+  "webSize": [
+    1335,
+    2048
+  ],
+  "sourceSHA256": "51d25685d61080ab54eb02b4bdeb574c6e316369e39325907b6470ee708bafbe",
+  "outputSHA256": "ff1ca6a99c285b1c7c1b20e010afd14cac21fe8d6402c06e06fef4e756195e4c",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

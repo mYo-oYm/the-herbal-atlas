@@ -1,0 +1,22 @@
+{
+  "id": "52252",
+  "imageName": "GA0003557a00_01玄參",
+  "sourceSpecimen": "GA0003557a00",
+  "sourceName": "玄參",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52252&imageName=GA0003557a00_01%E7%8E%84%E5%8F%83",
+  "sourceSize": [
+    6720,
+    4480
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "b800ecf97b3cf439ceb3a1a65baa32694dec5304032e4c6d7ba45f66a03ed276",
+  "outputSHA256": "3ece6e61968a8694d3ae58911922e516b271e61a292214c05539ccd0d3fddb78",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

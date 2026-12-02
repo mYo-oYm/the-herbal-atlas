@@ -1,0 +1,22 @@
+{
+  "id": "52298",
+  "imageName": "GA0003574a00_01紅景天",
+  "sourceSpecimen": "GA0003574a00",
+  "sourceName": "紅景天",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52298&imageName=GA0003574a00_01%E7%B4%85%E6%99%AF%E5%A4%A9",
+  "sourceSize": [
+    6720,
+    4480
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "021b2d585ed484e4c3f59a72b2c108e829be850d151bfe311543f8ca1b9d72ae",
+  "outputSHA256": "a06a167d07e571389772df7ec5cfec04d127d68971c0f026db013bab3bfd5875",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

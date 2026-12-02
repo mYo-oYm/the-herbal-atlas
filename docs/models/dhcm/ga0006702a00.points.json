@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Label"
+  ],
+  "excludedSourceFaces": 1,
+  "sourceArchiveSHA256": "ef7337dee83cf498284340c717b8a87538484fa6f958a912e2242223931bd64f",
+  "sourceTextures": [
+    "Rhizoma_Polygonati_Odorati_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "f4ea31dbccc258b3db12cea9a7deec679f4a57d9b4ba7be8a586667fdd07c6c0"
+}

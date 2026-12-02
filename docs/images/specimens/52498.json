@@ -1,0 +1,22 @@
+{
+  "id": "52498",
+  "imageName": "GB0000887a00_02杜仲.jpg",
+  "sourceSpecimen": "GB0000887a00",
+  "sourceName": "杜仲",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52498&imageName=GB0000887a00_02%E6%9D%9C%E4%BB%B2.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "89cd49b521676cb4207f6836e3c53d5c338441ec4797ef4a24ec0e18e46c508a",
+  "outputSHA256": "4505398b1388185c5951c50416ee02615f49935fcf963c5bce01a88e7edfa12b",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

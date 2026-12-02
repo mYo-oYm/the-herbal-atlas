@@ -1,0 +1,22 @@
+{
+  "id": "51823",
+  "imageName": "GA0000394a00_01牡丹皮.jpg",
+  "sourceSpecimen": "GA0000394a00",
+  "sourceName": "牡丹皮",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51823&imageName=GA0000394a00_01%E7%89%A1%E4%B8%B9%E7%9A%AE.jpg",
+  "sourceSize": [
+    5040,
+    3173
+  ],
+  "webSize": [
+    2048,
+    1289
+  ],
+  "sourceSHA256": "89d43434e74ad632ce1dbeb25768f1ed384353692be7c119c04178d3acfb925c",
+  "outputSHA256": "1cc5e393d17d5b1daef28d82688a0bd3ffce8b9b7727f733c17ccbd6371a361f",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

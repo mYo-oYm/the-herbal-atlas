@@ -1,0 +1,22 @@
+{
+  "id": "88018",
+  "imageName": "凌霄花",
+  "sourceSpecimen": "GA0006562a00",
+  "sourceName": "凌霄花",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=88018&imageName=%E5%87%8C%E9%9C%84%E8%8A%B1",
+  "sourceSize": [
+    5168,
+    3448
+  ],
+  "webSize": [
+    2048,
+    1366
+  ],
+  "sourceSHA256": "3329e2334cc398db48289e1cc7d979b8d13bb5731d67c01bd984b198803f44ec",
+  "outputSHA256": "869a36036c64b344ed561e8999b1b3498e35beb427ce982dd7ffe30518201268",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

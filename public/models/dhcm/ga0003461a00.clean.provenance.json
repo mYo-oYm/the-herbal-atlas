@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0003461a00.zip",
+  "sourceSHA256": "b90954ad7de7aae8b614a2b3213bd2ff85e3e92d85423ff85694c146cc4cb05f",
+  "sourceOBJ": "Radix_Bupleuri_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Radix_Bupleuri_8192_virtual.mtl",
+      "bytes": 251
+    },
+    {
+      "name": "Radix_Bupleuri_8192_virtual.obj",
+      "bytes": 24643331
+    },
+    {
+      "name": "Radix_Bupleuri_8192_virtual.JPG",
+      "bytes": 9469960
+    }
+  ],
+  "excludedObjects": [
+    "Radix_Bupleuri_8192.001"
+  ],
+  "excludedSourceFaces": 1628,
+  "vertexCount": 289117,
+  "triangleCount": 128475,
+  "sourceMaterials": [
+    "Radix_Bupleuri_8192"
+  ],
+  "texture": {
+    "sourceFile": "Radix_Bupleuri_8192_virtual.JPG",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Radix_Bupleuri_8192_virtual.JPG",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 11862416,
+  "outputSHA256": "711732d876e0b34cd91aefe2346df85e2881e9a6296ff68ad6bddee8cf443576",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 8136052,
+  "compressedOutputSHA256": "2fdb560e13ea5a720fd7edfcb46efba6b7fa11a095e557e17779acee82900af7"
+}

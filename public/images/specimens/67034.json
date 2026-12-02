@@ -1,0 +1,22 @@
+{
+  "id": "67034",
+  "imageName": "GA0004042a00_補骨脂",
+  "sourceSpecimen": "GA0004042a00",
+  "sourceName": "補骨脂",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=67034&imageName=GA0004042a00_%E8%A3%9C%E9%AA%A8%E8%84%82",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "b0d2bacd7a46034c1fe9196bb0fb4cc0a45a2a6b509c8f1be3ace8552f0f8b92",
+  "outputSHA256": "f9c111f7895fc89b9089099a373adce015cb2dc2ec1eacc40f236b4719016616",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

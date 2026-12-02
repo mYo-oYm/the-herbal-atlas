@@ -1,0 +1,22 @@
+{
+  "id": "51918",
+  "imageName": "GA0000704a00_01桃仁.JPG",
+  "sourceSpecimen": "GA0000704a00",
+  "sourceName": "桃仁",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51918&imageName=GA0000704a00_01%E6%A1%83%E4%BB%81.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "c0fbdce1e718cc3fb4d032f4a0b47e8a8920c0f4e5ececd3d5198ccc36e8a7d4",
+  "outputSHA256": "fb680df1de09056458420d80a1cd7b744c35eac9c6df9207711864ac7756eb44",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

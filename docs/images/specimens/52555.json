@@ -1,0 +1,22 @@
+{
+  "id": "52555",
+  "imageName": "GB0001224a00_01仙茅.JPG",
+  "sourceSpecimen": "GB0001224a00",
+  "sourceName": "仙茅",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52555&imageName=GB0001224a00_01%E4%BB%99%E8%8C%85.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "0bb9539e3ca59898ccced0a1b5455c52a80d4ccc659aa4826594913330cee26a",
+  "outputSHA256": "d90b69dffe04f0a32b521366611a03bd87c416aca8330ec796a4d4f12115590c",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

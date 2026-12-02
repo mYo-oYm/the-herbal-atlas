@@ -1,0 +1,22 @@
+{
+  "id": "52518",
+  "imageName": "GB0001019a00_01黨參.JPG",
+  "sourceSpecimen": "GB0001019a00",
+  "sourceName": "黨參",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52518&imageName=GB0001019a00_01%E9%BB%A8%E5%8F%83.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "30af1f00c8bf657419848d2052f0f330b9cb6261072a685fe57e1b205116c1ef",
+  "outputSHA256": "ae585d1ca7380766f4b8b39b185ebb1a309dac80a869aae008d75d6ae2e8f1a0",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "52652",
+  "imageName": "GB0001831a00_02肉豆蔻",
+  "sourceSpecimen": "GB0001831a00",
+  "sourceName": "肉豆蔻",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52652&imageName=GB0001831a00_02%E8%82%89%E8%B1%86%E8%94%BB",
+  "sourceSize": [
+    5516,
+    8436
+  ],
+  "webSize": [
+    1339,
+    2048
+  ],
+  "sourceSHA256": "9969ca35e9ee09b5207eb90a376ba9bf55b43b46db0774a4d4465dbbe8ddbbde",
+  "outputSHA256": "b36f428f1f66cf7c26bb120c47f1654ee2b59a5d36e0497c6ffa6fff47a408b0",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

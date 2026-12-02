@@ -1,0 +1,22 @@
+{
+  "id": "117986",
+  "imageName": "GB0000953a00_02華中五味子.jpg",
+  "sourceSpecimen": "GB0000953a00",
+  "sourceName": "華中五味子",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=117986&imageName=GB0000953a00_02%E8%8F%AF%E4%B8%AD%E4%BA%94%E5%91%B3%E5%AD%90.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "994e570debef463304026e806063a267a64c1200504a562b80ebc4313a264fe8",
+  "outputSHA256": "019862d215b52d4c7918ea09febd2c155f1b90ea5a68bc4cd5e588c73ea1d88a",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

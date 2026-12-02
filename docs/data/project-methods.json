@@ -1,0 +1,152 @@
+{
+  "checkedAt": "2026-11-30",
+  "coverage": {
+    "total": 249,
+    "basic": 249,
+    "parts": 249,
+    "nature": 211,
+    "meridians": 211,
+    "citations": 248,
+    "mapped": 240,
+    "formulaRecords": 6,
+    "recordsWithFormula": 16,
+    "verifiedHerbHistory": 0,
+    "historicalNameEntries": 3
+  },
+  "authenticModels": 57,
+  "training": {
+    "dataset": "NB-TCM-CHM v3",
+    "source": "https://data.mendeley.com/datasets/2kjmzjyrmd/3",
+    "doi": "10.17632/2kjmzjyrmd.3",
+    "classes": [
+      {
+        "name": "草豆蔻",
+        "label": "Alpiniae Katsumadai Semen",
+        "inArchive": true
+      },
+      {
+        "name": "砂仁",
+        "label": "Amomi Fructus",
+        "inArchive": true
+      },
+      {
+        "name": "白豆蔻",
+        "label": "Amomi Fructus Rotundus",
+        "inArchive": true
+      },
+      {
+        "name": "苦杏仁",
+        "label": "Armeniacae Semen Amarum",
+        "inArchive": false
+      },
+      {
+        "name": "木瓜",
+        "label": "Chaenomelis Fructus",
+        "inArchive": false
+      },
+      {
+        "name": "山茱萸",
+        "label": "Corni Fructus",
+        "inArchive": true
+      },
+      {
+        "name": "山楂",
+        "label": "Crataegi Fructus",
+        "inArchive": false
+      },
+      {
+        "name": "小茴香",
+        "label": "Foeniculi Fructus",
+        "inArchive": false
+      },
+      {
+        "name": "连翘",
+        "label": "Forsythiae Fructus",
+        "inArchive": true
+      },
+      {
+        "name": "栀子",
+        "label": "Gardeniae Fructus",
+        "inArchive": false
+      },
+      {
+        "name": "地肤子",
+        "label": "Kochiae Fructus",
+        "inArchive": true
+      },
+      {
+        "name": "枸杞子",
+        "label": "Lycii Fructus",
+        "inArchive": true
+      },
+      {
+        "name": "乌梅",
+        "label": "Mume Fructus",
+        "inArchive": false
+      },
+      {
+        "name": "桃仁",
+        "label": "Persicae Semen",
+        "inArchive": true
+      },
+      {
+        "name": "补骨脂",
+        "label": "Psoraleae Fructus",
+        "inArchive": true
+      },
+      {
+        "name": "金樱子",
+        "label": "Rosae Laevigatae Frucyus",
+        "inArchive": true
+      },
+      {
+        "name": "覆盆子",
+        "label": "Rubi Fructus",
+        "inArchive": true
+      },
+      {
+        "name": "五味子",
+        "label": "Schisandrae Chinensis Fructus",
+        "inArchive": true
+      },
+      {
+        "name": "川楝子",
+        "label": "Toosendan Fructus",
+        "inArchive": true
+      },
+      {
+        "name": "瓜蒌皮",
+        "label": "Trichosanthis Pericarpoium",
+        "inArchive": true
+      }
+    ],
+    "trainUnique": 3360,
+    "phoneTestUnique": 400,
+    "phoneTestCorrect": 205,
+    "phoneTestAccuracy": 0.5125,
+    "architecture": "MobileNetV1 alpha .25 / global average pool 256 / dense 64 ReLU / softmax 20",
+    "epochs": 45,
+    "baseDimensions": 256,
+    "trainedDimensions": 64
+  },
+  "specimens": [
+    {
+      "id": "GA0000010a00",
+      "zh": "人參",
+      "en": "Ginseng",
+      "asset": "/the-herbal-atlas/images/map-labels/GA0000010a00.webp"
+    },
+    {
+      "id": "GA0000223a00",
+      "zh": "黃連",
+      "en": "Golden thread",
+      "asset": "/the-herbal-atlas/images/map-labels/GA0000223a00.webp"
+    },
+    {
+      "id": "GA0000744a00",
+      "zh": "金銀花",
+      "en": "Japanese Honeysuckle Flower",
+      "asset": "/the-herbal-atlas/images/map-labels/GA0000744a00.webp"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "sourceArchive": "ga0000597a00.zip",
+  "sourceSHA256": "4e542f9bdcde1b2c55a8458bf0a2deeb8bebec7d9e64e58eefbdc0dd31ef7786",
+  "sourceOBJ": "Radix_et_Rhizoma_Rhei_8192_virtual.obj",
+  "members": [
+    {
+      "name": "PH000_virtual.png",
+      "bytes": 1582621
+    },
+    {
+      "name": "Radix_et_Rhizoma_Rhei_8192_virtual.jpg",
+      "bytes": 14774301
+    },
+    {
+      "name": "Radix_et_Rhizoma_Rhei_8192_virtual.mtl",
+      "bytes": 498
+    },
+    {
+      "name": "Radix_et_Rhizoma_Rhei_8192_virtual.obj",
+      "bytes": 19399625
+    }
+  ],
+  "excludedObjects": [
+    "PH428.003"
+  ],
+  "excludedSourceFaces": 11701,
+  "vertexCount": 185946,
+  "triangleCount": 128714,
+  "sourceMaterials": [
+    "Radix_et_Rhizoma_Rhei_8192"
+  ],
+  "texture": {
+    "sourceFile": "Radix_et_Rhizoma_Rhei_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Radix_et_Rhizoma_Rhei_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 8989108,
+  "outputSHA256": "f48d9cd52ccbc86041efac156c5a04a187f7996ae9070b4cc1271e93f1ae32a2",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 6011472,
+  "compressedOutputSHA256": "8f72d7f4aecf64d9652a225032848fa66a7c799c446bdeec0bb4ec16a167135b"
+}

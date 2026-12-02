@@ -1,0 +1,22 @@
+{
+  "id": "52018",
+  "imageName": "GA0000765a00_02伊貝母",
+  "sourceSpecimen": "GA0000765a00",
+  "sourceName": "伊貝母",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52018&imageName=GA0000765a00_02%E4%BC%8A%E8%B2%9D%E6%AF%8D",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "8d4ac43c1ad91b79433c8c0efbce33b52a3bf2f056db8e907aa72c4992596823",
+  "outputSHA256": "6d6fc3a57c6e6cbe10eb553177b3e87feb14e0c6ec9b8b731f1008073d538219",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

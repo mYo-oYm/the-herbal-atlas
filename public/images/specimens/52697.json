@@ -1,0 +1,22 @@
+{
+  "id": "52697",
+  "imageName": "GB0001799a00_01鈎藤",
+  "sourceSpecimen": "GB0001799a00",
+  "sourceName": "鈎藤",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52697&imageName=GB0001799a00_01%E9%88%8E%E8%97%A4",
+  "sourceSize": [
+    5412,
+    8496
+  ],
+  "webSize": [
+    1305,
+    2048
+  ],
+  "sourceSHA256": "969f99083d6bd370b380baad292edec0430735f950154c4106d14dcfaaad1095",
+  "outputSHA256": "d5990a712e53d7b8863e6b107c7499505e31a073f667e97772712f82f15cf508",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

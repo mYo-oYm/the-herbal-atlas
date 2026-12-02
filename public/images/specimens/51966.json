@@ -1,0 +1,22 @@
+{
+  "id": "51966",
+  "imageName": "GA0000737a00_01廣藿香.JPG",
+  "sourceSpecimen": "GA0000737a00",
+  "sourceName": "廣藿香",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51966&imageName=GA0000737a00_01%E5%BB%A3%E8%97%BF%E9%A6%99.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "a6da22332b42f9d746c4307eafe0f85515daa27ad76bd8bcd156df68452f359c",
+  "outputSHA256": "f1190e61f340b3a9ab415299f73986b111dba09d40b6505f7fc258e85cc1dc94",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

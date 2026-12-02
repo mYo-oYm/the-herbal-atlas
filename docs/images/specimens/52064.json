@@ -1,0 +1,22 @@
+{
+  "id": "52064",
+  "imageName": "GA0000689a00_05南方菟絲子",
+  "sourceSpecimen": "GA0000689a00",
+  "sourceName": "菟絲子",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52064&imageName=GA0000689a00_05%E5%8D%97%E6%96%B9%E8%8F%9F%E7%B5%B2%E5%AD%90",
+  "sourceSize": [
+    8200,
+    5504
+  ],
+  "webSize": [
+    2048,
+    1375
+  ],
+  "sourceSHA256": "27dd4b1417f260e85b8204cae7252313e3a324b0978e918c30553dab7fddcecc",
+  "outputSHA256": "71f0d6a965430d044d4010bc3bf3961f338c3f1346bb192162f01dc13316ddad",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

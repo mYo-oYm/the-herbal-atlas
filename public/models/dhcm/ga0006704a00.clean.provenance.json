@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0006704a00.zip",
+  "sourceSHA256": "9c9792c8681e8a4d27c0a84a164779c850a13021cf1922fb584d788fb8af1baf",
+  "sourceOBJ": "Cinnabaris_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Cinnabaris_8192_virtual.jpg",
+      "bytes": 3315908
+    },
+    {
+      "name": "Cinnabaris_8192_virtual.mtl",
+      "bytes": 471
+    },
+    {
+      "name": "Cinnabaris_8192_virtual.obj",
+      "bytes": 9186998
+    }
+  ],
+  "excludedObjects": [
+    "Label"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 260020,
+  "triangleCount": 87401,
+  "sourceMaterials": [
+    "Cinnabaris_8192_virtual"
+  ],
+  "texture": {
+    "sourceFile": "Cinnabaris_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Cinnabaris_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 9995156,
+  "outputSHA256": "f92dcf1c4b5c7b9125abcf8a8073fd0b345a85195c47f773c5ad5c7fd9f02588",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 5630888,
+  "compressedOutputSHA256": "f7e9cb9b8326c48b14e70880e25a5a906d169b1c46c5b9d43c09df39d97ab6f8"
+}

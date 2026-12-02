@@ -1,0 +1,22 @@
+{
+  "id": "72150",
+  "imageName": "GA0000786a00_02草烏(生).JPG",
+  "sourceSpecimen": "GA0000786a00",
+  "sourceName": "草烏",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=72150&imageName=GA0000786a00_02%E8%8D%89%E7%83%8F%28%E7%94%9F%29.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "bb89c265506ddf624784a7627751b9f61dce6730c0f66f2fd0f9f00a578679a1",
+  "outputSHA256": "7d5280601afdfd3157c190c899feb53afc840dc82948c1158e0d1830bbe052be",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

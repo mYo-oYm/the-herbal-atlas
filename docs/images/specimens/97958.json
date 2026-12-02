@@ -1,0 +1,22 @@
+{
+  "id": "97958",
+  "imageName": "貓爪草",
+  "sourceSpecimen": "GB0003948a00",
+  "sourceName": "小毛茛",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=97958&imageName=%E8%B2%93%E7%88%AA%E8%8D%89",
+  "sourceSize": [
+    4468,
+    6928
+  ],
+  "webSize": [
+    1321,
+    2048
+  ],
+  "sourceSHA256": "030fbd8d219538cb7e529c2968489ae8b568f6778b4385354b2133b0d60413b8",
+  "outputSHA256": "1277acc79a30261968451c84ab1001939273f22e04ef0c96fa218227b04c0d73",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

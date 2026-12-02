@@ -1,0 +1,22 @@
+{
+  "id": "88013",
+  "imageName": "明黨參",
+  "sourceSpecimen": "GA0006561a00",
+  "sourceName": "明黨參",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=88013&imageName=%E6%98%8E%E9%BB%A8%E5%8F%83",
+  "sourceSize": [
+    5168,
+    3448
+  ],
+  "webSize": [
+    2048,
+    1366
+  ],
+  "sourceSHA256": "00d09d01369935c8798fc4d10418a4c2cf70336834f310ee3949f697163905d3",
+  "outputSHA256": "534f5945fcb950e522bdf2067cd3d1afa3f19db24a2da7f983a982eab0b0546b",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

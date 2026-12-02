@@ -1,0 +1,22 @@
+{
+  "id": "77046",
+  "imageName": "GB0001749a00_01金櫻子.JPG",
+  "sourceSpecimen": "GB0001749a00",
+  "sourceName": "金櫻子",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=77046&imageName=GB0001749a00_01%E9%87%91%E6%AB%BB%E5%AD%90.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "255965f6fda04157464d04033bd14fb667d61620d1c0c384d9e36ac3db8ddc31",
+  "outputSHA256": "1515e09f667df110b5525615f0d6c8768cbec8fd6646d519db2979822f5681ca",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

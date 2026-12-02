@@ -1,0 +1,22 @@
+{
+  "id": "52393",
+  "imageName": "GA0000755a00_08芥子",
+  "sourceSpecimen": "GA0000755a00",
+  "sourceName": "芥子",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52393&imageName=GA0000755a00_08%E8%8A%A5%E5%AD%90",
+  "sourceSize": [
+    8412,
+    5478
+  ],
+  "webSize": [
+    2048,
+    1334
+  ],
+  "sourceSHA256": "f69b665e21501ebf55f7f08477c30a44440ce53c7e304413a04ecc2088e78763",
+  "outputSHA256": "58a77f8e83b753842b36157701cf3356a544669907ac1d70e52f2afe7f4920c4",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

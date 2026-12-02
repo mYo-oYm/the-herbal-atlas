@@ -1,0 +1,22 @@
+{
+  "id": "68522",
+  "imageName": "GA0000751a00_01柏子仁.JPG",
+  "sourceSpecimen": "GA0000751a00",
+  "sourceName": "柏子仁",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=68522&imageName=GA0000751a00_01%E6%9F%8F%E5%AD%90%E4%BB%81.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "4e6ad1be49e45e2dc279dc31cfb3ef507d025181b14fc3b9cb3d781395ed27b3",
+  "outputSHA256": "536b574bbbcb6f72c7420dd3869c21d5aaf90f5334c2795a10ac2df2069ab2f4",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

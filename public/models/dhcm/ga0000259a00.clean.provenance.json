@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0000259a00.zip",
+  "sourceSHA256": "396f64347570cce9da2225375b2ab836fb051fdc09c1bf936f154e4b32a535a4",
+  "sourceOBJ": "Radix_Morindae_Officinalis_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Radix_Morindae_Officinalis_8192_virtual.jpg",
+      "bytes": 10849344
+    },
+    {
+      "name": "Radix_Morindae_Officinalis_8192_virtual.mtl",
+      "bytes": 275
+    },
+    {
+      "name": "Radix_Morindae_Officinalis_8192_virtual.obj",
+      "bytes": 28027470
+    }
+  ],
+  "excludedObjects": [
+    "Radix_Morindae_Officinalis_8192.001"
+  ],
+  "excludedSourceFaces": 1946,
+  "vertexCount": 311105,
+  "triangleCount": 164450,
+  "sourceMaterials": [
+    "Radix_Morindae_Officinalis_8192"
+  ],
+  "texture": {
+    "sourceFile": "Radix_Morindae_Officinalis_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Radix_Morindae_Officinalis_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 13505688,
+  "outputSHA256": "b39fb1c49afbb87f4be176c6ff34818c8d24e55086e35ac0af10424a12c87de3",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 9051804,
+  "compressedOutputSHA256": "53e309ae01dd50b0f010fa718f7f5133e89c6f672b16631a5e18c776c3c2a426"
+}

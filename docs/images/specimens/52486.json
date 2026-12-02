@@ -1,0 +1,22 @@
+{
+  "id": "52486",
+  "imageName": "GB0000786a00_03益母草.jpg",
+  "sourceSpecimen": "GB0000786a00",
+  "sourceName": "益母草",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52486&imageName=GB0000786a00_03%E7%9B%8A%E6%AF%8D%E8%8D%89.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "f493f127713e987051b300029aae19b1c44ef7fa19482d6bd5424472580f6e1f",
+  "outputSHA256": "3b867927306dc8a797830bbb44b51c9223c52d0e1d18a59cb2f6637ecba89f92",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

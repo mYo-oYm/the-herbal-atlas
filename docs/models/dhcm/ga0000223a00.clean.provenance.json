@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0000223a00.zip",
+  "sourceSHA256": "0c2e3b4d34d8b36803bbe93fa3782e296e79db04efe489970ed59a6e7fd30a6d",
+  "sourceOBJ": "Rhizoma_Coptidis_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Rhizoma_Coptidis_8192_virtual.jpg",
+      "bytes": 12605401
+    },
+    {
+      "name": "Rhizoma_Coptidis_8192_virtual.mtl",
+      "bytes": 255
+    },
+    {
+      "name": "Rhizoma_Coptidis_8192_virtual.obj",
+      "bytes": 32667995
+    }
+  ],
+  "excludedObjects": [
+    "Rhizoma_Coptidis_8192.001"
+  ],
+  "excludedSourceFaces": 899,
+  "vertexCount": 383653,
+  "triangleCount": 168606,
+  "sourceMaterials": [
+    "Rhizoma_Coptidis_8192"
+  ],
+  "texture": {
+    "sourceFile": "Rhizoma_Coptidis_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Rhizoma_Coptidis_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 16037396,
+  "outputSHA256": "0cf99147b6fc38ed08b08c2f0fc401c7a1fa28f9f78e88d8d504583734dcb1e8",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 11391396,
+  "compressedOutputSHA256": "0efdfba87663d13355a44b3161103d75e345417a916e18e6c76d14f36ac98cab"
+}

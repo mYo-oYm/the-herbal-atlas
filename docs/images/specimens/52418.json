@@ -1,0 +1,22 @@
+{
+  "id": "52418",
+  "imageName": "GB0000045a00_03當歸.jpg",
+  "sourceSpecimen": "GB0000045a00",
+  "sourceName": "當歸",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52418&imageName=GB0000045a00_03%E7%95%B6%E6%AD%B8.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "227f5968dc2da3df4a411b277c66aceca56af50653239709cc153060bc4ea420",
+  "outputSHA256": "1f5db76ac9ec7d2ac1ead6a29d47a4d0070798c5751dae63d998f497056796ac",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

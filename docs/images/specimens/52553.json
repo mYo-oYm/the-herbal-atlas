@@ -1,0 +1,22 @@
+{
+  "id": "52553",
+  "imageName": "GB0001216a00 _01遠志.JPG",
+  "sourceSpecimen": "GB0001216a00",
+  "sourceName": "遠志",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52553&imageName=GB0001216a00+_01%E9%81%A0%E5%BF%97.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "f7b07e7b4dbc04da83d36c30dcd35e221fdd5ece33422a1f3dc9f6c78eac2e6a",
+  "outputSHA256": "7d6bc5d94a1d6d7660838bcf4464cba68f9b287c2587f0d8471389ddfd991bf1",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

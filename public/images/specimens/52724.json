@@ -1,0 +1,22 @@
+{
+  "id": "52724",
+  "imageName": "GB0001444a00_02草珊瑚",
+  "sourceSpecimen": "GB0001444a00",
+  "sourceName": "草珊瑚",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52724&imageName=GB0001444a00_02%E8%8D%89%E7%8F%8A%E7%91%9A",
+  "sourceSize": [
+    5590,
+    8628
+  ],
+  "webSize": [
+    1327,
+    2048
+  ],
+  "sourceSHA256": "4faa6cb80678c08a0ba9cc66c28394f6dd8871e9e959cf6967c503887f63aa34",
+  "outputSHA256": "ca03bacfc3ee8c14b47ae0a685ba51e63ea4217abda7e6c2531640b121c0144f",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

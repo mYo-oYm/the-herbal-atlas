@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "PH428.003"
+  ],
+  "excludedSourceFaces": 11701,
+  "sourceArchiveSHA256": "af37726d0aeaa5df9ce7325424b7601bd7de3c77b4321ed9ff848a707a3296e2",
+  "sourceTextures": [
+    "Citri_Reticulatae_Pericarpium_8192.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "479b64b4f7a57b6c01b03d99436388dc4055309af8d6c1e101be2d0466e27c54"
+}

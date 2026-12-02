@@ -1,0 +1,22 @@
+{
+  "id": "52741",
+  "imageName": "GB0000519a00_02播娘蒿.jpg",
+  "sourceSpecimen": "GB0000519a00",
+  "sourceName": "播娘蒿",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52741&imageName=GB0000519a00_02%E6%92%AD%E5%A8%98%E8%92%BF.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "d4ac8c8313703291c3c436e2e9751ce1eaf57d2808ab42d873115db2a98add86",
+  "outputSHA256": "b635719c733af3648c6a4daf7be4f28105a2af5b3d0ab1191afd2f2b70cb4b4c",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "52478",
+  "imageName": "GB0000709a00_02紫菀.jpg",
+  "sourceSpecimen": "GB0000709a00",
+  "sourceName": "紫菀",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52478&imageName=GB0000709a00_02%E7%B4%AB%E8%8F%80.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "76ce780dda224ab385b595e83340004d09e91037d924524da05154e0e3a64e23",
+  "outputSHA256": "4ad1346a83e472ab06d369633cf003b519e951c0e007c0d857cc84a1e63fb8f9",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

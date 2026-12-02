@@ -1,0 +1,22 @@
+{
+  "id": "88105",
+  "imageName": "GB0000421a00_02毛冬青.jpg",
+  "sourceSpecimen": "GB0000421a00",
+  "sourceName": "毛冬青",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=88105&imageName=GB0000421a00_02%E6%AF%9B%E5%86%AC%E9%9D%92.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "1f89187024b426d5afdae5480e7fbd1fec82e18ec36c09f3387c54481985e5d8",
+  "outputSHA256": "63aed2f434e123a0ffc984617641e40b828e0b01d7c6fa3832be32b6b86a5c15",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

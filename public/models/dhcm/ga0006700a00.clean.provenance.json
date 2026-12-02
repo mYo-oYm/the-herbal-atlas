@@ -1,0 +1,69 @@
+{
+  "sourceArchive": "ga0006700a00.zip",
+  "sourceSHA256": "7506133ff76ece7dd3cd41284a21df010a1b23c0e1ffa0202add163039e431f5",
+  "sourceOBJ": "Gecko_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Gecko_8192_virtual.jpg",
+      "bytes": 12717380
+    },
+    {
+      "name": "Gecko_8192_virtual.mtl",
+      "bytes": 447
+    },
+    {
+      "name": "Gecko_8192_virtual.obj",
+      "bytes": 46087600
+    }
+  ],
+  "excludedObjects": [
+    "Label"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 343532,
+  "triangleCount": 436785,
+  "sourceMaterials": [
+    "Gecko_8192_virtual"
+  ],
+  "texture": {
+    "sourceFile": "Gecko_8192_virtual.jpg",
+    "sourceSize": [
+      13408,
+      13408
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88",
+    "decodeNote": "Native JPEG draft reduction before 2K resize"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Gecko_8192_virtual.jpg",
+      "sourceSize": [
+        13408,
+        13408
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88",
+      "decodeNote": "Native JPEG draft reduction before 2K resize"
+    }
+  ],
+  "outputBytes": 17043440,
+  "outputSHA256": "20611cc11d9977c9c9cde2a612b01814247e379cd9b4f7becf653a2cc64b981f",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 9486528,
+  "compressedOutputSHA256": "ab7b8b29c02bcd4fe22ef9f55f2a6786132c378c05ab07e0e0deef81923c140b"
+}

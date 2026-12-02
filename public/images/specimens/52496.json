@@ -1,0 +1,22 @@
+{
+  "id": "52496",
+  "imageName": "GB0000872a00_02知母.jpg",
+  "sourceSpecimen": "GB0000872a00",
+  "sourceName": "知母",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52496&imageName=GB0000872a00_02%E7%9F%A5%E6%AF%8D.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "311e10d5dbc3c70762feece0d5285f3949b538cac447e5c8621525a234d6111e",
+  "outputSHA256": "002c562e321fd88a4e1fa5bc85ac59398c2bec60a769666e9a0a8096f3e67f30",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

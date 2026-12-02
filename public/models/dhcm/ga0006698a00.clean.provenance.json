@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0006698a00.zip",
+  "sourceSHA256": "37312dfb3d726dd48b9f9bd3931ab301754805c6900ca474f4d9690625d896bb",
+  "sourceOBJ": "Cornu_Cervi_Pantotrichum_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Cornu_Cervi_Pantotrichum_8192_virtual.jpg",
+      "bytes": 5429305
+    },
+    {
+      "name": "Cornu_Cervi_Pantotrichum_8192_virtual.mtl",
+      "bytes": 523
+    },
+    {
+      "name": "Cornu_Cervi_Pantotrichum_8192_virtual.obj",
+      "bytes": 17041957
+    }
+  ],
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 474382,
+  "triangleCount": 158166,
+  "sourceMaterials": [
+    "Cornu_Cervi_Pantotrichum_8192_virtual"
+  ],
+  "texture": {
+    "sourceFile": "Cornu_Cervi_Pantotrichum_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Cornu_Cervi_Pantotrichum_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 18029576,
+  "outputSHA256": "ebcbd0110235dbf725d1b2c6aee029098a6331632cd772d1fbd493d779852c76",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 10157356,
+  "compressedOutputSHA256": "684445ff0493c6056f77c232e9d2fcc8f4ac9da254f94c3698eafa4901fb8028"
+}

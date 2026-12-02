@@ -1,0 +1,22 @@
+{
+  "id": "52654",
+  "imageName": "GB0001792a00_02黑三棱",
+  "sourceSpecimen": "GB0001792a00",
+  "sourceName": "黑三棱",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52654&imageName=GB0001792a00_02%E9%BB%91%E4%B8%89%E6%A3%B1",
+  "sourceSize": [
+    5384,
+    8360
+  ],
+  "webSize": [
+    1319,
+    2048
+  ],
+  "sourceSHA256": "c2228cdd96cc35144dca4b225dccc7471308d0817189ec87a81c0708129baae0",
+  "outputSHA256": "8b93dc328f146b99dee6fdbaca47143b246caba769172636b59e5b090cad87a7",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

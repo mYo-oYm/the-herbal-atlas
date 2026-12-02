@@ -1,0 +1,22 @@
+{
+  "id": "52032",
+  "imageName": "GA0000674a00_03北沙參",
+  "sourceSpecimen": "GA0000674a00",
+  "sourceName": "北沙參",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52032&imageName=GA0000674a00_03%E5%8C%97%E6%B2%99%E5%8F%83",
+  "sourceSize": [
+    6720,
+    4480
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "a302852703f1006b42598335b4431bad29f9025a78eb77802813074c19c18eb5",
+  "outputSHA256": "5aec912bccbc11a116b419434097d8c443b527a5035730e8790b4f60ed048aed",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "52048",
+  "imageName": "GA0000738a00_05天冬",
+  "sourceSpecimen": "GA0000738a00",
+  "sourceName": "天冬",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52048&imageName=GA0000738a00_05%E5%A4%A9%E5%86%AC",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "bd15d51fe8aaf81c61f957e45b8b218ba14756e5b419719583f29b184fb89545",
+  "outputSHA256": "efa96283dfb9f323aab19446455a2efda6ab0bc6fd00bf05bd400583b022e7b4",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

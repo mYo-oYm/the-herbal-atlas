@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "sourceArchiveSHA256": "bab0941836316991dc1592acce7a1b740240040a56f3b08f842333976a0bea51",
+  "sourceTextures": [
+    "Cornu_Saigae_Tataricae_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "682fd69a6a7d4dff9ed3319aedf7f11112d13c4277c03d6b6d0c34402a24e094"
+}

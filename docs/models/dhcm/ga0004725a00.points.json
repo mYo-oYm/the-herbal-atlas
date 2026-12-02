@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "sourceArchiveSHA256": "2d94b49f576571320b91ed629e2046322931568b7e6c2dc3565496a3f5b0ec3d",
+  "sourceTextures": [
+    "Gypsum_Fibrosum_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "2b94a06e36f844eeda0f2ffd8af9bfb4c51faac16c16be33689d7ed02f86fee7"
+}

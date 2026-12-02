@@ -1,0 +1,22 @@
+{
+  "id": "52565",
+  "imageName": "GB0001299a00_01荊芥.jpg",
+  "sourceSpecimen": "GB0001299a00",
+  "sourceName": "荊芥",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52565&imageName=GB0001299a00_01%E8%8D%8A%E8%8A%A5.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "ccb4136f9fc91d71dda3b686a4da6ed8a21e522bf58d5367240c87720ace01cb",
+  "outputSHA256": "b76a94bde10c8899f699ca03f9468323bf6f5426629ec8a86545f3d21b5b07c4",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

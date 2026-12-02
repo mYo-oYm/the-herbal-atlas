@@ -1,0 +1,22 @@
+{
+  "id": "52601",
+  "imageName": "GB0001602a00_01栝樓.JPG",
+  "sourceSpecimen": "GB0001602a00",
+  "sourceName": "栝樓",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52601&imageName=GB0001602a00_01%E6%A0%9D%E6%A8%93.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "6aaac20d599a9bf5408144686eada082317a0bce797fc5e6b9db4d1d069b71f2",
+  "outputSHA256": "c01779500748d7d2a39a9da923602a7c924a71e833e2182901640cad5d4f0d9b",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "52640",
+  "imageName": "GB0001811a00_01雲南重樓",
+  "sourceSpecimen": "GB0001811a00",
+  "sourceName": "雲南重樓",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52640&imageName=GB0001811a00_01%E9%9B%B2%E5%8D%97%E9%87%8D%E6%A8%93",
+  "sourceSize": [
+    5472,
+    8464
+  ],
+  "webSize": [
+    1324,
+    2048
+  ],
+  "sourceSHA256": "b1c38691bf90aac9f2f1599fa3befd09e341434f83a7df800b5d0ce7f2774be1",
+  "outputSHA256": "efb63fd17bc54993566b51d4cdc6fd268098ad28fb787000bf0acfee795a7399",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0003479a00.zip",
+  "sourceSHA256": "1a08e8733239039aa2b41112f1b6c3c1a3018f4486a899cd194e9c10e4aef6f8",
+  "sourceOBJ": "Flos_Farfarae_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Flos_Farfarae_8192_virtual.obj",
+      "bytes": 33545457
+    },
+    {
+      "name": "Flos_Farfarae_8192_virtual.mtl",
+      "bytes": 478
+    },
+    {
+      "name": "Flos_Farfarae_8192_virtual.jpg",
+      "bytes": 6411243
+    }
+  ],
+  "excludedObjects": [
+    "Label"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 256429,
+  "triangleCount": 322844,
+  "sourceMaterials": [
+    "Flos_Fafarae_8192_virtual"
+  ],
+  "texture": {
+    "sourceFile": "Flos_Farfarae_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Flos_Farfarae_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 13165800,
+  "outputSHA256": "cb5cf1e73142c8ec1a7d14bd95b5d14b2b968d541265e6c2ee58a098c51d1623",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 7542276,
+  "compressedOutputSHA256": "4a4c18fa77773441d39822b5fd533c3dd0255d85865b1a516c6ffeb4c2533701"
+}

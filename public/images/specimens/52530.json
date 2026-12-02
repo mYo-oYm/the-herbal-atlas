@@ -1,0 +1,22 @@
+{
+  "id": "52530",
+  "imageName": "GB0001074a00_01金毛狗脊.JPG",
+  "sourceSpecimen": "GB0001074a00",
+  "sourceName": "金毛狗脊",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52530&imageName=GB0001074a00_01%E9%87%91%E6%AF%9B%E7%8B%97%E8%84%8A.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "70efe246238e20621c36b0c3cf7bfaaaf9eb26039dcdc41a408384a0d1f8a58c",
+  "outputSHA256": "9d738cbbb453e253142c3b1b6ba9370a5a13c9188def0b4ba6bccfcd48f739cb",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "52415",
+  "imageName": "GB0000035a00_02膜莢黃芪.jpg",
+  "sourceSpecimen": "GB0000035a00",
+  "sourceName": "膜莢黃芪",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52415&imageName=GB0000035a00_02%E8%86%9C%E8%8E%A2%E9%BB%83%E8%8A%AA.jpg",
+  "sourceSize": [
+    5590,
+    8472
+  ],
+  "webSize": [
+    1351,
+    2048
+  ],
+  "sourceSHA256": "b52be7866839cd4c5d14279910a4d690fdc80c422f1c8f05290e4ada1c9aaf8f",
+  "outputSHA256": "f4abe01a967cd6a88ebbf8b5bb467f26ca0382fa69fd4df74872e4a6f74c0a1f",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

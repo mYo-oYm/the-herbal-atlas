@@ -1,0 +1,22 @@
+{
+  "id": "67022",
+  "imageName": "GA0000314a00_01威靈仙",
+  "sourceSpecimen": "GA0000314a00",
+  "sourceName": "威靈仙",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=67022&imageName=GA0000314a00_01%E5%A8%81%E9%9D%88%E4%BB%99",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "9f1f7ad5ed05041d6794b68431b2b991cbe9b346e23c4d80894f83b118fd7bb7",
+  "outputSHA256": "9fe5467c523953c642ebb2ea7ef795c7b065e9f1be563a1d5458ed6c6ca8c322",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

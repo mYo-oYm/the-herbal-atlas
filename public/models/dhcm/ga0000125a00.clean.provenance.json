@@ -1,0 +1,94 @@
+{
+  "sourceArchive": "ga0000125a00.zip",
+  "sourceSHA256": "ebee8e6b85cdf340387acd0afcea6d92a46be857a57c7229d0168f0129ab5b52",
+  "sourceOBJ": "model.obj",
+  "members": [
+    {
+      "name": "model.mtl",
+      "bytes": 91
+    },
+    {
+      "name": "model.obj",
+      "bytes": 128021236
+    },
+    {
+      "name": "Binary_0.jpeg",
+      "bytes": 7626593
+    }
+  ],
+  "excludedFaceIndices": [
+    413150,
+    413151
+  ],
+  "faceSelection": {
+    "sourceSHA256": "ebee8e6b85cdf340387acd0afcea6d92a46be857a57c7229d0168f0129ab5b52",
+    "sourceOBJ": "model.obj",
+    "mode": "exclude",
+    "faceIndices": [
+      413150,
+      413151
+    ],
+    "method": "Explicit original face ordinals of isolated two-triangle planar component; selected for inspection, never discarding other disconnected specimen fragments",
+    "componentBounds": {
+      "min": [
+        -0.9740189909934998,
+        -5.063583577523487,
+        -6.803372077832082e-7
+      ],
+      "max": [
+        0.9740189909934998,
+        -3.936417631706221,
+        -5.288925005822475e-7
+      ]
+    }
+  },
+  "excludedObjects": [],
+  "excludedSourceFaces": 2,
+  "sourceFaceCount": 413152,
+  "vertexCount": 613092,
+  "triangleCount": 413150,
+  "sourceMaterials": [
+    "material_0.001"
+  ],
+  "texture": {
+    "sourceFile": "Binary_0.jpeg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88",
+    "decodeNote": "Full source decode before 2K resize"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Binary_0.jpeg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88",
+      "decodeNote": "Full source decode before 2K resize"
+    }
+  ],
+  "outputBytes": 25936136,
+  "outputSHA256": "b50fb28601db87cf897073f0769c736c43857054b448d4f33f5524b0495c7ac6",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 16363420,
+  "compressedOutputSHA256": "2a15674d21b3e71f6a6290e79b3c01f61edf45c3e85301f614b147d259b5ee59"
+}

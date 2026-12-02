@@ -1,0 +1,22 @@
+{
+  "id": "52531",
+  "imageName": "GB0001081a00_01地耳草.JPG",
+  "sourceSpecimen": "GB0001081a00",
+  "sourceName": "地耳草",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52531&imageName=GB0001081a00_01%E5%9C%B0%E8%80%B3%E8%8D%89.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "539902cb240a2b777f21893b6a6100037d952999b746203700ce4b78c0c963fe",
+  "outputSHA256": "86d093c243e6089552b130917c9d22d065bbff460dd04fdefb6922407f7e4a68",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

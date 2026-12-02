@@ -1,0 +1,22 @@
+{
+  "id": "87978",
+  "imageName": "GA0004046a00_穿山龍",
+  "sourceSpecimen": "GA0004046a00",
+  "sourceName": "穿山龍",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=87978&imageName=GA0004046a00_%E7%A9%BF%E5%B1%B1%E9%BE%8D",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "70d3cd80f6b99d73cd8c4c7b0ae3bfc2dea78f13005d2bdb521fdf18bc843443",
+  "outputSHA256": "bd52e175fedd8d71482670891e790138b41197071be4bc3a700192f29e206309",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

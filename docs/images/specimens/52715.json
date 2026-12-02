@@ -1,0 +1,22 @@
+{
+  "id": "52715",
+  "imageName": "GA0000254a00_01五加皮.JPG",
+  "sourceSpecimen": "GA0000254a00",
+  "sourceName": "五加皮",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52715&imageName=GA0000254a00_01%E4%BA%94%E5%8A%A0%E7%9A%AE.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "f7bcb49e24cfc6430feeea86237d41a890c90692262b115b1d90dc5bc6bd8404",
+  "outputSHA256": "1ed1b17b60aa2e43acd393ea59c71cc9ef8918195a7c1ad8d9c8f0904547f72b",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "52588",
+  "imageName": "GB0001474a00_01檳榔.JPG",
+  "sourceSpecimen": "GB0001474a00",
+  "sourceName": "檳榔",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52588&imageName=GB0001474a00_01%E6%AA%B3%E6%A6%94.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "4144bc7db6670182f9cce6f0bc61ca13333886230a780f77bca4b3e2a511eb79",
+  "outputSHA256": "472ee4f86c5b7d2f1244a4c310242288078d135c671b6e1688621e8bfd1ab920",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

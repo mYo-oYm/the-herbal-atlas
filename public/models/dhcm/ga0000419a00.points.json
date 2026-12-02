@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "PH428.003"
+  ],
+  "excludedSourceFaces": 11701,
+  "sourceArchiveSHA256": "4b89051de4d922fb34bf5f5ee862b90fafe26a643ecb26d2cb97e3c5ebcf0a5b",
+  "sourceTextures": [
+    "Cortex_Eucommiae_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "7c06edb1b43d3a727408008381a38e3510cc598c478d015f1941c1da4360f0d6"
+}

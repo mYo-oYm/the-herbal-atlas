@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "sourceArchiveSHA256": "37312dfb3d726dd48b9f9bd3931ab301754805c6900ca474f4d9690625d896bb",
+  "sourceTextures": [
+    "Cornu_Cervi_Pantotrichum_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "3c028afa3cdd9fff19ce63ae1c37c062b32d431d8aa55307a4a9425b04f4a0db"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "52718",
+  "imageName": "GB0001819a00_01胡椒",
+  "sourceSpecimen": "GB0001819a00",
+  "sourceName": "胡椒",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52718&imageName=GB0001819a00_01%E8%83%A1%E6%A4%92",
+  "sourceSize": [
+    5504,
+    8412
+  ],
+  "webSize": [
+    1340,
+    2048
+  ],
+  "sourceSHA256": "b46f50f80341639680d34851850730628d376bda41c8511c034b54dfe737527f",
+  "outputSHA256": "c62ae441762e3ad96cd8fcf8d51b2915ec6a2628f43482bacfdc6124cb453b6f",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

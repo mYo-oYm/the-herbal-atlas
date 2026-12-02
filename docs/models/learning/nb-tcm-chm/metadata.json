@@ -1,0 +1,35 @@
+{
+  "tfjsVersion": "1.3.1",
+  "packageVersion": "0.8.4-alpha2",
+  "packageName": "@teachablemachine/image",
+  "imageSize": 224,
+  "labels": [
+    "Alpiniae Katsumadai Semen",
+    "Amomi Fructus",
+    "Amomi Fructus Rotundus",
+    "Armeniacae Semen Amarum",
+    "Chaenomelis Fructus",
+    "Corni Fructus",
+    "Crataegi Fructus",
+    "Foeniculi Fructus",
+    "Forsythiae Fructus",
+    "Gardeniae Fructus",
+    "Kochiae Fructus",
+    "Lycii Fructus",
+    "Mume Fructus",
+    "Persicae Semen",
+    "Psoraleae Fructus",
+    "Rosae Laevigatae Frucyus",
+    "Rubi Fructus",
+    "Schisandrae Chinensis Fructus",
+    "Toosendan Fructus",
+    "Trichosanthis Pericarpoium"
+  ],
+  "modelName": "NB-TCM-CHM fruit visual experiment",
+  "userMetadata": {
+    "preprocess": "contain entire image on white 224×224 canvas; normalize /127 − 1",
+    "base": "MobileNet V1 alpha .25 + global average pooling",
+    "dataset": "10.17632/2kjmzjyrmd.3"
+  },
+  "timeStamp": "2026-11-29T23:13:23.635Z"
+}

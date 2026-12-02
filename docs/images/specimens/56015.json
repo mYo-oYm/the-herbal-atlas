@@ -1,0 +1,22 @@
+{
+  "id": "56015",
+  "imageName": "GB0000848a00 _02黃連.jpg",
+  "sourceSpecimen": "GB0000848a00",
+  "sourceName": "黃連",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=56015&imageName=GB0000848a00+_02%E9%BB%83%E9%80%A3.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "0f3668c1e1242d5d02f5c2449e7d40cc61cf6ad7814622f412aabb3518fc4a86",
+  "outputSHA256": "787901e7f209e77037c88c6d8621b2ed6e8f3997dc87ed9d68e528e344114426",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

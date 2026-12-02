@@ -1,0 +1,22 @@
+{
+  "id": "52484",
+  "imageName": "GB0000769a00_02孩兒參.jpg",
+  "sourceSpecimen": "GB0000769a00",
+  "sourceName": "孩兒參",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52484&imageName=GB0000769a00_02%E5%AD%A9%E5%85%92%E5%8F%83.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "662bd0f870b8b14b56998a706363c7d7bc05b54890d70bd4816c72a2b5f30aeb",
+  "outputSHA256": "3cb11d5672752e00021fe53b5245af82c5f5e5e2250279b7e3b75865e3261fe1",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

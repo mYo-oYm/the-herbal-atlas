@@ -1,0 +1,22 @@
+{
+  "id": "52119",
+  "imageName": "GA0000763a00_03半邊蓮.JPG",
+  "sourceSpecimen": "GA0000763a00",
+  "sourceName": "半邊蓮",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52119&imageName=GA0000763a00_03%E5%8D%8A%E9%82%8A%E8%93%AE.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "10f9edf9d4fdf5fb327c284fcbc90f8ebd620873bd2e7fe4ff650d1a62e4a51c",
+  "outputSHA256": "b12bafb65cd1c2f80bb38ecd346d09e063be83d052b6891498c986f7c26a2fba",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

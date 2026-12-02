@@ -1,0 +1,22 @@
+{
+  "id": "51766",
+  "imageName": "GA0000277a00_01合歡皮.JPG",
+  "sourceSpecimen": "GA0000277a00",
+  "sourceName": "合歡皮",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51766&imageName=GA0000277a00_01%E5%90%88%E6%AD%A1%E7%9A%AE.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "4f636aa370ae17b2320050887c06eb4c98c1ced230d1f42b4c4cfb19f30788f2",
+  "outputSHA256": "37265a1cd6244a3f93df2420b7cc7b34c75ca53ab4a665bdbd78844ab17da497",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

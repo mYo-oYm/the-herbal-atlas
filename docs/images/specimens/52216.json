@@ -1,0 +1,22 @@
+{
+  "id": "52216",
+  "imageName": "GA0003483a00_芫花",
+  "sourceSpecimen": "GA0003483a00",
+  "sourceName": "芫花",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52216&imageName=GA0003483a00_%E8%8A%AB%E8%8A%B1",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "8ff69fb436f722b20a870ef151becb8e70b3c604e37737377fd9f7c58b09e543",
+  "outputSHA256": "704c2adb7e23c3a9831dfef6a8647518f63acc87754d1e01849bb6bb29722be8",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

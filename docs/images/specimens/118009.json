@@ -1,0 +1,22 @@
+{
+  "id": "118009",
+  "imageName": "GA0000519a00_01淫羊藿.jpg",
+  "sourceSpecimen": "GA0000519a00",
+  "sourceName": "淫羊藿",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=118009&imageName=GA0000519a00_01%E6%B7%AB%E7%BE%8A%E8%97%BF.jpg",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "888ec1378ee6339ea90124d40689d254ef5f17d701bbdd054572a61966a3c632",
+  "outputSHA256": "d1c58e76aad0300d1f29f225307eede40762828c48a1453c600f49af517f23f0",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

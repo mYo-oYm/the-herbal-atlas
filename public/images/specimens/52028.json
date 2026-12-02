@@ -1,0 +1,22 @@
+{
+  "id": "52028",
+  "imageName": "GA0000228a00_02_1黃芩",
+  "sourceSpecimen": "GA0000228a00",
+  "sourceName": "黃芩",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52028&imageName=GA0000228a00_02_1%E9%BB%83%E8%8A%A9",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "f73a39f33055d32f7e8e5ddb4ea1537a829d7c84e55327bc97de7cad7f625d09",
+  "outputSHA256": "18d9d6eb8388ddf2f16493e9851fb32ebac2521c7197a743e616fd50bf33be2e",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "sourceArchive": "jinyinhua.zip",
+  "sourceSHA256": "a21d5d393d0ffe2a5063ffa82b899f67776dcd18af4c65bbc9f199b481c62aa8",
+  "sourceOBJ": "Flos_Lonicerae_Japonica.obj",
+  "members": [
+    {
+      "name": "Flos_Lonicerae_Japonica.obj",
+      "bytes": 21264015
+    },
+    {
+      "name": "Flos_Lonicerae_Japonica.mtl",
+      "bytes": 1034
+    },
+    {
+      "name": "Flos_Lonicerae_Japonica.jpg",
+      "bytes": 2081407
+    }
+  ],
+  "excludedObjects": [
+    "Label"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 289668,
+  "triangleCount": 217030,
+  "sourceMaterials": [
+    "Flos_Lonicerae_Japonica",
+    "Hair",
+    "Granular",
+    "Material.003"
+  ],
+  "texture": {
+    "sourceFile": "Flos_Lonicerae_Japonica.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "outputBytes": 12240612,
+  "outputSHA256": "a5be4b33ef16e46ec5512e35d323b5e39b1f210761b247ef684da130fb75f804",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 6280596,
+  "compressedOutputSHA256": "f4505586b052278aa830e84f817152325a7ab296fdbfba3b4dde17a53e5496f3"
+}

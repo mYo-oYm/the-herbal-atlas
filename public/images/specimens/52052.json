@@ -1,0 +1,22 @@
+{
+  "id": "52052",
+  "imageName": "GA0000746a00_05野菊花",
+  "sourceSpecimen": "GA0000746a00",
+  "sourceName": "野菊花",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52052&imageName=GA0000746a00_05%E9%87%8E%E8%8F%8A%E8%8A%B1",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "41fea1f2bce7055b01310e97d41386745177e05da3304d9cf528c8e8eeea9a85",
+  "outputSHA256": "fe10f164b7910b439b8b114817c10137226efeb0fbf101ba67e7c0cca83c539b",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

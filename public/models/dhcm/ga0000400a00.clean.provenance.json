@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0000400a00.zip",
+  "sourceSHA256": "3ab091e96d4f26f7fc93bd778b12032b3cd4e4b66bd50474107cea5311cb66fa",
+  "sourceOBJ": "Radix_Aucklandiae_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Radix_Aucklandiae_8192_virtual.jpg",
+      "bytes": 11509747
+    },
+    {
+      "name": "Radix_Aucklandiae_8192_virtual.mtl",
+      "bytes": 257
+    },
+    {
+      "name": "Radix_Aucklandiae_8192_virtual.obj",
+      "bytes": 25833248
+    }
+  ],
+  "excludedObjects": [
+    "Radix_Aucklandiae_8192.001"
+  ],
+  "excludedSourceFaces": 1213,
+  "vertexCount": 279730,
+  "triangleCount": 159711,
+  "sourceMaterials": [
+    "Radix_Aucklandiae_8192"
+  ],
+  "texture": {
+    "sourceFile": "Radix_Aucklandiae_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Radix_Aucklandiae_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 12423336,
+  "outputSHA256": "7372c6b5e38a4bf5330026fe87e5175b52d5b695c2a6027b9689f325e5991956",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 8333572,
+  "compressedOutputSHA256": "f5d21b0beb6afd51e018ee3c5faa9ec138e31592a8789f7743869ad1d884c89b"
+}

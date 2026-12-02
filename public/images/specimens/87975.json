@@ -1,0 +1,22 @@
+{
+  "id": "87975",
+  "imageName": "GB0000017a00_02人參.jpg",
+  "sourceSpecimen": "GB0000017a00",
+  "sourceName": "人參",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=87975&imageName=GB0000017a00_02%E4%BA%BA%E5%8F%83.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "4c4924f03e575429c955a5af04e46406054eab81351d074875c51da1197bde8f",
+  "outputSHA256": "f12eb0649649228e72ac833577a169d45cb94339ced1ba0c3a4ae45cd5171051",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

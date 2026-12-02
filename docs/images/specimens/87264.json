@@ -1,0 +1,22 @@
+{
+  "id": "87264",
+  "imageName": "GB0001817a00_02野菊",
+  "sourceSpecimen": "GB0001817a00",
+  "sourceName": "野菊",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=87264&imageName=GB0001817a00_02%E9%87%8E%E8%8F%8A",
+  "sourceSize": [
+    5480,
+    8364
+  ],
+  "webSize": [
+    1342,
+    2048
+  ],
+  "sourceSHA256": "426f364d622d635431c4fed9020b75e8b08979796b3634422b9d5039a84d761b",
+  "outputSHA256": "52365bcc344319616223cfb670a148f376b8cf001a143980787d7d5c42996147",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

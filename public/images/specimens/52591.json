@@ -1,0 +1,22 @@
+{
+  "id": "52591",
+  "imageName": "GB0001494a00_01地榆.JPG",
+  "sourceSpecimen": "GB0001494a00",
+  "sourceName": "地榆",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52591&imageName=GB0001494a00_01%E5%9C%B0%E6%A6%86.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "c8e2e99c84253938a4b0501b92be507575d360d72e7cbc58dcad2506f33601dd",
+  "outputSHA256": "1aa0cc0b9a25396fe920da3619ae375b538fe15826277fc8baac695d9519afdb",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

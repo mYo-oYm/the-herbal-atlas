@@ -1,0 +1,71 @@
+{
+  "sourceArchive": "ga0000419a00.zip",
+  "sourceSHA256": "4b89051de4d922fb34bf5f5ee862b90fafe26a643ecb26d2cb97e3c5ebcf0a5b",
+  "sourceOBJ": "Cortex_Eucommiae_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Cortex_Eucommiae_8192_virtual.jpg",
+      "bytes": 8418625
+    },
+    {
+      "name": "Cortex_Eucommiae_8192_virtual.mtl",
+      "bytes": 489
+    },
+    {
+      "name": "Cortex_Eucommiae_8192_virtual.obj",
+      "bytes": 35023617
+    },
+    {
+      "name": "PH000_virtual.png",
+      "bytes": 1582621
+    }
+  ],
+  "excludedObjects": [
+    "PH428.003"
+  ],
+  "excludedSourceFaces": 11701,
+  "vertexCount": 372952,
+  "triangleCount": 198807,
+  "sourceMaterials": [
+    "Cortex_Eucommiae_8192"
+  ],
+  "texture": {
+    "sourceFile": "Cortex_Eucommiae_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Cortex_Eucommiae_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 15365028,
+  "outputSHA256": "aa98896fb77c6b63d97f8f410eedda21e2ce8b639bac058bb0082e1926c76c64",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 10242064,
+  "compressedOutputSHA256": "2f719cc26e32964bc2dfd46c84fc16dac83623c81ea44985bc2edb12efb18f83"
+}

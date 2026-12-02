@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0000260a00.zip",
+  "sourceSHA256": "2fc35f95eb20a88e578e8f67df091b58ce9ee3d165a2c1a9ed9541744cbd5892",
+  "sourceOBJ": "Radix_Pseudostellariae_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Radix_Pseudostellariae_8192_virtual.jpg",
+      "bytes": 9426692
+    },
+    {
+      "name": "Radix_Pseudostellariae_8192_virtual.mtl",
+      "bytes": 267
+    },
+    {
+      "name": "Radix_Pseudostellariae_8192_virtual.obj",
+      "bytes": 22161509
+    }
+  ],
+  "excludedObjects": [
+    "Radix_Pseudostellariae_8192.001"
+  ],
+  "excludedSourceFaces": 11667,
+  "vertexCount": 233382,
+  "triangleCount": 121186,
+  "sourceMaterials": [
+    "Radix_Pseudostellariae_8192"
+  ],
+  "texture": {
+    "sourceFile": "Radix_Pseudostellariae_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Radix_Pseudostellariae_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 10379784,
+  "outputSHA256": "15375827b406dc7a4096e28c9c9612d4b7be5806355d3ac11096f7d4d84079cd",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 7076624,
+  "compressedOutputSHA256": "0d7de8334d78ca1f26bbf48d5c0ea336f9631bec70224f261cec394d8ca55a8d"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "51742",
+  "imageName": "GA0000164a00_03澤瀉.JPG",
+  "sourceSpecimen": "GA0000164a00",
+  "sourceName": "澤瀉",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51742&imageName=GA0000164a00_03%E6%BE%A4%E7%80%89.JPG",
+  "sourceSize": [
+    6768,
+    4512
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "9eac94fbe85f3e3bd2cf8581a658cc9658d81c2d277fff5263282c9c6b4012b1",
+  "outputSHA256": "f506b8351f9c99ba2168c1b726fa2f5be6334c2ff7c0624de1437489f64d0552",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "52529",
+  "imageName": "GB0001067a00_01艾.JPG",
+  "sourceSpecimen": "GB0001067a00",
+  "sourceName": "艾",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52529&imageName=GB0001067a00_01%E8%89%BE.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "fea2305de83d623677cb98b32f4201ac3668f1adf6bf88221c8d9113b31523bb",
+  "outputSHA256": "b49c573b4ccadbdf4038ba48789e7cfcf8323d72d0afdc01b7e21a993f428e6a",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

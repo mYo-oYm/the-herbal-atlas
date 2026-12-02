@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "sourceArchiveSHA256": "4339331fbbd59cea68afb17ce4acc6cbbe0d16a6b96f8d86f7fc3defe000b5d7",
+  "sourceTextures": [
+    "Flos_Cathami_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "faa6ed0479cdd8a6667e900c85ba3d19c6d3cb9e45f2c9caf6e0f449c8d800e3"
+}

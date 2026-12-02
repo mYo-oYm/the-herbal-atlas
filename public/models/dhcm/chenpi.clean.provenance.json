@@ -1,0 +1,57 @@
+{
+  "sourceArchive": "chenpi.zip",
+  "sourceSHA256": "af37726d0aeaa5df9ce7325424b7601bd7de3c77b4321ed9ff848a707a3296e2",
+  "sourceOBJ": "Citri_Reticulatae_Pericarpium_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Citri_Reticulatae_Pericarpium_8192.jpg",
+      "bytes": 9690402
+    },
+    {
+      "name": "Citri_Reticulatae_Pericarpium_8192_virtual.mtl",
+      "bytes": 506
+    },
+    {
+      "name": "Citri_Reticulatae_Pericarpium_8192_virtual.obj",
+      "bytes": 35932435
+    },
+    {
+      "name": "PH000_virtual.png",
+      "bytes": 1582621
+    }
+  ],
+  "excludedObjects": [
+    "PH428.003"
+  ],
+  "excludedSourceFaces": 11701,
+  "vertexCount": 411145,
+  "triangleCount": 169958,
+  "sourceMaterials": [
+    "Citri_Reticulatae_Pericarpium_8192"
+  ],
+  "texture": {
+    "sourceFile": "Citri_Reticulatae_Pericarpium_8192.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "outputBytes": 16736924,
+  "outputSHA256": "6c8af836f5d5032dc807bc011a063c77289cf6adced4e533ea4bd78bd43a07df",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 12002856,
+  "compressedOutputSHA256": "da8324696e1a12732feafcac73529181a7239a9dd19b9ded7abf6cdafcc5b17c"
+}

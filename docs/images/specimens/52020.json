@@ -1,0 +1,22 @@
+{
+  "id": "52020",
+  "imageName": "GA0000221a00_02桑寄生",
+  "sourceSpecimen": "GA0000221a00",
+  "sourceName": "桑寄生",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52020&imageName=GA0000221a00_02%E6%A1%91%E5%AF%84%E7%94%9F",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "dd9028eeb7853a159eefb72a0ea6faa798f505d3a9c65fcb78d7435af76d9ae3",
+  "outputSHA256": "635a6a3c2a0a08b7ceecdee48909d8c6639e226fac690e4100426fd050456a28",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

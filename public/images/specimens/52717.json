@@ -1,0 +1,22 @@
+{
+  "id": "52717",
+  "imageName": "GA0000017a00_01山茱萸.JPG",
+  "sourceSpecimen": "GA0000017a00",
+  "sourceName": "山茱萸",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52717&imageName=GA0000017a00_01%E5%B1%B1%E8%8C%B1%E8%90%B8.JPG",
+  "sourceSize": [
+    6720,
+    4480
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "f6e80c520bf1f457cfecadd89a9ff5a81dd986159297e0dc1d53613b38e8a52e",
+  "outputSHA256": "58d029aacd996265acae42feb73e69d6d1623770346de144385a693bf272b141",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

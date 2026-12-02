@@ -1,0 +1,22 @@
+{
+  "id": "88102",
+  "imageName": "廣東王不留行",
+  "sourceSpecimen": "GA0006587a00",
+  "sourceName": "廣東王不留行",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=88102&imageName=%E5%BB%A3%E6%9D%B1%E7%8E%8B%E4%B8%8D%E7%95%99%E8%A1%8C",
+  "sourceSize": [
+    5168,
+    3448
+  ],
+  "webSize": [
+    2048,
+    1366
+  ],
+  "sourceSHA256": "518fe5405bebf7a9a67af4ea993e657cc6754bf160a150d9b75441c7880ee2ca",
+  "outputSHA256": "c75c5ad7f2a0cf5784e291b0f23627dc5f8c02f712321de6868cab0c3d554221",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

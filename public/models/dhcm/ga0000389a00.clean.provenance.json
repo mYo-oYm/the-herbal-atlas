@@ -1,0 +1,53 @@
+{
+  "sourceArchive": "ga0000389a00.zip",
+  "sourceSHA256": "4339331fbbd59cea68afb17ce4acc6cbbe0d16a6b96f8d86f7fc3defe000b5d7",
+  "sourceOBJ": "Flos_Cathami_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Flos_Cathami_8192_virtual.obj",
+      "bytes": 1665726
+    },
+    {
+      "name": "Flos_Cathami_8192_virtual.mtl",
+      "bytes": 462
+    },
+    {
+      "name": "Flos_Cathami_8192_virtual.jpg",
+      "bytes": 1845946
+    }
+  ],
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 50193,
+  "triangleCount": 16775,
+  "sourceMaterials": [
+    "Flos_Cathami"
+  ],
+  "texture": {
+    "sourceFile": "Flos_Cathami_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "outputBytes": 2115748,
+  "outputSHA256": "1f560765c47d2c68d53caa58e3f580db3610c02d55f67a3d18bff43cebbfcd4f",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 1326584,
+  "compressedOutputSHA256": "5a9554e7f400e9aad380f2e250d5f4980d1b4aec3349f84d44137994e6673186"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "51944",
+  "imageName": "GA0000719a00_01佩蘭.JPG",
+  "sourceSpecimen": "GA0000719a00",
+  "sourceName": "佩蘭",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51944&imageName=GA0000719a00_01%E4%BD%A9%E8%98%AD.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "c308054cffc5a77d3903374c5ef8cd6355403e722cec2a3998322f236d47d8e0",
+  "outputSHA256": "8942bf006aef1c55201719aa6d848341b7bcbbf816c9d2548548c6f765589acd",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

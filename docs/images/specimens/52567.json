@@ -1,0 +1,22 @@
+{
+  "id": "52567",
+  "imageName": "GB0001312a00_01黃花蒿.JPG",
+  "sourceSpecimen": "GB0001312a00",
+  "sourceName": "黃花蒿",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52567&imageName=GB0001312a00_01%E9%BB%83%E8%8A%B1%E8%92%BF.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "ef0a71e938d8c091e1df57cd43a4b7fcb763e4cbb93718b82bf153c1ab9a852e",
+  "outputSHA256": "3dd519d3303d481e3a41462d83d19c393a365da0f57d121a40d16082005de79c",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

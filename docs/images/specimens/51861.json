@@ -1,0 +1,22 @@
+{
+  "id": "51861",
+  "imageName": "GA0000543a00_01大青葉.jpg",
+  "sourceSpecimen": "GA0000543a00",
+  "sourceName": "大青葉",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51861&imageName=GA0000543a00_01%E5%A4%A7%E9%9D%92%E8%91%89.jpg",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "87a0f6d651b63fc602a0d4b46ff0f52e5265f0ac4bfe2a61fc043e6ea60acb5c",
+  "outputSHA256": "32a3d275b251468e92fcd7eb51335ea744b9882af1076112ea0a6666ef484228",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

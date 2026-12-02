@@ -1,0 +1,22 @@
+{
+  "id": "52313",
+  "imageName": "GA0003583a00_01桂枝",
+  "sourceSpecimen": "GA0003583a00",
+  "sourceName": "桂枝",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52313&imageName=GA0003583a00_01%E6%A1%82%E6%9E%9D",
+  "sourceSize": [
+    5986,
+    3991
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "e42608e4c933953b9d3e26063b0b734b5320612afd984689e3156aa82365e5b7",
+  "outputSHA256": "3978c39a641ad2b492faf8d3d5d493457d167e4d42ffb9a588181bae9bd7dcbb",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

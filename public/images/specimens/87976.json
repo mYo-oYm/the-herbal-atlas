@@ -1,0 +1,22 @@
+{
+  "id": "87976",
+  "imageName": "GA0000764a00_02一枝黃花.JPG",
+  "sourceSpecimen": "GA0000764a00",
+  "sourceName": "一枝黃花",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=87976&imageName=GA0000764a00_02%E4%B8%80%E6%9E%9D%E9%BB%83%E8%8A%B1.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "274f46ce333333320b575c4dbe3cd7e7175b6730ddbf5873aafa4f2e72f44dfb",
+  "outputSHA256": "298ae73dcc331c91f3dbf8d1e5f5a660a01e1f47b12e88bf60a31a37ec38a750",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

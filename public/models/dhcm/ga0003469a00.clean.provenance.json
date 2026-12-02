@@ -1,0 +1,73 @@
+{
+  "sourceArchive": "ga0003469a00.zip",
+  "sourceSHA256": "61e86e5f01c4ddf6ae6fbb031a08b72ce762f7f8d721c64c6c61c5c931e965a1",
+  "sourceOBJ": "Rhizoma_Cibotii_8192_virtual.obj",
+  "members": [
+    {
+      "name": "PH000_virtual.png",
+      "bytes": 1582621
+    },
+    {
+      "name": "Rhizoma_Cibotii_8192_virtual.jpg",
+      "bytes": 17320761
+    },
+    {
+      "name": "Rhizoma_Cibotii_8192_virtual.mtl",
+      "bytes": 487
+    },
+    {
+      "name": "Rhizoma_Cibotii_8192_virtual.obj",
+      "bytes": 29684789
+    }
+  ],
+  "excludedObjects": [
+    "PH428.003"
+  ],
+  "excludedSourceFaces": 11701,
+  "vertexCount": 310897,
+  "triangleCount": 172500,
+  "sourceMaterials": [
+    "Rhizoma_Cibotii_8192"
+  ],
+  "texture": {
+    "sourceFile": "Rhizoma_Cibotii_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88",
+    "decodeNote": "Full source decode before 2K resize"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Rhizoma_Cibotii_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88",
+      "decodeNote": "Full source decode before 2K resize"
+    }
+  ],
+  "outputBytes": 13770904,
+  "outputSHA256": "f167f609b045d956575b9b8621369f59707895c035947588c64f566aee96dd79",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 9440636,
+  "compressedOutputSHA256": "5441915bce965b7ea5579962daeec0d17361ec4943e71cb7ee4346b5606a064e"
+}

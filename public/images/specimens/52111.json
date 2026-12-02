@@ -1,0 +1,22 @@
+{
+  "id": "52111",
+  "imageName": "GA0000514a00_02路路通",
+  "sourceSpecimen": "GA0000514a00",
+  "sourceName": "路路通",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52111&imageName=GA0000514a00_02%E8%B7%AF%E8%B7%AF%E9%80%9A",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "79fa82bcc91ddb0879258539c390750da00e4d1e67fcabb8d5afe0cd9a1eb4cf",
+  "outputSHA256": "1e34483c94ff52db97725e759f8ff9f24c48b6803f8440852d74bf2e8311219d",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

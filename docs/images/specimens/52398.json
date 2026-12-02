@@ -1,0 +1,22 @@
+{
+  "id": "52398",
+  "imageName": "GA0000676a00_03虎杖",
+  "sourceSpecimen": "GA0000676a00",
+  "sourceName": "虎杖",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52398&imageName=GA0000676a00_03%E8%99%8E%E6%9D%96",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "97b3046e3a7c6cebca48946293472528c0ba97d01b08a0dc3e9d61201a9ad7f3",
+  "outputSHA256": "228a80541be8ec4734e294eef2fb356226e0e407791ab122805240fb4bea3e34",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "52551",
+  "imageName": "GB0001202a00_01苦參.JPG",
+  "sourceSpecimen": "GB0001202a00",
+  "sourceName": "苦參",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52551&imageName=GB0001202a00_01%E8%8B%A6%E5%8F%83.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "93f4c1a380cd9fb83cca0ea6fedc815b2ca485ef403b8a662a15f96b41ce2a8b",
+  "outputSHA256": "420b52269029180e8e83e6be62ac7bd9171b224f25aa03fe13de1caab793f282",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

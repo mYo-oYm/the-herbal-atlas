@@ -1,0 +1,22 @@
+{
+  "id": "51928",
+  "imageName": "GA0000709a00_01銀杏葉.JPG",
+  "sourceSpecimen": "GA0000709a00",
+  "sourceName": "銀杏葉",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51928&imageName=GA0000709a00_01%E9%8A%80%E6%9D%8F%E8%91%89.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "4be2c15070f4e3d6192a5bbba0a7a7036c9c2182ab113fa079decae8eb1f502e",
+  "outputSHA256": "24eb85ee945e49e4d0404d88c0c60c5e2a6aa02b94bd3f3acbaf08bbe6c0acbe",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

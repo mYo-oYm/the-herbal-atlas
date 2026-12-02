@@ -1,0 +1,22 @@
+{
+  "id": "52408",
+  "imageName": "GB0000006a00_02使君子.jpg",
+  "sourceSpecimen": "GB0000006a00",
+  "sourceName": "使君子",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52408&imageName=GB0000006a00_02%E4%BD%BF%E5%90%9B%E5%AD%90.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "341a285fcfad6d194d76c358a9ee5560e7324cd44e8ce327c183367a51d92235",
+  "outputSHA256": "4b1c3b46a5551f896706f61f3805e7bd75d96e5ee3a58bbf550b035a75cf4d97",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "52525",
+  "imageName": "GB0001045a00_01絡石.JPG",
+  "sourceSpecimen": "GB0001045a00",
+  "sourceName": "絡石",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52525&imageName=GB0001045a00_01%E7%B5%A1%E7%9F%B3.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "d3b7c0834af7d329a7f8a6f2078e6c44987bcdf58311f789756a25f189725a31",
+  "outputSHA256": "9772b7e407e8c1317a1d9e4dc0bdb7f6e017bdcbf50b9462ca83eb0f398d2899",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

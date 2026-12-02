@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0006703a00.zip",
+  "sourceSHA256": "699b6579f0b8ef328d963044404e2455ea2f87afb00af5abdd1c2137ef3bfe42",
+  "sourceOBJ": "Realgar_no_dust_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Realgar_no_dust_8192_virtual.jpg",
+      "bytes": 4257571
+    },
+    {
+      "name": "Realgar_no_dust_8192_virtual.mtl",
+      "bytes": 457
+    },
+    {
+      "name": "Realgar_no_dust_8192_virtual.obj",
+      "bytes": 13151457
+    }
+  ],
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 72078,
+  "triangleCount": 141224,
+  "sourceMaterials": [
+    "Realgar_no_dust_8192_virtual"
+  ],
+  "texture": {
+    "sourceFile": "Realgar_no_dust_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Realgar_no_dust_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 4764676,
+  "outputSHA256": "81cd9a34c13079d29ac2931ab7e0be4993c9f826f8edd8f68bbb68b3ec47a86d",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 2565924,
+  "compressedOutputSHA256": "e86abf902f11235348168400a07a3de751311e6a8a1eb9ab907e566895cc9cc9"
+}

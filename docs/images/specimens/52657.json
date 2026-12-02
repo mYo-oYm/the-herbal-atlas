@@ -1,0 +1,22 @@
+{
+  "id": "52657",
+  "imageName": "GB0001816a00_02平車前",
+  "sourceSpecimen": "GB0001816a00",
+  "sourceName": "平車前",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52657&imageName=GB0001816a00_02%E5%B9%B3%E8%BB%8A%E5%89%8D",
+  "sourceSize": [
+    5480,
+    8376
+  ],
+  "webSize": [
+    1340,
+    2048
+  ],
+  "sourceSHA256": "704dfc5e5d0a65a026b5faccf524e7a8ab659600586e01bc88faa79fd8aaae61",
+  "outputSHA256": "7d1796a6115e78d7a93c32df23466fef2681ad118268565fe1331b4ddb684b57",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

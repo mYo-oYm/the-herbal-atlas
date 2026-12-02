@@ -1,0 +1,22 @@
+{
+  "id": "52460",
+  "imageName": "GB0000608a00_02密蒙花.jpg",
+  "sourceSpecimen": "GB0000608a00",
+  "sourceName": "密蒙花",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52460&imageName=GB0000608a00_02%E5%AF%86%E8%92%99%E8%8A%B1.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "cc70a3623271c510cdf074f00d1b2b0608df086f6f25379c55be47dfcc019deb",
+  "outputSHA256": "7406824f8d46d2d6470a79b29e5a0339b4ede94da10c7163c4383935394a26a8",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

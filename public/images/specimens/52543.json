@@ -1,0 +1,22 @@
+{
+  "id": "52543",
+  "imageName": "GB0001168a00(3-1)_01肉蓯蓉.JPG",
+  "sourceSpecimen": "GB0001168a00",
+  "sourceName": "肉蓯蓉",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52543&imageName=GB0001168a00%283-1%29_01%E8%82%89%E8%93%AF%E8%93%89.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "d37ef8c96f1030448a723c90829517db04d92dacffcc4eac62754270e8e30618",
+  "outputSHA256": "424dabcbde6d61909a106675f6571b3fe1a7af48f50b3432fc91e82390955ed3",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

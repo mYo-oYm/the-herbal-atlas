@@ -1,0 +1,71 @@
+{
+  "sourceArchive": "ga0000594a00.zip",
+  "sourceSHA256": "32805edd200857c72614ead21faaabcab67915aa1428a579d978343337b492c6",
+  "sourceOBJ": "Radix_Polygoni_Multiflori_8192_virtual.obj",
+  "members": [
+    {
+      "name": "PH000_virtual.png",
+      "bytes": 1582621
+    },
+    {
+      "name": "Radix_Polygoni_Multiflori_8192_virtual.jpg",
+      "bytes": 11092861
+    },
+    {
+      "name": "Radix_Polygoni_Multiflori_8192_virtual.mtl",
+      "bytes": 507
+    },
+    {
+      "name": "Radix_Polygoni_Multiflori_8192_virtual.obj",
+      "bytes": 27032017
+    }
+  ],
+  "excludedObjects": [
+    "PH428.003"
+  ],
+  "excludedSourceFaces": 11701,
+  "vertexCount": 266916,
+  "triangleCount": 170548,
+  "sourceMaterials": [
+    "Radix_Polygoni_Multiflori_8192"
+  ],
+  "texture": {
+    "sourceFile": "Radix_Polygoni_Multiflori_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Radix_Polygoni_Multiflori_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 12105240,
+  "outputSHA256": "70af55cff23aa30c2077e7cae000ea6c6d5b37472fa416e3838db88606f36458",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 7976800,
+  "compressedOutputSHA256": "7bffdfdde110d7bc4115ebabdc156bf952cf6d5c708979704e7b39eee59928c5"
+}

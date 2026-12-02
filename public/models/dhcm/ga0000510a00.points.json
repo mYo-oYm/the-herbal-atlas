@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Label"
+  ],
+  "excludedSourceFaces": 1,
+  "sourceArchiveSHA256": "c8dd8c6b429eaa80cf305e86f0896144032bc1ddeffd35310eaae5d785b6e11f",
+  "sourceTextures": [
+    "Rhizoma_Ligustici_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "17e785f8b923bb8525509e61084d2b00b2f6331c123bb47371804c1529e5b23f"
+}

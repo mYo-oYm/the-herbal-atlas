@@ -1,0 +1,22 @@
+{
+  "id": "52004",
+  "imageName": "GA0000775a00_02天花粉.jpg",
+  "sourceSpecimen": "GA0000775a00",
+  "sourceName": "天花粉",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52004&imageName=GA0000775a00_02%E5%A4%A9%E8%8A%B1%E7%B2%89.jpg",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "4d957b44f673862abd187ca59473a2b3ed0fb074e745ad9a43b951a5579eb47d",
+  "outputSHA256": "127387c7702d79c0c41cc45e4680666a8883c752c072a5d083f926536c712e1e",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

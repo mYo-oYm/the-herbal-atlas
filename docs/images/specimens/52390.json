@@ -1,0 +1,22 @@
+{
+  "id": "52390",
+  "imageName": "GA0000518a00_01茵陳",
+  "sourceSpecimen": "GA0000518a00",
+  "sourceName": "茵陳",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52390&imageName=GA0000518a00_01%E8%8C%B5%E9%99%B3",
+  "sourceSize": [
+    7737,
+    5158
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "a791ddd321a14a0192beb96bf8cf6a32d2a58b94ba92a5c3b51c7dd430e4f407",
+  "outputSHA256": "215fe998bba4794cf1638446ff2a6a2068abe9ed761e4f6e70d37b486c45c595",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

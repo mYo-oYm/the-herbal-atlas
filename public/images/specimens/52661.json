@@ -1,0 +1,22 @@
+{
+  "id": "52661",
+  "imageName": "GB0001795a00_02芥",
+  "sourceSpecimen": "GB0001795a00",
+  "sourceName": "芥",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52661&imageName=GB0001795a00_02%E8%8A%A5",
+  "sourceSize": [
+    5468,
+    8364
+  ],
+  "webSize": [
+    1339,
+    2048
+  ],
+  "sourceSHA256": "e2b9c559bfdc9cfb046e2af0380728d90fa70057a85ed8534be24f9cc4bc847e",
+  "outputSHA256": "4c819b06a4fb532e2384210c1f7301450b6633bc3c609c75bea89ec226b2299d",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

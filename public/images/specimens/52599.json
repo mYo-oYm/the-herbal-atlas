@@ -1,0 +1,22 @@
+{
+  "id": "52599",
+  "imageName": "GB0001591a00_01枳椇_taken.JPG",
+  "sourceSpecimen": "GB0001591a00",
+  "sourceName": "枳椇",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52599&imageName=GB0001591a00_01%E6%9E%B3%E6%A4%87_taken.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "12502f6587bc9f84e2db421d6dbfcfc4804327b59ac4673afdfab84488b7079a",
+  "outputSHA256": "af6ee8662d52b06fbc8592272fe365a0b2fef9f9bafef7f45e58bc952b0b6dd5",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

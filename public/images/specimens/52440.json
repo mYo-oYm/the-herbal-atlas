@@ -1,0 +1,22 @@
+{
+  "id": "52440",
+  "imageName": "GB0000442a00_01鎖陽.JPG",
+  "sourceSpecimen": "GB0000442a00",
+  "sourceName": "鎖陽",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52440&imageName=GB0000442a00_01%E9%8E%96%E9%99%BD.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "26869da48a238d768d1053a6070bef818b168004da561f43f139551465f98840",
+  "outputSHA256": "e8288b0f8b5b8367b64beeebe26ae3766b55b20ca1923652f16cc5f5ba753fbb",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "52693",
+  "imageName": "GB0001824a00_01大血藤",
+  "sourceSpecimen": "GB0001824a00",
+  "sourceName": "大血藤",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52693&imageName=GB0001824a00_01%E5%A4%A7%E8%A1%80%E8%97%A4",
+  "sourceSize": [
+    5456,
+    8364
+  ],
+  "webSize": [
+    1336,
+    2048
+  ],
+  "sourceSHA256": "08715a50b2294836c6e22b5ee673a3a54fbd6685a47c6412bb48f3c4ea942cb9",
+  "outputSHA256": "c2667c0972af691db7d3e8578e4135706c86418813e2cf24f3fb7d85af98c89d",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

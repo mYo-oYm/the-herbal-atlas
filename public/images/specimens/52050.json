@@ -1,0 +1,22 @@
+{
+  "id": "52050",
+  "imageName": "GA0000684a00_03連翹",
+  "sourceSpecimen": "GA0000684a00",
+  "sourceName": "連翹",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52050&imageName=GA0000684a00_03%E9%80%A3%E7%BF%B9",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "911d261d4ab57bee753e60b034de4a2193a93693166993bb3a97978fe6096186",
+  "outputSHA256": "5184eebc6f0ac6c66db5e79fc4470c144bf006056d56869a71d027a912dc106e",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

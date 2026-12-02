@@ -1,0 +1,22 @@
+{
+  "id": "52426",
+  "imageName": "GB0000111a00_01新疆紫草.jpg",
+  "sourceSpecimen": "GB0000111a00",
+  "sourceName": "新疆紫草",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52426&imageName=GB0000111a00_01%E6%96%B0%E7%96%86%E7%B4%AB%E8%8D%89.jpg",
+  "sourceSize": [
+    4480,
+    6720
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "c849d8b6a589b59cb78901d3781b50931eb24caa85524349e781c04767248153",
+  "outputSHA256": "f654fb5c13aa069357e6ca93ae94533d6655255983cc63382b24c662aecb2cd7",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

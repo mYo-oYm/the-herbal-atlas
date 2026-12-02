@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0006702a00.zip",
+  "sourceSHA256": "ef7337dee83cf498284340c717b8a87538484fa6f958a912e2242223931bd64f",
+  "sourceOBJ": "Rhizoma_Polygonati_Odorati_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Rhizoma_Polygonati_Odorati_8192_virtual.jpg",
+      "bytes": 8276982
+    },
+    {
+      "name": "Rhizoma_Polygonati_Odorati_8192_virtual.mtl",
+      "bytes": 518
+    },
+    {
+      "name": "Rhizoma_Polygonati_Odorati_8192_virtual.obj",
+      "bytes": 10881696
+    }
+  ],
+  "excludedObjects": [
+    "Label"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 307852,
+  "triangleCount": 102633,
+  "sourceMaterials": [
+    "Rhizoma_Polygonati_Odorati"
+  ],
+  "texture": {
+    "sourceFile": "Rhizoma_Polygonati_Odorati_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Rhizoma_Polygonati_Odorati_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 11867832,
+  "outputSHA256": "70fb7846b5f3125d8a7d063684ee1df0bbb74639d2ad2e14cd3df1ccd40fb8b9",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 6717168,
+  "compressedOutputSHA256": "ed9acdda7550331a713367d3a7ac360ca313706cd3305250d26f76ff81d978da"
+}

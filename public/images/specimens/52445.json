@@ -1,0 +1,22 @@
+{
+  "id": "52445",
+  "imageName": "GB0000474a00_02款冬.jpg",
+  "sourceSpecimen": "GB0000474a00",
+  "sourceName": "款冬",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52445&imageName=GB0000474a00_02%E6%AC%BE%E5%86%AC.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "9ff03cf43c966f81c9ae1af31b01d978bb43999b158e18ca0c62b25d677ee2c2",
+  "outputSHA256": "ec1164cf0b465fad326fbe2c6713004ae00fcb5bdadfc1472c78e3baed494dfd",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

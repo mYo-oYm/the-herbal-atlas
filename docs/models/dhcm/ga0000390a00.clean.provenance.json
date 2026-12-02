@@ -1,0 +1,69 @@
+{
+  "sourceArchive": "ga0000390a00.zip",
+  "sourceSHA256": "8808b3fbc667d3d0e764b10c5b78511fff2c49c45ce7ea928f6f5759c32aa4a6",
+  "sourceOBJ": "Caulis_Spatholobi_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Caulis_Spatholobi_8192_virtual.obj",
+      "bytes": 42170132
+    },
+    {
+      "name": "Caulis_Spatholobi_8192_virtual.mtl",
+      "bytes": 494
+    },
+    {
+      "name": "Caulis_Spatholobi_8192_virtual.jpg",
+      "bytes": 14685912
+    }
+  ],
+  "excludedObjects": [
+    "Label"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 493568,
+  "triangleCount": 359253,
+  "sourceMaterials": [
+    "Caulis_Spatholobi_8192_vitual"
+  ],
+  "texture": {
+    "sourceFile": "Caulis_Spatholobi_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88",
+    "decodeNote": "Full source decode before 2K resize"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Caulis_Spatholobi_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88",
+      "decodeNote": "Full source decode before 2K resize"
+    }
+  ],
+  "outputBytes": 21230312,
+  "outputSHA256": "7538494fd1ace7c5441f6bf770b55130e2efc40392d6af2b9cebf6d3f996404a",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 13800940,
+  "compressedOutputSHA256": "d3c9fb247e160f15cb6a8850773461ecf79aac9e10c5b2dbdd4f0c03ede4ff79"
+}

@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0003491a00.zip",
+  "sourceSHA256": "b49bc30d05b0adebc8d6bd595aa6f244c742a6329ce7d0d57603255b10d5bf3d",
+  "sourceOBJ": "Ziziphi_Spinosae_Semen_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Ziziphi_Spinosae_Semen_8192_virtual.jpg",
+      "bytes": 7341470
+    },
+    {
+      "name": "Ziziphi_Spinosae_Semen_8192_virtual.mtl",
+      "bytes": 511
+    },
+    {
+      "name": "Ziziphi_Spinosae_Semen_8192_virtual.obj",
+      "bytes": 16694022
+    }
+  ],
+  "excludedObjects": [
+    "Label"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 110236,
+  "triangleCount": 173308,
+  "sourceMaterials": [
+    "Ziziphi_Spinosae_Semen_raw1"
+  ],
+  "texture": {
+    "sourceFile": "Ziziphi_Spinosae_Semen_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Ziziphi_Spinosae_Semen_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 6452940,
+  "outputSHA256": "a9c05e6a9e2454c13f8525147735ff9d29f5655e0e022a71d6066822107d9c37",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 3558596,
+  "compressedOutputSHA256": "106615f3709e08605315167508de8ffc4e0a9071288fa467c4b5f034170242b7"
+}

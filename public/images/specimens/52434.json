@@ -1,0 +1,22 @@
+{
+  "id": "52434",
+  "imageName": "GB0000385a00_01_防風_taken.JPG",
+  "sourceSpecimen": "GB0000385a00",
+  "sourceName": "防風",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52434&imageName=GB0000385a00_01_%E9%98%B2%E9%A2%A8_taken.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "2d9c5b03193e599c90bb1907c4f96d5a69cad51afbf6133c29deaf0c3784ad0b",
+  "outputSHA256": "d4dded18fdaeab672f39fc29c7f330569288854d92364ebd835232095528a3e6",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "52433",
+  "imageName": "GB0000372a00_02番紅花.jpg",
+  "sourceSpecimen": "GB0000372a00",
+  "sourceName": "番紅花",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52433&imageName=GB0000372a00_02%E7%95%AA%E7%B4%85%E8%8A%B1.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "a20ed684e7925d1eb3d90778de4e33ce7094dd7079bc197155c7885543ec2f64",
+  "outputSHA256": "a4a193e5c2fe2ce0f9039b0abf0196155c2045027613d0a6caad39998f0e2e10",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

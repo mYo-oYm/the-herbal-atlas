@@ -1,0 +1,22 @@
+{
+  "id": "85620",
+  "imageName": "GA0003457a00_女貞子",
+  "sourceSpecimen": "GA0003457a00",
+  "sourceName": "女貞子",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=85620&imageName=GA0003457a00_%E5%A5%B3%E8%B2%9E%E5%AD%90",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "33a0d3b07b3f39b2924459d379094675e6e98c28eaa990568b4514bdbf3994ff",
+  "outputSHA256": "d4df13f2e3ec4b1d496f1f7e1295ac58e3a57d1a522d733ba85e26f1b8ddb623",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

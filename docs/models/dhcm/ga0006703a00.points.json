@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "sourceArchiveSHA256": "699b6579f0b8ef328d963044404e2455ea2f87afb00af5abdd1c2137ef3bfe42",
+  "sourceTextures": [
+    "Realgar_no_dust_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "936dab4889552b751edf342c2d6e32cbec0d762aff730e8023ff7544f80ca161"
+}

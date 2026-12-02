@@ -1,0 +1,22 @@
+{
+  "id": "52725",
+  "imageName": "GB0001380a00_01紫花地丁.JPG",
+  "sourceSpecimen": "GB0001380a00",
+  "sourceName": "紫花地丁",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52725&imageName=GB0001380a00_01%E7%B4%AB%E8%8A%B1%E5%9C%B0%E4%B8%81.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "8b81a1396ce1fbeb189d779a6a8dccf016d0abc7876ece0cf30e4a6104c16257",
+  "outputSHA256": "e6a0520e2471356e7c6eee9d6cf00c3f79c5c47903ba49f8bf1beec7d8ce5d14",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

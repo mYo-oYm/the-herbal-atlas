@@ -1,0 +1,22 @@
+{
+  "id": "52294",
+  "imageName": "GA0003572a00_01刺五加",
+  "sourceSpecimen": "GA0003572a00",
+  "sourceName": "刺五加",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52294&imageName=GA0003572a00_01%E5%88%BA%E4%BA%94%E5%8A%A0",
+  "sourceSize": [
+    8203,
+    5468
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "f337d0504794ddd819e5afa92ca8a708185f7db16d5f828bc380abe25848daa9",
+  "outputSHA256": "409d71723e2f05db2b5207f61624017d449108ee844c8108f390b3329e68db86",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

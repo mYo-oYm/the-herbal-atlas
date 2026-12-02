@@ -1,0 +1,22 @@
+{
+  "id": "52557",
+  "imageName": "GB0001239a00_01北蒼朮.JPG",
+  "sourceSpecimen": "GB0001239a00",
+  "sourceName": "北蒼朮",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52557&imageName=GB0001239a00_01%E5%8C%97%E8%92%BC%E6%9C%AE.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "b96599a3ec2d286ec4ce94a8d57c28d172d73a9b41f767a75cd8b623a3ed49b3",
+  "outputSHA256": "316d7ceefdae3840d54c66d439ffe5b936ab23fb6064e4a721f5158e98742272",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

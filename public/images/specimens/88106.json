@@ -1,0 +1,22 @@
+{
+  "id": "88106",
+  "imageName": "GB0001804a00_01忍冬",
+  "sourceSpecimen": "GB0001804a00",
+  "sourceName": "忍冬",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=88106&imageName=GB0001804a00_01%E5%BF%8D%E5%86%AC",
+  "sourceSize": [
+    5480,
+    8364
+  ],
+  "webSize": [
+    1342,
+    2048
+  ],
+  "sourceSHA256": "ceae5cdd9e2290aa741d334cc1a4c15da0518dda9bc519b7017e72ae7966459a",
+  "outputSHA256": "471a1d631c642caaf903bbf33f0a052a0711a19268b615330482699b37867adf",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

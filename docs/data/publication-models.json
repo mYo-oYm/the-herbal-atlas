@@ -1,0 +1,347 @@
+{
+  "method": "Original cleaned source GLBs, copied without geometry or texture modification",
+  "records": [
+    {
+      "path": "/the-herbal-atlas/models/dhcm/chenpi.clean.glb",
+      "sha256": "da8324696e1a12732feafcac73529181a7239a9dd19b9ded7abf6cdafcc5b17c",
+      "bytes": 12002856,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/danggui.clean.glb",
+      "sha256": "f1a44c852c0501be51cda4c582be032049aea082679a01d05fed171a3995da6a",
+      "bytes": 10867992,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000010a00.clean.glb",
+      "sha256": "d97e71732e349d77851a3fca7dbe9745a6d8e534ad30b85f22f581b71da74d01",
+      "bytes": 10739340,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000013a00.clean.glb",
+      "sha256": "e0d59eb6f117e39cdd33d698667c5e155ebbd6171a1c6ff3811ffe273dc9d505",
+      "bytes": 10097876,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000125a00.clean.glb",
+      "sha256": "2a15674d21b3e71f6a6290e79b3c01f61edf45c3e85301f614b147d259b5ee59",
+      "bytes": 16363420,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000173a00.clean.glb",
+      "sha256": "06b30981be688eac8ab15e8baec49250d6c319fd6409815ba2a997811f26c42f",
+      "bytes": 11400288,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000177a00.clean.glb",
+      "sha256": "f1d93a67633cfbdb2153ed1016037130b62c0bfcb79a2049fdb6fd7e04fe697f",
+      "bytes": 8611624,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000185a00.clean.glb",
+      "sha256": "97e61798e13528837e6f601907b9955957eed734765940e787a1187ffa972a48",
+      "bytes": 10611996,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000201a00.clean.glb",
+      "sha256": "a336accb750b08642fdfc7c41d63a82ccd165b3cfc91c4ee67b8113fde4a71e1",
+      "bytes": 6760532,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000217a00.clean.glb",
+      "sha256": "bab9556c72ec59c0091f664d838518b05b96e461b9b7dc7e557748cb54b87f75",
+      "bytes": 10372628,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000223a00.clean.glb",
+      "sha256": "0efdfba87663d13355a44b3161103d75e345417a916e18e6c76d14f36ac98cab",
+      "bytes": 11391396,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000259a00.clean.glb",
+      "sha256": "53e309ae01dd50b0f010fa718f7f5133e89c6f672b16631a5e18c776c3c2a426",
+      "bytes": 9051804,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000260a00.clean.glb",
+      "sha256": "0d7de8334d78ca1f26bbf48d5c0ea336f9631bec70224f261cec394d8ca55a8d",
+      "bytes": 7076624,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000261a00.clean.glb",
+      "sha256": "bfd138ab75428b9a6e557cd4dc28d364837d049c380bfee563e669a1f0a63ac7",
+      "bytes": 8259056,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000292a00.clean.glb",
+      "sha256": "36dd29c737d599e305c1356554c8e725b1cdca4eab87444934a654b9841d8b87",
+      "bytes": 4864096,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000303a00.clean.glb",
+      "sha256": "85e8bfb31ccfc166cf58a6bc46c91173f6978322a686b2ba4e9bf4dd53c1b24c",
+      "bytes": 6375980,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000321a00.clean.glb",
+      "sha256": "472346f41f4b87e6259daf107fc82b43b416b6456cfc549a658eec1f4530e7e2",
+      "bytes": 9913260,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000389a00.clean.glb",
+      "sha256": "5a9554e7f400e9aad380f2e250d5f4980d1b4aec3349f84d44137994e6673186",
+      "bytes": 1326584,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000390a00.clean.glb",
+      "sha256": "d3c9fb247e160f15cb6a8850773461ecf79aac9e10c5b2dbdd4f0c03ede4ff79",
+      "bytes": 13800940,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000396a00.clean.glb",
+      "sha256": "49441be4f6ec4bee7ec5b709c3a978873c1f94cbb3922ec709669ed2815065e5",
+      "bytes": 9588624,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000398a00.clean.glb",
+      "sha256": "439cac4ce11b17265dbc65dd14dd40cac3bebe40131ab84665c8bcab022a1dde",
+      "bytes": 5257508,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000400a00.clean.glb",
+      "sha256": "f5d21b0beb6afd51e018ee3c5faa9ec138e31592a8789f7743869ad1d884c89b",
+      "bytes": 8333572,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000419a00.clean.glb",
+      "sha256": "2f719cc26e32964bc2dfd46c84fc16dac83623c81ea44985bc2edb12efb18f83",
+      "bytes": 10242064,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000510a00.clean.glb",
+      "sha256": "da9fed66181605bbd870457189a33128a5bf830bed39a211a3caba1dbedc3b41",
+      "bytes": 10724016,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000560a00.clean.glb",
+      "sha256": "38936a764c71352a554d5034012a70c03cbcf49f06e56813fedc133931a8b66e",
+      "bytes": 8636752,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000594a00.clean.glb",
+      "sha256": "7bffdfdde110d7bc4115ebabdc156bf952cf6d5c708979704e7b39eee59928c5",
+      "bytes": 7976800,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000597a00.clean.glb",
+      "sha256": "8f72d7f4aecf64d9652a225032848fa66a7c799c446bdeec0bb4ec16a167135b",
+      "bytes": 6011472,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000599a00.clean.glb",
+      "sha256": "5f23aafe0c124b5a854daaf1d9f62503e75a2dcda53b1e399057ec600f8a3198",
+      "bytes": 8589824,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000613a00.clean.glb",
+      "sha256": "2bc256f737002f6360baee7fa6cf6babbcec2d4fa6236cee0f95c9a1b0c366cd",
+      "bytes": 6972648,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000631a00.clean.glb",
+      "sha256": "4d93b7f5337882d4ada536b5548a80e5c7e286e8e753f0eefe40658282bbba40",
+      "bytes": 9939652,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000682a00.clean.glb",
+      "sha256": "7c15b8d38bb40015358fa22b3c2681fdf46b864535fe7ff83c6bfa9de8e17af5",
+      "bytes": 1540164,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000695a00.clean.glb",
+      "sha256": "9761a1d8651e057bb87cdf4fd956f1cd9669e613222f2a8d4ffce7ba8b33d73d",
+      "bytes": 934736,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000749a00.clean.glb",
+      "sha256": "303ae308947cc8cc5f287acef3a8ca8479ec2a230a72ddaf4a83b791634bb7c7",
+      "bytes": 3981872,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000753a00.clean.glb",
+      "sha256": "bf115593fd0fe783610dc71afe4cda77a628fb0701f3c75b28c88dede549ba86",
+      "bytes": 16669956,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0000983a02.clean.glb",
+      "sha256": "877b6def74ffb2028b4b9b9216205a4d859b29167db013550bcd914cbccb3c25",
+      "bytes": 732104,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0003449a00.clean.glb",
+      "sha256": "c075f46f0a7e8e99eaedea4fcabda1d6781c221c533b451219e490efe48c4640",
+      "bytes": 6933868,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0003455a00.clean.glb",
+      "sha256": "2423b405876bd1273f8cbb3454575b5d6a4385e0f0ed4f735218703b6e9a9560",
+      "bytes": 8208964,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0003459a00.clean.glb",
+      "sha256": "a497e954c531fb17d1abb8de2245b8d0c6c252dcedc25eb17191295b20956485",
+      "bytes": 27053288,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0003461a00.clean.glb",
+      "sha256": "2fdb560e13ea5a720fd7edfcb46efba6b7fa11a095e557e17779acee82900af7",
+      "bytes": 8136052,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0003469a00.clean.glb",
+      "sha256": "5441915bce965b7ea5579962daeec0d17361ec4943e71cb7ee4346b5606a064e",
+      "bytes": 9440636,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0003470a00.clean.glb",
+      "sha256": "aa5dcd07aa7a02a68d86ece68ab899efe358422de0d9088237557989ca3044d0",
+      "bytes": 10629664,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0003479a00.clean.glb",
+      "sha256": "4a4c18fa77773441d39822b5fd533c3dd0255d85865b1a516c6ffeb4c2533701",
+      "bytes": 7542276,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0003491a00.clean.glb",
+      "sha256": "106615f3709e08605315167508de8ffc4e0a9071288fa467c4b5f034170242b7",
+      "bytes": 3558596,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0003599a00.clean.glb",
+      "sha256": "688b5397d02f2adedb7dfce04213197b0b5abad63871c21f5f292fc9d2180bd9",
+      "bytes": 6412624,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0003602a00.clean.glb",
+      "sha256": "04e74b5e155f9f430afa0ab07dcf555c99215a5e7eb9e682c50ccaf21df15164",
+      "bytes": 9661964,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0003611a00.clean.glb",
+      "sha256": "d600760a4d347f79d6c77fc6ed3c668695c26cc10701d4d894ec747631147340",
+      "bytes": 10781960,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0004208a00.clean.glb",
+      "sha256": "2f5caa6c75caa6f087bffbc7fe2a7ee7e3f1533b870b0325675e5a2db989b291",
+      "bytes": 3751176,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0004725a00.clean.glb",
+      "sha256": "7ad5cf21d64df21760b9c8c3cc409e29651aa575ccb431fe228400094b3e9937",
+      "bytes": 2759084,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0006648a00.clean.glb",
+      "sha256": "9819c9b25e422c8aba58f2a6f4c47f17ac352aea611a72790d2ffdeb5511aa56",
+      "bytes": 11026536,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0006698a00.clean.glb",
+      "sha256": "684445ff0493c6056f77c232e9d2fcc8f4ac9da254f94c3698eafa4901fb8028",
+      "bytes": 10157356,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0006699a00.clean.glb",
+      "sha256": "51d6a6bf770e26ca60737d1d060c4a005d0c6db385a68d47f084083a9b003c42",
+      "bytes": 7535060,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0006700a00.clean.glb",
+      "sha256": "ab7b8b29c02bcd4fe22ef9f55f2a6786132c378c05ab07e0e0deef81923c140b",
+      "bytes": 9486528,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0006701a00.clean.glb",
+      "sha256": "e953e4a1480ecc181d2d2d04db13c1157cf49ba0a246c1755dddd4d2ad397c05",
+      "bytes": 11899560,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0006702a00.clean.glb",
+      "sha256": "ed9acdda7550331a713367d3a7ac360ca313706cd3305250d26f76ff81d978da",
+      "bytes": 6717168,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0006703a00.clean.glb",
+      "sha256": "e86abf902f11235348168400a07a3de751311e6a8a1eb9ab907e566895cc9cc9",
+      "bytes": 2565924,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/ga0006704a00.clean.glb",
+      "sha256": "f7e9cb9b8326c48b14e70880e25a5a906d169b1c46c5b9d43c09df39d97ab6f8",
+      "bytes": 5630888,
+      "matchesLocalSourceBytes": true
+    },
+    {
+      "path": "/the-herbal-atlas/models/dhcm/jinyinhua.clean.glb",
+      "sha256": "f4505586b052278aa830e84f817152325a7ab296fdbfba3b4dde17a53e5496f3",
+      "bytes": 6280596,
+      "matchesLocalSourceBytes": true
+    }
+  ]
+}

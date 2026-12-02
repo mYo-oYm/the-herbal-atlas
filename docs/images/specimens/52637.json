@@ -1,0 +1,22 @@
+{
+  "id": "52637",
+  "imageName": "GB0001820a00_01橘",
+  "sourceSpecimen": "GB0001820a00",
+  "sourceName": "橘",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52637&imageName=GB0001820a00_01%E6%A9%98",
+  "sourceSize": [
+    5492,
+    8388
+  ],
+  "webSize": [
+    1341,
+    2048
+  ],
+  "sourceSHA256": "4beae536deba513753ddc10ccd3d03840f81ef63f06ee6477d5865d63a157cab",
+  "outputSHA256": "6b2ef12c654c97ecb2cfc80575a2b6929aaa9f087cf0638d7e605e85fe96cad4",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

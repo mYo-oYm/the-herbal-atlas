@@ -1,0 +1,53 @@
+{
+  "sourceArchive": "ga0004725a00.zip",
+  "sourceSHA256": "2d94b49f576571320b91ed629e2046322931568b7e6c2dc3565496a3f5b0ec3d",
+  "sourceOBJ": "Gypsum_Fibrosum_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Gypsum_Fibrosum_8192_virtual.jpg",
+      "bytes": 6527845
+    },
+    {
+      "name": "Gypsum_Fibrosum_8192_virtual.mtl",
+      "bytes": 487
+    },
+    {
+      "name": "Gypsum_Fibrosum_8192_virtual.obj",
+      "bytes": 9415492
+    }
+  ],
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 62921,
+  "triangleCount": 98832,
+  "sourceMaterials": [
+    "Gypsum_Fibrosum_8192_virtual"
+  ],
+  "texture": {
+    "sourceFile": "Gypsum_Fibrosum_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "outputBytes": 4364128,
+  "outputSHA256": "fff05da4da2d5c6db8630d5b75ff03bb1a6faa3f7c5e04202b294a9770ffcc74",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 2759084,
+  "compressedOutputSHA256": "7ad5cf21d64df21760b9c8c3cc409e29651aa575ccb431fe228400094b3e9937"
+}

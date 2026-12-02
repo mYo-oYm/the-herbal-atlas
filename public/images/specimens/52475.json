@@ -1,0 +1,22 @@
+{
+  "id": "52475",
+  "imageName": "GB0000700a00(2-1)_02木蝴蝶.jpg",
+  "sourceSpecimen": "GB0000700a00",
+  "sourceName": "木蝴蝶",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52475&imageName=GB0000700a00%282-1%29_02%E6%9C%A8%E8%9D%B4%E8%9D%B6.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "ff10faa4e205e899d7bdc069152948a73b37ff8f3a9e2bfacfa0b78a3dbad772",
+  "outputSHA256": "58b8f2d0403f540ba896a59cc5336e5859e43f6c22744ccd5eac5fe61bbb4e99",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

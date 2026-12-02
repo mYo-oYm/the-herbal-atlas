@@ -1,0 +1,22 @@
+{
+  "id": "52713",
+  "imageName": "GA0000278a00_02川牛膝.JPG",
+  "sourceSpecimen": "GA0000278a00",
+  "sourceName": "川牛膝",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52713&imageName=GA0000278a00_02%E5%B7%9D%E7%89%9B%E8%86%9D.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "d2cdbfd08cda3c6661dde25fe26e6b89abc90d3d124ae66751c11ec615f6b9af",
+  "outputSHA256": "51fbe3c74b51ff1067783cadea083c47f1bbe9e041dc701232aee8dcf595150e",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

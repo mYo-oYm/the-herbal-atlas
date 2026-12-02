@@ -1,0 +1,22 @@
+{
+  "id": "52631",
+  "imageName": "側柏 Platycladus orientalis",
+  "sourceSpecimen": "GB0001823a00",
+  "sourceName": "側柏",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52631&imageName=%E5%81%B4%E6%9F%8F+Platycladus+orientalis",
+  "sourceSize": [
+    5444,
+    8388
+  ],
+  "webSize": [
+    1329,
+    2048
+  ],
+  "sourceSHA256": "0581bdb5c25750fe7a1cc9660c8f97acc5ea1548da53edc6bf7ad52a672f9da0",
+  "outputSHA256": "ab0b666910e63afdad28d1beac40d836e34617aa4cf16cc3977d0c3a197e6981",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

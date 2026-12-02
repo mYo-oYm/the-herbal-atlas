@@ -1,0 +1,22 @@
+{
+  "id": "51940",
+  "imageName": "GA0000717a00_01扁蓄.JPG",
+  "sourceSpecimen": "GA0000717a00",
+  "sourceName": "萹蓄",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51940&imageName=GA0000717a00_01%E6%89%81%E8%93%84.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "04158cb7407c3e63614021d5b7c18920d442f3e0df6393ed17d0ca6bc825f424",
+  "outputSHA256": "18e4ba1630c098c70b6ab6d09e5690c48555abab101c1c286ce0e44a8c02ab47",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

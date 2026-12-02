@@ -1,0 +1,22 @@
+{
+  "id": "52174",
+  "imageName": "GA0000724a00_03小薊",
+  "sourceSpecimen": "GA0000724a00",
+  "sourceName": "小薊",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52174&imageName=GA0000724a00_03%E5%B0%8F%E8%96%8A",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "fb0c3ad6969e83c1702723af20f25a058f04afc7a9ca89713de767010e7ee37b",
+  "outputSHA256": "0f7948cf73a0e28a3782d4b8eb7b5c4ce6c65498646862def7a1290265478fef",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

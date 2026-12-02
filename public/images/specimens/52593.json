@@ -1,0 +1,22 @@
+{
+  "id": "52593",
+  "imageName": "GB0001504a00_01土貝母.JPG",
+  "sourceSpecimen": "GB0001504a00",
+  "sourceName": "土貝母",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52593&imageName=GB0001504a00_01%E5%9C%9F%E8%B2%9D%E6%AF%8D.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "fc0a1e05fde9e6ac25dbae38668924aab51ef00e8d88c30a4d6cee9737358815",
+  "outputSHA256": "109c81f56055406586d40c4fd407d80c71b7ecf7bb1d445c0a7db26a69682523",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

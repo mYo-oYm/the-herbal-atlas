@@ -1,0 +1,22 @@
+{
+  "id": "52144",
+  "imageName": "GA0000727a00_04地骨皮",
+  "sourceSpecimen": "GA0000727a00",
+  "sourceName": "地骨皮",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52144&imageName=GA0000727a00_04%E5%9C%B0%E9%AA%A8%E7%9A%AE",
+  "sourceSize": [
+    8739,
+    5868
+  ],
+  "webSize": [
+    2048,
+    1375
+  ],
+  "sourceSHA256": "f1ede32619e161b1be860ae824dc54c4fd309026688a7c6e3eb845f75787b95b",
+  "outputSHA256": "508b2121c5b0119f15d49d8e9a7d1e7a867f50808a7ff3b09c05a738dc299e77",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

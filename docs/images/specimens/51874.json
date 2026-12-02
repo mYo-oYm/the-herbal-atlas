@@ -1,0 +1,22 @@
+{
+  "id": "51874",
+  "imageName": "GA0000582a00_03羌活.JPG",
+  "sourceSpecimen": "GA0000582a00",
+  "sourceName": "羌活",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51874&imageName=GA0000582a00_03%E7%BE%8C%E6%B4%BB.JPG",
+  "sourceSize": [
+    6720,
+    4480
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "1b037ca0298b345cc50b4238c67c45d3b81e34306df4ffaa33348d1cf876e7b6",
+  "outputSHA256": "85f19fa5a2f097d5034d741886a0598b8f6aeeea5c00228d91c2a8dc46680dc3",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

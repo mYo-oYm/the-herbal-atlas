@@ -1,0 +1,22 @@
+{
+  "id": "52683",
+  "imageName": "GB0000013a00_04三七.jpg",
+  "sourceSpecimen": "GB0000013a00",
+  "sourceName": "三七",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52683&imageName=GB0000013a00_04%E4%B8%89%E4%B8%83.jpg",
+  "sourceSize": [
+    4512,
+    6768
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "fe0c5a86deb3daa8b27c868e624fb54b3b6541ee5d678b2aac419945ae3f92ff",
+  "outputSHA256": "6e73c06a27da61212d0cca25cf06a6e7f4e6c8576d8e766c7ddc3be690ca2b3d",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0000201a00.zip",
+  "sourceSHA256": "6e2f3ec00b0b671a3d17bdc5e47129e3b837d794786472cde7515f8ec43cf72e",
+  "sourceOBJ": "Rhizoma_Atractylodis_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Rhizoma_Atractylodis_8192_virtual.jpg",
+      "bytes": 11191217
+    },
+    {
+      "name": "Rhizoma_Atractylodis_8192_virtual.mtl",
+      "bytes": 263
+    },
+    {
+      "name": "Rhizoma_Atractylodis_8192_virtual.obj",
+      "bytes": 20356809
+    }
+  ],
+  "excludedObjects": [
+    "Rhizoma_Atractylodis_8192.001"
+  ],
+  "excludedSourceFaces": 7239,
+  "vertexCount": 213804,
+  "triangleCount": 113553,
+  "sourceMaterials": [
+    "Rhizoma_Atractylodis_8192"
+  ],
+  "texture": {
+    "sourceFile": "Rhizoma_Atractylodis_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Rhizoma_Atractylodis_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 9752996,
+  "outputSHA256": "a2ab359cec53317371bdd5f0914e288b8b48948c7c8ef5261928b541c5c0ca29",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 6760532,
+  "compressedOutputSHA256": "a336accb750b08642fdfc7c41d63a82ccd165b3cfc91c4ee67b8113fde4a71e1"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "51968",
+  "imageName": "GA0000739a00_03白及.JPG",
+  "sourceSpecimen": "GA0000739a00",
+  "sourceName": "白及",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51968&imageName=GA0000739a00_03%E7%99%BD%E5%8F%8A.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "d27e131689446f0db2b409a39b1b024404b6a66f23f9b383005a628514c954b6",
+  "outputSHA256": "adba3d7c8dbfd45c149fd7d822d8be3846dedc36becf0bd0c72f9a04ac3793ff",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0000261a00.zip",
+  "sourceSHA256": "320411891b89060e0a2a0a5f088caf1fd81620046eca924d8eb18e61ccb08eb5",
+  "sourceOBJ": "Semen_Arecae_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Semen_Arecae_8192_virtual.jpg",
+      "bytes": 10639910
+    },
+    {
+      "name": "Semen_Arecae_8192_virtual.mtl",
+      "bytes": 470
+    },
+    {
+      "name": "Semen_Arecae_8192_virtual.obj",
+      "bytes": 32594890
+    }
+  ],
+  "excludedObjects": [
+    "Label"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 298772,
+  "triangleCount": 301837,
+  "sourceMaterials": [
+    "Semen_Arecae_Virtual"
+  ],
+  "texture": {
+    "sourceFile": "Semen_Arecae_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Semen_Arecae_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 13949688,
+  "outputSHA256": "2f14e319ce18d893e422d551ca624b2b45e5782b58aada4d340eba730deeaf11",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 8259056,
+  "compressedOutputSHA256": "bfd138ab75428b9a6e557cd4dc28d364837d049c380bfee563e669a1f0a63ac7"
+}

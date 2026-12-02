@@ -1,0 +1,71 @@
+{
+  "sourceArchive": "ga0000292a00.zip",
+  "sourceSHA256": "7bd86c9315b66b61317eaf48659a0e5dc6b6b6d91767db15c42968beb547bd0c",
+  "sourceOBJ": "Bulbus_Fritillariae_Thunbergii_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Bulbus_Fritillariae_Thunbergii_8192.jpg",
+      "bytes": 6944683
+    },
+    {
+      "name": "Bulbus_Fritillariae_Thunbergii_8192_virtual.mtl",
+      "bytes": 509
+    },
+    {
+      "name": "Bulbus_Fritillariae_Thunbergii_8192_virtual.obj",
+      "bytes": 13785369
+    },
+    {
+      "name": "PH000_virtual.png",
+      "bytes": 1582621
+    }
+  ],
+  "excludedObjects": [
+    "PH428.003"
+  ],
+  "excludedSourceFaces": 11701,
+  "vertexCount": 149191,
+  "triangleCount": 70635,
+  "sourceMaterials": [
+    "Bulbus_Fritillariae_Thunbergii_8192"
+  ],
+  "texture": {
+    "sourceFile": "Bulbus_Fritillariae_Thunbergii_8192.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Bulbus_Fritillariae_Thunbergii_8192.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 6915036,
+  "outputSHA256": "7389337448cf5604dcb74c59a6dbfe5a0cb2e8e467f2a8e816114fa19a5dd125",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 4864096,
+  "compressedOutputSHA256": "36dd29c737d599e305c1356554c8e725b1cdca4eab87444934a654b9841d8b87"
+}

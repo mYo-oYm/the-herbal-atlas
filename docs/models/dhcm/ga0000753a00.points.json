@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "sourceArchiveSHA256": "274a7452c80f7ae4f4e058d734fc38cbc220f3a58365a3f59fb4e37f73a8ce44",
+  "sourceTextures": [
+    "Fructus_Amomi_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "305dce1441a666e73c06adfb46c80cf6a5345f3d843a6802897de4ad75c77cc5"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "52034",
+  "imageName": "GA0000610a00_03射干",
+  "sourceSpecimen": "GA0000610a00",
+  "sourceName": "射干",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52034&imageName=GA0000610a00_03%E5%B0%84%E5%B9%B2",
+  "sourceSize": [
+    6720,
+    4480
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "5b24a1f2ab5b8eeab644a8d0242ba42d5cabfe5387c5ae6f1ba6a81a61ee9d3f",
+  "outputSHA256": "d7f58efa6ac11eb96053bc4054f9fb9e55f1083233084f4e33dfc027bdfc13f1",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

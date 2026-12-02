@@ -1,0 +1,22 @@
+{
+  "id": "52552",
+  "imageName": "GB0001205a00_01延胡索.JPG",
+  "sourceSpecimen": "GB0001205a00",
+  "sourceName": "延胡索",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52552&imageName=GB0001205a00_01%E5%BB%B6%E8%83%A1%E7%B4%A2.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "5c50f76d0719c3d4fbef9f53fb1a989a21bb6a6d9eb218ed35bc002e58f9f0b2",
+  "outputSHA256": "e4d92c4d78b4f636624313897931e6fa55eabfc4b6004fdd689706eeaae69300",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "68526",
+  "imageName": "GA0000523a00_01平車前",
+  "sourceSpecimen": "GA0000523a00",
+  "sourceName": "車前草",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=68526&imageName=GA0000523a00_01%E5%B9%B3%E8%BB%8A%E5%89%8D",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "5c7d3159def82938d78235c6246c7388a9804844ce5322d29fa4c8f095a8efcc",
+  "outputSHA256": "2bde4e73861485ef5be1db452950cffed57d89e9b0d8fb8283aeaabb2e95af55",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

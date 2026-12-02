@@ -1,0 +1,22 @@
+{
+  "id": "52138",
+  "imageName": "GA0000722a00_03絞股藍",
+  "sourceSpecimen": "GA0000722a00",
+  "sourceName": "絞股藍",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52138&imageName=GA0000722a00_03%E7%B5%9E%E8%82%A1%E8%97%8D",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "0d338366785de494c2115a9f7fb8aeac88a74a057e67f1102a1bad174504a1e8",
+  "outputSHA256": "9d2ba6c12ed833d9235ec5db0157bea83652412ecf7dcc070f254170d037a438",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

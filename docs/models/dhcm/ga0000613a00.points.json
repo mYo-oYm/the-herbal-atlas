@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Rhizoma_Gastrodiae_8192.001"
+  ],
+  "excludedSourceFaces": 539,
+  "sourceArchiveSHA256": "8a4e5a7c0a8d39360795bc1016c5f61b9ae47d8749b73d6a6757505574a5d12e",
+  "sourceTextures": [
+    "Rhizoma_Gastrodiae_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "fe0a086df62dcb62277c9c65aaf495c319230351dc5b57aeeef57d60ee64e8eb"
+}

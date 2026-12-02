@@ -1,0 +1,22 @@
+{
+  "id": "51790",
+  "imageName": "GA0000330a00_01秦皮(宿柱).JPG",
+  "sourceSpecimen": "GA0000330a00",
+  "sourceName": "秦皮",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51790&imageName=GA0000330a00_01%E7%A7%A6%E7%9A%AE%28%E5%AE%BF%E6%9F%B1%29.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "0ceef9bde0fbae2302329922da30a65b6a11c0efa3c7298e3ab0f830f557c89e",
+  "outputSHA256": "403eb23d4e4b87e7645e6fd754659601ae3b952fd34a9ab9b98ff021fdd5ab12",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

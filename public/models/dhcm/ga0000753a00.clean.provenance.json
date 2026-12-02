@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0000753a00.zip",
+  "sourceSHA256": "274a7452c80f7ae4f4e058d734fc38cbc220f3a58365a3f59fb4e37f73a8ce44",
+  "sourceOBJ": "Fructus_Amomi_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Fructus_Amomi_8192_virtual.jpg",
+      "bytes": 4631991
+    },
+    {
+      "name": "Fructus_Amomi_8192_virtual.mtl",
+      "bytes": 466
+    },
+    {
+      "name": "Fructus_Amomi_8192_virtual.obj",
+      "bytes": 30141937
+    }
+  ],
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 814846,
+  "triangleCount": 271752,
+  "sourceMaterials": [
+    "Fructus_Amomi"
+  ],
+  "texture": {
+    "sourceFile": "Fructus_Amomi_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Fructus_Amomi_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 30204284,
+  "outputSHA256": "18c69f2eb0c4786eeb6a671fe73ee4e746772ea7ee98307ef41c34716f419e67",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 16669956,
+  "compressedOutputSHA256": "bf115593fd0fe783610dc71afe4cda77a628fb0701f3c75b28c88dede549ba86"
+}

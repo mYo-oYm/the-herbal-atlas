@@ -1,0 +1,22 @@
+{
+  "id": "52477",
+  "imageName": "GB0000705a00_02單葉蔓荊.jpg",
+  "sourceSpecimen": "GB0000705a00",
+  "sourceName": "單葉蔓荊",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52477&imageName=GB0000705a00_02%E5%96%AE%E8%91%89%E8%94%93%E8%8D%8A.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "c2eaef5e34e0c73dfbca737efe15115dab994ec60dc8754e04e682b6d740a205",
+  "outputSHA256": "88cedae4fb3f855892083b2c26f7a8e619da8bc3179a11276907631a62d4b2cf",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

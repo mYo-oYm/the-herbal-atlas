@@ -1,0 +1,22 @@
+{
+  "id": "118000",
+  "imageName": "GA0003566a00_01吳茱萸(石虎)",
+  "sourceSpecimen": "GA0003566a00",
+  "sourceName": "吳茱萸",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=118000&imageName=GA0003566a00_01%E5%90%B3%E8%8C%B1%E8%90%B8%28%E7%9F%B3%E8%99%8E%29",
+  "sourceSize": [
+    6720,
+    4480
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "30ebfa40f7ed2b9c8d9ca7306325f82efdb73cb57d6806c17faa9d77b594a0db",
+  "outputSHA256": "eb3d349cf3354a4ac98047bb2183280aa865f18692e1b683cb1d290a68bbb7e6",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

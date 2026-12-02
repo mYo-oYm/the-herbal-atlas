@@ -1,0 +1,22 @@
+{
+  "id": "52012",
+  "imageName": "GA0000781a00_04烏藥.JPG",
+  "sourceSpecimen": "GA0000781a00",
+  "sourceName": "烏藥",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52012&imageName=GA0000781a00_04%E7%83%8F%E8%97%A5.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "d31c7081648aedeea6f2437863d1f2121bf70ab96ea593dcd914d25ed1e9c796",
+  "outputSHA256": "9802642899d6e959e4c15c68c02483d38fcc54a6419b95e5f113d472bee64480",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

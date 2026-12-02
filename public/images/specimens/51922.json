@@ -1,0 +1,22 @@
+{
+  "id": "51922",
+  "imageName": "GA0000706a00_01地膚子.JPG",
+  "sourceSpecimen": "GA0000706a00",
+  "sourceName": "地膚子",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51922&imageName=GA0000706a00_01%E5%9C%B0%E8%86%9A%E5%AD%90.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "a2e1734c233a1e4603bdf575a6e477bf13064d333fc77da33bb81e2eacf3186d",
+  "outputSHA256": "ef06ffced43eac2d3097077466ea7fcc5170a881f2278f65b8738eb73de6c0b1",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

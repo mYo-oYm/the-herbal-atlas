@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0006701a00.zip",
+  "sourceSHA256": "bab0941836316991dc1592acce7a1b740240040a56f3b08f842333976a0bea51",
+  "sourceOBJ": "Cornu_Saigae_Tataricae_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Cornu_Saigae_Tataricae_8192_virtual.jpg",
+      "bytes": 2649003
+    },
+    {
+      "name": "Cornu_Saigae_Tataricae_8192_virtual.mtl",
+      "bytes": 502
+    },
+    {
+      "name": "Cornu_Saigae_Tataricae_8192_virtual.obj",
+      "bytes": 21810200
+    }
+  ],
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 604171,
+  "triangleCount": 201692,
+  "sourceMaterials": [
+    "Cornu_Saigae_Tataricae"
+  ],
+  "texture": {
+    "sourceFile": "Cornu_Saigae_Tataricae_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Cornu_Saigae_Tataricae_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 22247004,
+  "outputSHA256": "39cc53ca8a3f3fe1c16b332e8d72985ffcdf9290438fd523957234c0ea322991",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 11899560,
+  "compressedOutputSHA256": "e953e4a1480ecc181d2d2d04db13c1157cf49ba0a246c1755dddd4d2ad397c05"
+}

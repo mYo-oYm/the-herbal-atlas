@@ -1,0 +1,22 @@
+{
+  "id": "52162",
+  "imageName": "GA0000783a00_01救必應",
+  "sourceSpecimen": "GA0000783a00",
+  "sourceName": "救必應",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52162&imageName=GA0000783a00_01%E6%95%91%E5%BF%85%E6%87%89",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "000c22aabf854648e6a7b7e0294ee637ce4853bc3a674cee94f75e1a4fe76334",
+  "outputSHA256": "cd7c2b4f288cab0329922142c6af33e3250602b478e9a585bbbe530f68d697c7",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

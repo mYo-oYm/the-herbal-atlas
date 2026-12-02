@@ -1,0 +1,22 @@
+{
+  "id": "52546",
+  "imageName": "GB0001175a00_01枸杞.JPG",
+  "sourceSpecimen": "GB0001175a00",
+  "sourceName": "枸杞",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52546&imageName=GB0001175a00_01%E6%9E%B8%E6%9D%9E.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "d2ec909cec51829b2aeff89716778634b84de00e58662e58779c55865a468147",
+  "outputSHA256": "89a66b0bf2e4b087ab9f4e3f346ec08cf8ec22f76231a0127766f0d2f0582429",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

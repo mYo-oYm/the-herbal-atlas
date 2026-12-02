@@ -1,0 +1,22 @@
+{
+  "id": "52423",
+  "imageName": "GB0000052a00_02川芎.jpg",
+  "sourceSpecimen": "GB0000052a00",
+  "sourceName": "川芎",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52423&imageName=GB0000052a00_02%E5%B7%9D%E8%8A%8E.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "196f83f7b69cc0337d664b14d7f35709488b3da884fdfa150388806ce96d49a2",
+  "outputSHA256": "c702640ae694b46f742763fc3fe5b3df30540c1eacd0425e2154307d52244fe7",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

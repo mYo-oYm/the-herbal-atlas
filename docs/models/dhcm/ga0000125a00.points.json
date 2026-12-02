@@ -1,0 +1,41 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedFaceIndices": [
+    413150,
+    413151
+  ],
+  "faceSelection": {
+    "sourceSHA256": "ebee8e6b85cdf340387acd0afcea6d92a46be857a57c7229d0168f0129ab5b52",
+    "sourceOBJ": "model.obj",
+    "mode": "exclude",
+    "faceIndices": [
+      413150,
+      413151
+    ],
+    "method": "Explicit original face ordinals of isolated two-triangle planar component; selected for inspection, never discarding other disconnected specimen fragments",
+    "componentBounds": {
+      "min": [
+        -0.9740189909934998,
+        -5.063583577523487,
+        -6.803372077832082e-07
+      ],
+      "max": [
+        0.9740189909934998,
+        -3.936417631706221,
+        -5.288925005822475e-07
+      ]
+    }
+  },
+  "excludedObjects": [],
+  "excludedSourceFaces": 2,
+  "sourceFaceCount": 413152,
+  "sourceArchiveSHA256": "ebee8e6b85cdf340387acd0afcea6d92a46be857a57c7229d0168f0129ab5b52",
+  "sourceTextures": [
+    "Binary_0.jpeg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "a4f84db63877fdd7fcea69eb72fa1f200cc6db430bf3d880394fd33b96983e19"
+}

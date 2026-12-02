@@ -1,0 +1,22 @@
+{
+  "id": "52520",
+  "imageName": "GB0001021a00_01堅龍膽.JPG",
+  "sourceSpecimen": "GB0001021a00",
+  "sourceName": "堅龍膽",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52520&imageName=GB0001021a00_01%E5%A0%85%E9%BE%8D%E8%86%BD.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "3489528fc41f119f56f13fd9ba279cecf197ae9651a27722dec150383138b40a",
+  "outputSHA256": "f916d91e662436b1f0fff05e45e3e5d9d0fa7bdd800e9f5cef03f7c67dd647fb",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "52523",
+  "imageName": "GB0001034a00_01地黃.JPG",
+  "sourceSpecimen": "GB0001034a00",
+  "sourceName": "地黃",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52523&imageName=GB0001034a00_01%E5%9C%B0%E9%BB%83.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "4c9bf6a10c375403e21d19933a197563661596df253b99e5d9a2ba07e540cd57",
+  "outputSHA256": "8a53d8c2935154fe5b81fc6fca78856f2fb173260300066752614d1b42bc3857",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

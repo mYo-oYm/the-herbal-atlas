@@ -1,0 +1,22 @@
+{
+  "id": "51774",
+  "imageName": "GA0000288a00_01紫蘇梗.JPG",
+  "sourceSpecimen": "GA0000288a00",
+  "sourceName": "紫蘇梗",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51774&imageName=GA0000288a00_01%E7%B4%AB%E8%98%87%E6%A2%97.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "c53cb7342a291142db9c0433fc4432e1fd18b124d7be7396b5bdeebce217a695",
+  "outputSHA256": "2e3462101a65011c68b647541a69bfe59905f2c9ce2dae71666d0c12a7750a89",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

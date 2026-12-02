@@ -1,0 +1,22 @@
+{
+  "id": "52722",
+  "imageName": "GB0001480a00_01川楝.jpg",
+  "sourceSpecimen": "GB0001480a00",
+  "sourceName": "川楝",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52722&imageName=GB0001480a00_01%E5%B7%9D%E6%A5%9D.jpg",
+  "sourceSize": [
+    5737,
+    8628
+  ],
+  "webSize": [
+    1362,
+    2048
+  ],
+  "sourceSHA256": "0f047df69820d43d617ac37ad25f988e7a26f699ecafcadf196c34938adafdad",
+  "outputSHA256": "1039259f739d6a9f603de45a0c68109b6edfe6c8e66e6984884a52ea08d69664",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

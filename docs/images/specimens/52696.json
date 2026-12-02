@@ -1,0 +1,22 @@
+{
+  "id": "52696",
+  "imageName": "GB0001800a00_01杭白芷",
+  "sourceSpecimen": "GB0001800a00",
+  "sourceName": "杭白芷",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52696&imageName=GB0001800a00_01%E6%9D%AD%E7%99%BD%E8%8A%B7",
+  "sourceSize": [
+    5444,
+    8364
+  ],
+  "webSize": [
+    1333,
+    2048
+  ],
+  "sourceSHA256": "6d8e0be2c9d449b128e6db0b370d00d104412caca7895c3b3ddbe780d20561db",
+  "outputSHA256": "a4d7e010d9ea558a7e6adf0556aab9ed3f7c25bf1316d899dced8be6e9e1f3e4",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "52703",
+  "imageName": "GB0001266a00_01光葉菝葜.JPG",
+  "sourceSpecimen": "GB0001266a00",
+  "sourceName": "光葉菝葜",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52703&imageName=GB0001266a00_01%E5%85%89%E8%91%89%E8%8F%9D%E8%91%9C.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "84fd77d4363227065b28a3fb6909ccf3d889c4990303ea30d88c140563d9a43b",
+  "outputSHA256": "82210df43f45ea02cca97a3e755e326c045f295e07b7d622061b5efa1e494cc7",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

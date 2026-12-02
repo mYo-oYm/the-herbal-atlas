@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0004208a00.zip",
+  "sourceSHA256": "5cac62e1ec1d20d873605a490b512a87b880dcd088b45401634b73b38e761d2f",
+  "sourceOBJ": "Ganoderma_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Ganoderma_8192_virtual.jpg",
+      "bytes": 6215070
+    },
+    {
+      "name": "Ganoderma_8192_virtual.mtl",
+      "bytes": 469
+    },
+    {
+      "name": "Ganoderma_8192_virtual.obj",
+      "bytes": 14683690
+    }
+  ],
+  "excludedObjects": [
+    "Label"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 116134,
+  "triangleCount": 147700,
+  "sourceMaterials": [
+    "Lucid_Ganoderma_8192_virtual"
+  ],
+  "texture": {
+    "sourceFile": "Ganoderma_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Ganoderma_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 6308232,
+  "outputSHA256": "fc97a4d15014c9fedb8c6938727d1b032417e6932ca8ea8d3ba4e1196bc57c23",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 3751176,
+  "compressedOutputSHA256": "2f5caa6c75caa6f087bffbc7fe2a7ee7e3f1533b870b0325675e5a2db989b291"
+}

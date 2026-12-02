@@ -1,0 +1,22 @@
+{
+  "id": "52147",
+  "imageName": "GA0000710a00_04側柏葉",
+  "sourceSpecimen": "GA0000710a00",
+  "sourceName": "側柏葉",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52147&imageName=GA0000710a00_04%E5%81%B4%E6%9F%8F%E8%91%89",
+  "sourceSize": [
+    8739,
+    5868
+  ],
+  "webSize": [
+    2048,
+    1375
+  ],
+  "sourceSHA256": "3d03001584fabdcdbebc1ea3a418a896d352eb19bebb87f127976fc63cde8c9b",
+  "outputSHA256": "bd453bb76a4caf19b74d427b76766175d72518ed59c8669f4066578190d4f060",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

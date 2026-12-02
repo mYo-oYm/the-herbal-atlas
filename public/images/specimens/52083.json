@@ -1,0 +1,22 @@
+{
+  "id": "52083",
+  "imageName": "GA0000742a00_05山豆根.JPG",
+  "sourceSpecimen": "GA0000742a00",
+  "sourceName": "山豆根",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52083&imageName=GA0000742a00_05%E5%B1%B1%E8%B1%86%E6%A0%B9.JPG",
+  "sourceSize": [
+    8128,
+    5424
+  ],
+  "webSize": [
+    2048,
+    1367
+  ],
+  "sourceSHA256": "6a8d604927a7872b36ea2e29164b4400b8511aae53ed851811fcf69a10b0a46b",
+  "outputSHA256": "ad8e9a0630c5dd16a9f2ade61f3cf3847d7bc27ae7cf14cceda7226e9e137b47",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

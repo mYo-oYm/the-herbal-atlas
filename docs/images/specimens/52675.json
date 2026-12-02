@@ -1,0 +1,22 @@
+{
+  "id": "52675",
+  "imageName": "GB0001906a00_01烏頭",
+  "sourceSpecimen": "GB0001906a00",
+  "sourceName": "烏頭",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52675&imageName=GB0001906a00_01%E7%83%8F%E9%A0%AD",
+  "sourceSize": [
+    5552,
+    8424
+  ],
+  "webSize": [
+    1350,
+    2048
+  ],
+  "sourceSHA256": "bf73757f278174e7da8d4735cb642c4f69f669dec9f1470da41f8de5e1597e9b",
+  "outputSHA256": "ee3fab9d02261d6af2d92beb9179004823e2cc1c47a715c7578f97036d791db9",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

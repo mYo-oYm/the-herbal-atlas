@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0000217a00.zip",
+  "sourceSHA256": "b3a73284b804e6abd64fe5737eb094bc7df1ab8418d8da3edfe61329978ae614",
+  "sourceOBJ": "Herba_Cistanches_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Herba_Cistanches_8192_virtual.obj",
+      "bytes": 17426724
+    },
+    {
+      "name": "Herba_Cistanches_8192_virtual.mtl",
+      "bytes": 491
+    },
+    {
+      "name": "Herba_Cistanches_8192_virtual.jpg",
+      "bytes": 7864381
+    }
+  ],
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 485513,
+  "triangleCount": 161855,
+  "sourceMaterials": [
+    "Herba_Cistanches_8192_virtual"
+  ],
+  "texture": {
+    "sourceFile": "Herba_Cistanches_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Herba_Cistanches_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 18227952,
+  "outputSHA256": "93354e4402b02f899a7c8aa4d5326a48bf178b84a3fe9d377b40a526ab59c77e",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 10372628,
+  "compressedOutputSHA256": "bab9556c72ec59c0091f664d838518b05b96e461b9b7dc7e557748cb54b87f75"
+}

@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Rhizoma_et_Radix_Baphicacanthis_Cusiae_8192.001"
+  ],
+  "excludedSourceFaces": 3792,
+  "sourceArchiveSHA256": "d0efc45142de49ef34f2f4691853bebbbfe729799b575c3c2d25f8def4b39a36",
+  "sourceTextures": [
+    "Rhizoma_et_Radix_Baphicacanthis_Cusiae_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "b01ccf9464372cfec6f74d0d7e347666b818a4dd554f3912a321a6ce8955ddd6"
+}

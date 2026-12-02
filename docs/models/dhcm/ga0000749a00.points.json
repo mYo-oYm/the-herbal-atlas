@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "sourceArchiveSHA256": "14cdd4c6e614b42060a559d9e569e60924d39663b6e0f06fd34e345b4eb19a21",
+  "sourceTextures": [
+    "Semen_Myristicae_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "1574ef26d556aef5f6306ab92be8c45c73dfc7e6e6f5b3d71ccf7899bee8e9d2"
+}

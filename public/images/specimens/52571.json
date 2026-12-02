@@ -1,0 +1,22 @@
+{
+  "id": "52571",
+  "imageName": "GB0001338a00_01合歡.JPG",
+  "sourceSpecimen": "GB0001338a00",
+  "sourceName": "合歡",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52571&imageName=GB0001338a00_01%E5%90%88%E6%AD%A1.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "3fe6bd81534041a8984385189670cb4bdd308b4414f9b354ad199d230a2da9b0",
+  "outputSHA256": "45677a113437a2cbd01c4f18cecb6342c21b6934bf60d8fe69354a5800e52edd",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

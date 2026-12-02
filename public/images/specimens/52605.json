@@ -1,0 +1,22 @@
+{
+  "id": "52605",
+  "imageName": "GB0001654a00_01龍芽草.JPG",
+  "sourceSpecimen": "GB0001654a00",
+  "sourceName": "龍芽草",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52605&imageName=GB0001654a00_01%E9%BE%8D%E8%8A%BD%E8%8D%89.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "6972b8de2a7c962e948ce413ea7b2dc0f2d4de88bb6a9bee2f38681828a8d537",
+  "outputSHA256": "ef16cd8fdc6ed241de2f155706af3b51d8a98cd1a97dfbfb57786b77fc5e61c9",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "52615",
+  "imageName": "GB0001730a00_01川續斷.JPG",
+  "sourceSpecimen": "GB0001730a00",
+  "sourceName": "川續斷",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52615&imageName=GB0001730a00_01%E5%B7%9D%E7%BA%8C%E6%96%B7.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "0aa346edd89580735d88b9ee3d82800c17e792874cdf664a7b5adb850a4d1fb4",
+  "outputSHA256": "d60e532e64974a384c0b68ebcaf61a27ba25cfe966cbfd81d0dd4dbffa4f197f",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

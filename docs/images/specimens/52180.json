@@ -1,0 +1,22 @@
+{
+  "id": "52180",
+  "imageName": "GA0000784a00_03積雪草",
+  "sourceSpecimen": "GA0000784a00",
+  "sourceName": "積雪草",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52180&imageName=GA0000784a00_03%E7%A9%8D%E9%9B%AA%E8%8D%89",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "edd5dad5ab3ce341a71231fbff887d05136995818138b1002567c0ebb88b1d24",
+  "outputSHA256": "65aacdd9c3266c33137496b28770da7ebdff4f6ba23da1194cf84565853b262b",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

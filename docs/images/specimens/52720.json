@@ -1,0 +1,22 @@
+{
+  "id": "52720",
+  "imageName": "GB0001629a00_01土木香.JPG",
+  "sourceSpecimen": "GB0001629a00",
+  "sourceName": "土木香",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52720&imageName=GB0001629a00_01%E5%9C%9F%E6%9C%A8%E9%A6%99.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "f02f70b486957a97d3a49746c58ddc1f6e0a51943d6f4367bcc60658ee5144b9",
+  "outputSHA256": "5063bbf50367b8008df395da76e7240034c3ef34af52859fd225f0dc1527fae3",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

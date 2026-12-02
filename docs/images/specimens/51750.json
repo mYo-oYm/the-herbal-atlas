@@ -1,0 +1,22 @@
+{
+  "id": "51750",
+  "imageName": "GA0000196a00_02麥冬.JPG",
+  "sourceSpecimen": "GA0000196a00",
+  "sourceName": "麥冬",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51750&imageName=GA0000196a00_02%E9%BA%A5%E5%86%AC.JPG",
+  "sourceSize": [
+    6720,
+    4480
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "bc595aa73723803cc79785e5158b21008127fa615487e9537646e1abf3d4736d",
+  "outputSHA256": "141804e3454332d65dcd75edaf4a1d466dd4f981bc90559bb31bfbd97dc92598",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

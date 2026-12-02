@@ -1,0 +1,22 @@
+{
+  "id": "51731",
+  "imageName": "GA0000015a00_01白頭翁(藥材).jpg",
+  "sourceSpecimen": "GA0000015a00",
+  "sourceName": "白頭翁",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51731&imageName=GA0000015a00_01%E7%99%BD%E9%A0%AD%E7%BF%81%28%E8%97%A5%E6%9D%90%29.jpg",
+  "sourceSize": [
+    8688,
+    5784
+  ],
+  "webSize": [
+    2048,
+    1363
+  ],
+  "sourceSHA256": "e66b5e9d8728f00be284da07a27c62db578afe7f359a40044f7432e42ae9e62c",
+  "outputSHA256": "edcc3e6460eb46f184a97d074cf4f4dd579ec346bd8515753cb303d71e326d91",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

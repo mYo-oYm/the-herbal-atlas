@@ -1,0 +1,22 @@
+{
+  "id": "52598",
+  "imageName": "GB0001583a00_01白花蛇舌草.JPG",
+  "sourceSpecimen": "GB0001583a00",
+  "sourceName": "白花蛇舌草",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52598&imageName=GB0001583a00_01%E7%99%BD%E8%8A%B1%E8%9B%87%E8%88%8C%E8%8D%89.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "b7650db0e7da48c93e3485c40cb894b5c8919ff6d6a5a157d475ea2a197b939c",
+  "outputSHA256": "88d1a71b80716d07cb79a5325a6c087f8f299acbe0d08a046016311f8c1b4b73",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

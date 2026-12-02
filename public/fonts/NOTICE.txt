@@ -1,0 +1,7 @@
+朝华标题 B / 汇文明朝体 GBK
+Author: 特里王 / 活字库
+Official source: https://huozi.cool/
+Public catalog: https://huozi.cool/api/fonts
+Author license statement: https://huozi.cool/api/license-config
+
+The author's license statement lists 朝华标题A/B and 汇文明朝体 under free commercial use with modification permitted, including embedded use. Original downloads and license snapshot are recorded in research/typography. Website copies are WOFF2 subsets of the current source/archive corpus; original glyph outlines are retained. Missing characters fall back to system fonts. Do not sell font files separately.

@@ -1,0 +1,22 @@
+{
+  "id": "51976",
+  "imageName": "GA0000747a00_02蓮鬚_CMU-LX-06.JPG",
+  "sourceSpecimen": "GA0000747a00",
+  "sourceName": "蓮鬚",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51976&imageName=GA0000747a00_02%E8%93%AE%E9%AC%9A_CMU-LX-06.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "2651c0d96db7cd986df71b788a536d2cd8e8b6755645716aac1d5da3fa3a7bca",
+  "outputSHA256": "933656c51d8ab7ebe45ba83f356b6b8c90ab5f83b9a8f06880d1f6b44b4c0ea5",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

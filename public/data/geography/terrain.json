@@ -1,0 +1,28 @@
+{
+  "width": 385,
+  "height": 321,
+  "bounds": [
+    72.8,
+    16.8,
+    135.5,
+    54.3
+  ],
+  "projection": "Web Mercator; x longitude radians; north-to-south rows",
+  "encoding": "little-endian signed int16 meters, nonnegative land elevation",
+  "mask": "uint8 vertices inside source province polygons; islands retained in vector outlines",
+  "tileZoom": 5,
+  "tileCount": 35,
+  "minLandElevation": 0,
+  "maxLandElevation": 6591,
+  "source": "Mapzen Terrain Tiles / AWS Open Data",
+  "sourceUrl": "https://registry.opendata.aws/terrain-tiles/",
+  "attributionUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+  "boundaryUrl": "https://geo.datav.aliyun.com/areas_v3/bound/100000_full.json",
+  "geometryRepair": "Shapely make_valid applied to derivative geometries for raster masking; original downloaded GeoJSON preserved unchanged",
+  "verticalDisplay": "Explicitly exaggerated for national-scale visualisation; not survey-grade terrain",
+  "hashes": {
+    "china-elevation.i16": "453046b90cc73d2538b0122555b7b5f329d65d3f5526e81564c29fcbdc83353f",
+    "china-mask.u8": "2324681900e73e6e7c91576cbfde56df65e9c8a5a9eb5c93cc3434c7108ee5c4",
+    "china-provinces.geojson": "11b2ec9594857ac51d9028bcf2bd230444fcf31253e957ebcbb86c46e8fdb298"
+  }
+}

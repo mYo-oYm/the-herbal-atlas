@@ -1,0 +1,22 @@
+{
+  "id": "52449",
+  "imageName": "GB0000498a00_01余甘子.JPG",
+  "sourceSpecimen": "GB0000498a00",
+  "sourceName": "餘甘子",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52449&imageName=GB0000498a00_01%E4%BD%99%E7%94%98%E5%AD%90.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "727575b5e1962c218a897ef3e6db0597a4547f97ec9bc17dd653e2c4b26f8267",
+  "outputSHA256": "cd506dc9ddf3eed7ed84809e46ebff216c0353c55e22daecfc09c57f6ba6ed37",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

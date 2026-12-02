@@ -1,0 +1,22 @@
+{
+  "id": "52489",
+  "imageName": "GB0000803a00 _02望春花.jpg",
+  "sourceSpecimen": "GB0000803a00",
+  "sourceName": "望春花",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52489&imageName=GB0000803a00+_02%E6%9C%9B%E6%98%A5%E8%8A%B1.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "fca8cb3bc3d95ccf8ae140a8e697b0865757cd6ab0c073478bb1dee6bcc404e0",
+  "outputSHA256": "d43415709f62e8621932459c52174570799f4cc6f1d6393c2bb6658ad856de48",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "52526",
+  "imageName": "GB0001053a00_01桑.JPG",
+  "sourceSpecimen": "GB0001053a00",
+  "sourceName": "桑",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52526&imageName=GB0001053a00_01%E6%A1%91.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "b611082e172d30bfa3a90a75ee6793595aa9c556491db28dedce40e824ff5695",
+  "outputSHA256": "6b2b4ed034c3e2a61ca1715701e1471898749a2e3931e74d215516a51113463b",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "72146",
+  "imageName": "GA0000326a00_01草果.JPG",
+  "sourceSpecimen": "GA0000326a00",
+  "sourceName": "草果",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=72146&imageName=GA0000326a00_01%E8%8D%89%E6%9E%9C.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "cee0277d9ca1630cab7d74115a6b932bc5fe1fa51fe10edc7dcffdfee92df3d3",
+  "outputSHA256": "abc1fa8d8463a5b089a6560e7446496da4181dbc5fdc7db8498c6d997a78f3c5",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0003602a00.zip",
+  "sourceSHA256": "39852375d57ba9bbc4a3f36d014f6dfa181af2082f643a4fd9f8769c4164081a",
+  "sourceOBJ": "Herba_Cynomorii_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Herba_Cynomorii_8192_virtual.obj",
+      "bytes": 36100657
+    },
+    {
+      "name": "Herba_Cynomorii_8192_virtual.mtl",
+      "bytes": 487
+    },
+    {
+      "name": "Herba_Cynomorii_8192_virtual.jpg",
+      "bytes": 7518296
+    }
+  ],
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 335071,
+  "triangleCount": 331138,
+  "sourceMaterials": [
+    "Herba_Cynomorii_8192_virtual"
+  ],
+  "texture": {
+    "sourceFile": "Herba_Cynomorii_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Herba_Cynomorii_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 15872768,
+  "outputSHA256": "04ee367224f9f38cdf45195f26bd34d8c5311f2b76df67e5dfbdf60574cd178a",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 9661964,
+  "compressedOutputSHA256": "04e74b5e155f9f430afa0ab07dcf555c99215a5e7eb9e682c50ccaf21df15164"
+}

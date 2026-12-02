@@ -1,0 +1,22 @@
+{
+  "id": "52594",
+  "imageName": "GB0001532a00_01蓮.JPG",
+  "sourceSpecimen": "GB0001532a00",
+  "sourceName": "蓮",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52594&imageName=GB0001532a00_01%E8%93%AE.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "28fe1cefaa09303d0e8bd705b244c804a6789df67a7f686896161569ffe6b6ca",
+  "outputSHA256": "ea34f059dc3000386e92bd47ff79b552aa5770bd392ba9b9ab4ca40e7656f9d2",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

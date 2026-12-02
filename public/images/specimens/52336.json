@@ -1,0 +1,22 @@
+{
+  "id": "52336",
+  "imageName": "GA0003594a00_01湖北貝母",
+  "sourceSpecimen": "GA0003594a00",
+  "sourceName": "湖北貝母",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52336&imageName=GA0003594a00_01%E6%B9%96%E5%8C%97%E8%B2%9D%E6%AF%8D",
+  "sourceSize": [
+    6720,
+    4480
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "f0c4f55a0dfeb18e31b0c3ad5dbdec9c3a2702a35c9e46246e7306083d10dbec",
+  "outputSHA256": "91d5fe4f64a157033c2d5dad273e3faa26f33c7b2c9a04cb7db84c2e97ae25a7",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "52707",
+  "imageName": "GB0000525a00_02莎草.jpg",
+  "sourceSpecimen": "GB0000525a00",
+  "sourceName": "莎草",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52707&imageName=GB0000525a00_02%E8%8E%8E%E8%8D%89.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "9e3bc882c10d7e8d8e3e16b792e51f43059287fbd77322300cfd071e57c10736",
+  "outputSHA256": "2903242c5dbb01bd59b650f07d4e27eef654f8c1db78c59ae5b649314e4d1275",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "118004",
+  "imageName": "GB0001693a00_01石虎.JPG",
+  "sourceSpecimen": "GB0001693a00",
+  "sourceName": "石虎",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=118004&imageName=GB0001693a00_01%E7%9F%B3%E8%99%8E.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "7c835e737b63961a602468ba731333f2d07e1f9a13532cc03d97969ffb7d341f",
+  "outputSHA256": "d37dbde64f3b885757db9333e866b83f616b9cbbfa4d007a5be6c08a5d3fe620",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

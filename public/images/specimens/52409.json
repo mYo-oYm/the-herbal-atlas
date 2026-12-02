@@ -1,0 +1,22 @@
+{
+  "id": "52409",
+  "imageName": "GB0000007a00_02桔梗.jpg",
+  "sourceSpecimen": "GB0000007a00",
+  "sourceName": "桔梗",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52409&imageName=GB0000007a00_02%E6%A1%94%E6%A2%97.jpg",
+  "sourceSize": [
+    5638,
+    8328
+  ],
+  "webSize": [
+    1386,
+    2048
+  ],
+  "sourceSHA256": "e2f24acbe8e341cb099ab74b561948408d4a06bc76210631032e782c8d1aee70",
+  "outputSHA256": "a1a665f16bbb9236dcd94585b5ad2b32011fcf80286835480dc124e01c08577e",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

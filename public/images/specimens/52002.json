@@ -1,0 +1,22 @@
+{
+  "id": "52002",
+  "imageName": "GA0000774a00_01蓮房.jpg",
+  "sourceSpecimen": "GA0000774a00",
+  "sourceName": "蓮房",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52002&imageName=GA0000774a00_01%E8%93%AE%E6%88%BF.jpg",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "11b5fb71d4cdb6ec9b6cd5119827a329b75bd3b83dddcb25ad01a300c48727a1",
+  "outputSHA256": "7c12caf5fc582370b4aef682517f6625b69cc0187656c9d9e7e7621f2fe46750",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

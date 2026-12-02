@@ -1,0 +1,22 @@
+{
+  "id": "51810",
+  "imageName": "GA0000380a00_02土茯苓.JPG",
+  "sourceSpecimen": "GA0000380a00",
+  "sourceName": "土茯苓",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51810&imageName=GA0000380a00_02%E5%9C%9F%E8%8C%AF%E8%8B%93.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "af2cc67c13a5a034e58de0579c35c58bda9e70a398f6c935b1120c4cb6c96845",
+  "outputSHA256": "826c738eff393ec7fcd8e09c127e80e121e25edaf5d3b6457c04b46be01b2684",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

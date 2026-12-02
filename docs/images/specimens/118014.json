@@ -1,0 +1,22 @@
+{
+  "id": "118014",
+  "imageName": "GA0000158a00_02草麻黃.JPG",
+  "sourceSpecimen": "GA0000158a00",
+  "sourceName": "麻黃",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=118014&imageName=GA0000158a00_02%E8%8D%89%E9%BA%BB%E9%BB%83.JPG",
+  "sourceSize": [
+    6768,
+    4512
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "851d2bb06723e5df803fc6cad1c3adef3cbdbc75d7a1db6fc619e58eae38cab9",
+  "outputSHA256": "e55d4105b472663c98090bb3d5238afd4c6a04322b1fdd0def4a56905a30a783",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

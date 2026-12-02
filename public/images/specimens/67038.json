@@ -1,0 +1,22 @@
+{
+  "id": "67038",
+  "imageName": "GB0000102a00_02委陵菜.jpg",
+  "sourceSpecimen": "GB0000102a00",
+  "sourceName": "委陵菜",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=67038&imageName=GB0000102a00_02%E5%A7%94%E9%99%B5%E8%8F%9C.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "5aa3f0203721e6e39f18ccfac320823d70e6b1c986fa62d7590282ee2d9b251a",
+  "outputSHA256": "98f6451b1c2ae77fbd6cf13cf78a2e3672947b7c5fc1bd2dd6e0977f3f9be742",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "52578",
+  "imageName": "GB0001388a00_01牡丹.JPG",
+  "sourceSpecimen": "GB0001388a00",
+  "sourceName": "牡丹",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52578&imageName=GB0001388a00_01%E7%89%A1%E4%B8%B9.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "f7c31c4432d7b9d7fdc70e19baceeaa447f0014e431779ad923ea556a903223f",
+  "outputSHA256": "adcf53595129c025f524fa914b8dac001f52a6420465aab01b5faa026dc76230",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

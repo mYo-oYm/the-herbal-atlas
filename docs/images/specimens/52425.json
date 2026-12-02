@@ -1,0 +1,22 @@
+{
+  "id": "52425",
+  "imageName": "GB0000096a00_02白頭翁.jpg",
+  "sourceSpecimen": "GB0000096a00",
+  "sourceName": "白頭翁",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52425&imageName=GB0000096a00_02%E7%99%BD%E9%A0%AD%E7%BF%81.jpg",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "3c62b1230ff1673603c3f53a6cf6efca66b41daf8062d69d0c91110e767e5e45",
+  "outputSHA256": "240fa43d1531a444de98c93b59a3d868055dde6fafa77a6ec209335e42ea9669",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

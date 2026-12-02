@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0000010a00.zip",
+  "sourceSHA256": "905fca8e7bb9372a55ddf3aa765e8b43539c5aa7b266e923aa7a1ad001c33adc",
+  "sourceOBJ": "Radix_Ginseng_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Radix_Ginseng_8192_virtual.jpg",
+      "bytes": 12395562
+    },
+    {
+      "name": "Radix_Ginseng_8192_virtual.mtl",
+      "bytes": 244
+    },
+    {
+      "name": "Radix_Ginseng_8192_virtual.obj",
+      "bytes": 31430884
+    }
+  ],
+  "excludedObjects": [
+    "Radix_Ginseng.001"
+  ],
+  "excludedSourceFaces": 285,
+  "vertexCount": 364876,
+  "triangleCount": 170149,
+  "sourceMaterials": [
+    "Radix_Ginseng"
+  ],
+  "texture": {
+    "sourceFile": "Radix_Ginseng_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Radix_Ginseng_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 15315340,
+  "outputSHA256": "f6c52cd60ef8721df3cf616886a5cb33d4b30e19ac604bea72869daf659e739d",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 10739340,
+  "compressedOutputSHA256": "d97e71732e349d77851a3fca7dbe9745a6d8e534ad30b85f22f581b71da74d01"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "51734",
+  "imageName": "GA0000021a00_01川烏(生).jpg",
+  "sourceSpecimen": "GA0000021a00",
+  "sourceName": "川烏",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51734&imageName=GA0000021a00_01%E5%B7%9D%E7%83%8F%28%E7%94%9F%29.jpg",
+  "sourceSize": [
+    6168,
+    4512
+  ],
+  "webSize": [
+    2048,
+    1498
+  ],
+  "sourceSHA256": "7a3f6e07ccb12c3d8c1200fec76b271cf2c02a1d3c88881e197197263bab18fc",
+  "outputSHA256": "5cf9cd42eed9c456535098a4ca74d0ded7ba8b7b3183d386bd0b28a7fae9b412",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

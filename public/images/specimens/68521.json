@@ -1,0 +1,22 @@
+{
+  "id": "68521",
+  "imageName": "GA0000750a00_07黑胡椒",
+  "sourceSpecimen": "GA0000750a00",
+  "sourceName": "胡椒",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=68521&imageName=GA0000750a00_07%E9%BB%91%E8%83%A1%E6%A4%92",
+  "sourceSize": [
+    7800,
+    5088
+  ],
+  "webSize": [
+    2048,
+    1336
+  ],
+  "sourceSHA256": "17f770d7013b6f33ff1d248f123397a915c3db8b7c4b06c376b0b558ba68132b",
+  "outputSHA256": "1263bc9fbc2a87a76a50d48cb0d40f55a230af082e073d0656403a296a889ae2",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

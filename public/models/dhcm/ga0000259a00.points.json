@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Radix_Morindae_Officinalis_8192.001"
+  ],
+  "excludedSourceFaces": 1946,
+  "sourceArchiveSHA256": "396f64347570cce9da2225375b2ab836fb051fdc09c1bf936f154e4b32a535a4",
+  "sourceTextures": [
+    "Radix_Morindae_Officinalis_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "102598e2e5e8e180b26bd4e866681e7fe7169165b9b87ab503d2ce29a8b58db7"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "52448",
+  "imageName": "GB0000489a00_01卷柏.JPG",
+  "sourceSpecimen": "GB0000489a00",
+  "sourceName": "卷柏",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52448&imageName=GB0000489a00_01%E5%8D%B7%E6%9F%8F.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "c4e9d5ebb1051651ddeb0de8cda0e70c35f0dfa5b94a4606ae46a380fd7f69aa",
+  "outputSHA256": "6ca2d28f1825fd4e112208c055886298fd1382cc1074a52b078fdfd5ef4fe8f8",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

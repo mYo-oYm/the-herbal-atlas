@@ -1,0 +1,67 @@
+{
+  "sourceArchive": "ga0003455a00.zip",
+  "sourceSHA256": "a93194ff28bf0d69690e16d3fc64d75719a49a3cc6bfef76a89f418717041c32",
+  "sourceOBJ": "Fructus_Rosae_laevigatae_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Fructus_Rosae_laevigatae_8192_virtual.jpg",
+      "bytes": 4995327
+    },
+    {
+      "name": "Fructus_Rosae_laevigatae_8192_virtual.mtl",
+      "bytes": 523
+    },
+    {
+      "name": "Fructus_Rosae_laevigatae_8192_virtual.obj",
+      "bytes": 38770314
+    }
+  ],
+  "excludedObjects": [
+    "Plane"
+  ],
+  "excludedSourceFaces": 1,
+  "vertexCount": 292851,
+  "triangleCount": 371548,
+  "sourceMaterials": [
+    "Fructus_Rosae_laevigatae_8192_virtual"
+  ],
+  "texture": {
+    "sourceFile": "Fructus_Rosae_laevigatae_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Fructus_Rosae_laevigatae_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88"
+    }
+  ],
+  "outputBytes": 14766880,
+  "outputSHA256": "f6ec772ae88601f1f0025eac6ba15a84616e40f51d922ab843e974ef4456dd94",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 8208964,
+  "compressedOutputSHA256": "2423b405876bd1273f8cbb3454575b5d6a4385e0f0ed4f735218703b6e9a9560"
+}

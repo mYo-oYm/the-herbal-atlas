@@ -1,0 +1,69 @@
+{
+  "sourceArchive": "ga0000631a00.zip",
+  "sourceSHA256": "d0be9c3d573fb0ea92e4de178f37bf7e657af9391efdeeae22bce6be1d6e111a",
+  "sourceOBJ": "Radix_Codonopsis_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Radix_Codonopsis_8192_virtual.jpg",
+      "bytes": 13319904
+    },
+    {
+      "name": "Radix_Codonopsis_8192_virtual.mtl",
+      "bytes": 255
+    },
+    {
+      "name": "Radix_Codonopsis_8192_virtual.obj",
+      "bytes": 29457732
+    }
+  ],
+  "excludedObjects": [
+    "Radix_Codonopsis_8192.001"
+  ],
+  "excludedSourceFaces": 444,
+  "vertexCount": 332625,
+  "triangleCount": 168523,
+  "sourceMaterials": [
+    "Radix_Codonopsis_8192"
+  ],
+  "texture": {
+    "sourceFile": "Radix_Codonopsis_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88",
+    "decodeNote": "Full source decode before 2K resize"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Radix_Codonopsis_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88",
+      "decodeNote": "Full source decode before 2K resize"
+    }
+  ],
+  "outputBytes": 14392988,
+  "outputSHA256": "2f01e788685e27868ab77ca2edd0f5e13e5af2dceecb71a238aca16536958545",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 9939652,
+  "compressedOutputSHA256": "4d93b7f5337882d4ada536b5548a80e5c7e286e8e753f0eefe40658282bbba40"
+}

@@ -1,0 +1,69 @@
+{
+  "sourceArchive": "ga0006648a00.zip",
+  "sourceSHA256": "f1d35f8af50b9d185e0dfd1db4f05481d6c13e34db3d18c03f0aa4fb33534f9d",
+  "sourceOBJ": "Agkistrondon_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Agkistrondon_8192_virtual.jpg",
+      "bytes": 5650357
+    },
+    {
+      "name": "Agkistrondon_8192_virtual.mtl",
+      "bytes": 267
+    },
+    {
+      "name": "Agkistrondon_8192_virtual.obj",
+      "bytes": 43465378
+    }
+  ],
+  "excludedObjects": [
+    "Agkistrondon_8192_virtual.001"
+  ],
+  "excludedSourceFaces": 2,
+  "vertexCount": 396384,
+  "triangleCount": 395917,
+  "sourceMaterials": [
+    "material_0"
+  ],
+  "texture": {
+    "sourceFile": "Agkistrondon_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88",
+    "decodeNote": "Full source decode before 2K resize"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Agkistrondon_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88",
+      "decodeNote": "Full source decode before 2K resize"
+    }
+  ],
+  "outputBytes": 18261540,
+  "outputSHA256": "524966d424fa7ee11c28d6ef54371fbde01219211cd4fd4599b0dffd6a2e8b84",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 11026536,
+  "compressedOutputSHA256": "9819c9b25e422c8aba58f2a6f4c47f17ac352aea611a72790d2ffdeb5511aa56"
+}

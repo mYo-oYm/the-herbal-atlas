@@ -1,0 +1,22 @@
+{
+  "id": "52586",
+  "imageName": "GB0001451a00_01槐.JPG",
+  "sourceSpecimen": "GB0001451a00",
+  "sourceName": "槐",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=52586&imageName=GB0001451a00_01%E6%A7%90.JPG",
+  "sourceSize": [
+    5792,
+    8688
+  ],
+  "webSize": [
+    1365,
+    2048
+  ],
+  "sourceSHA256": "e21f143c241a6beeca734d5b8549bb7d23aaf9cc924f1d8697ee67a5cd0e96dc",
+  "outputSHA256": "a69d9e1ecac0d448fe518c394ef63b381cea278ec8618f12d00e7bf2d344afe7",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

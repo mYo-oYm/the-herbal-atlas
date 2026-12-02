@@ -1,0 +1,22 @@
+{
+  "id": "87970",
+  "imageName": "GA0004043a00_闊葉十大功勞",
+  "sourceSpecimen": "GA0004043a00",
+  "sourceName": "功勞木",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=87970&imageName=GA0004043a00_%E9%97%8A%E8%91%89%E5%8D%81%E5%A4%A7%E5%8A%9F%E5%8B%9E",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "a425fe804070aa8ef28093c55b93d819e0c7b131b43de830241895aa10910104",
+  "outputSHA256": "a2cdcab61742b693411259774e3309b09d3c29fea472c62be870c87c28e1f76f",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

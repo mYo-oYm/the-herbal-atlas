@@ -1,0 +1,69 @@
+{
+  "sourceArchive": "ga0003459a00.zip",
+  "sourceSHA256": "d0efc45142de49ef34f2f4691853bebbbfe729799b575c3c2d25f8def4b39a36",
+  "sourceOBJ": "Rhizoma_et_Radix_Baphicacanthis_Cusiae_8192_virtual.obj",
+  "members": [
+    {
+      "name": "Rhizoma_et_Radix_Baphicacanthis_Cusiae_8192_virtual.jpg",
+      "bytes": 9159161
+    },
+    {
+      "name": "Rhizoma_et_Radix_Baphicacanthis_Cusiae_8192_virtual.mtl",
+      "bytes": 299
+    },
+    {
+      "name": "Rhizoma_et_Radix_Baphicacanthis_Cusiae_8192_virtual.obj",
+      "bytes": 95795299
+    }
+  ],
+  "excludedObjects": [
+    "Rhizoma_et_Radix_Baphicacanthis_Cusiae_8192.001"
+  ],
+  "excludedSourceFaces": 3792,
+  "vertexCount": 1103818,
+  "triangleCount": 477583,
+  "sourceMaterials": [
+    "Rhizoma_et_Radix_Baphicacanthis_Cusiae_8192"
+  ],
+  "texture": {
+    "sourceFile": "Rhizoma_et_Radix_Baphicacanthis_Cusiae_8192_virtual.jpg",
+    "sourceSize": [
+      8192,
+      8192
+    ],
+    "webSize": [
+      2048,
+      2048
+    ],
+    "webFormat": "JPEG quality 88",
+    "decodeNote": "Full source decode before 2K resize"
+  },
+  "retainedTextures": [
+    {
+      "sourceFile": "Rhizoma_et_Radix_Baphicacanthis_Cusiae_8192_virtual.jpg",
+      "sourceSize": [
+        8192,
+        8192
+      ],
+      "webSize": [
+        2048,
+        2048
+      ],
+      "webFormat": "JPEG quality 88",
+      "decodeNote": "Full source decode before 2K resize"
+    }
+  ],
+  "outputBytes": 42218032,
+  "outputSHA256": "324f4e32598bec3265aee92d683c6cc71de7997eec8cd5171a8abf8dc64476d4",
+  "transformations": [
+    "OBJ triangulation where required",
+    "V texture coordinate flip for glTF convention",
+    "Texture resized to max 2048 px and JPEG re-encoded",
+    "Source material groups retained; Phong Ns approximated as PBR roughness",
+    "No mesh simplification; no synthesized geometry",
+    "Lossless mesh cleanup and Meshopt compression with attribute quantization; no decimation"
+  ],
+  "unit": "Unknown; source coordinates preserved; viewport normalization only",
+  "compressedOutputBytes": 27053288,
+  "compressedOutputSHA256": "a497e954c531fb17d1abb8de2245b8d0c6c252dcedc25eb17191295b20956485"
+}

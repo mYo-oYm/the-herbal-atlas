@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Rhizoma_Atractylodis_8192.001"
+  ],
+  "excludedSourceFaces": 7239,
+  "sourceArchiveSHA256": "6e2f3ec00b0b671a3d17bdc5e47129e3b837d794786472cde7515f8ec43cf72e",
+  "sourceTextures": [
+    "Rhizoma_Atractylodis_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "cdf8ecd4fc17c91dcdeb53ab644f86bf427e5463541def008e5a410938de8043"
+}

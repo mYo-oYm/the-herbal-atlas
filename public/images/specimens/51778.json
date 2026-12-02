@@ -1,0 +1,22 @@
+{
+  "id": "51778",
+  "imageName": "GA0000293a00_01延胡索.JPG",
+  "sourceSpecimen": "GA0000293a00",
+  "sourceName": "延胡索(元胡)",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=51778&imageName=GA0000293a00_01%E5%BB%B6%E8%83%A1%E7%B4%A2.JPG",
+  "sourceSize": [
+    8688,
+    5792
+  ],
+  "webSize": [
+    2048,
+    1365
+  ],
+  "sourceSHA256": "be2ffee6e908bef34f70f154152412ba7544095c20a6276f14e1c0500cfa713e",
+  "outputSHA256": "364ad4f99c5d0feffab3b0979fbbef9855ea573005f6612a1fcc741e4c1e3f58",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}

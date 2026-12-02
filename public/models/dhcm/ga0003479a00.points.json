@@ -1,0 +1,16 @@
+{
+  "count": 24000,
+  "format": "little-endian float32, interleaved xyzRGB (6 floats per point)",
+  "method": "Area-weighted barycentric samples of source mesh triangles; not a raw measured point cloud",
+  "seed": 48271,
+  "excludedObjects": [
+    "Label"
+  ],
+  "excludedSourceFaces": 1,
+  "sourceArchiveSHA256": "1a08e8733239039aa2b41112f1b6c3c1a3018f4486a899cd194e9c10e4aef6f8",
+  "sourceTextures": [
+    "Flos_Farfarae_8192_virtual.jpg"
+  ],
+  "colorMethod": "Source UV texture RGB per retained triangle material; linear-space Kd multiplier; stored in sRGB; no color tint or generated texture",
+  "sha256": "99ab8077b1fbeea97d69c1d8fed0750da5d1e483c8d4d57539032ec5f03c94a3"
+}

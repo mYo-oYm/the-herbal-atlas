@@ -1,0 +1,22 @@
+{
+  "id": "88110",
+  "imageName": "GA0004360a00  垂盆草",
+  "sourceSpecimen": "GA0004360a00",
+  "sourceName": "垂盆草",
+  "sourceURL": "https://www.cmherbarium.gov.hk/api/public/file/get?fileId=88110&imageName=GA0004360a00++%E5%9E%82%E7%9B%86%E8%8D%89",
+  "sourceSize": [
+    5168,
+    3448
+  ],
+  "webSize": [
+    2048,
+    1366
+  ],
+  "sourceSHA256": "98db1452f0d4dbe156189518d2b4b7a50c09464c1e1f895671e61ad8d002efe7",
+  "outputSHA256": "f08279f0c88edf4b35946addbc933f6d679e2b577e51e9a79ba06756c1dfec29",
+  "transformations": [
+    "Full source photograph preserved",
+    "Proportional resize to max 2048 px; JPEG quality 92",
+    "No crop, background replacement, retouching or generated detail"
+  ]
+}
